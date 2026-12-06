@@ -1,0 +1,340 @@
+{
+  "preprocessing": {
+    "additionalProperties": false,
+    "properties": {
+      "version": {
+        "const": "textile_cycles_v1",
+        "title": "Version",
+        "type": "string"
+      },
+      "protocol": {
+        "const": "static4ml_initial_rest",
+        "title": "Protocol",
+        "type": "string"
+      },
+      "evidence_ref": {
+        "title": "Evidence Ref",
+        "type": "string"
+      },
+      "required_sides": {
+        "items": {
+          "enum": [
+            "L",
+            "R"
+          ],
+          "type": "string"
+        },
+        "title": "Required Sides",
+        "type": "array"
+      },
+      "required_signals_by_stage": {
+        "additionalProperties": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "title": "Required Signals By Stage",
+        "type": "object"
+      },
+      "units": {
+        "const": "ohm",
+        "title": "Units",
+        "type": "string"
+      },
+      "calibration_window_s": {
+        "exclusiveMinimum": 0,
+        "title": "Calibration Window S",
+        "type": "number"
+      },
+      "calibration_max_cv": {
+        "exclusiveMinimum": 0,
+        "title": "Calibration Max Cv",
+        "type": "number"
+      },
+      "min_samples": {
+        "maximum": 100000,
+        "minimum": 3,
+        "title": "Min Samples",
+        "type": "integer"
+      },
+      "min_duration_s": {
+        "exclusiveMinimum": 0,
+        "title": "Min Duration S",
+        "type": "number"
+      },
+      "min_rate_hz": {
+        "exclusiveMinimum": 0,
+        "title": "Min Rate Hz",
+        "type": "number"
+      },
+      "max_rate_hz": {
+        "exclusiveMinimum": 0,
+        "title": "Max Rate Hz",
+        "type": "number"
+      },
+      "max_missing_fraction": {
+        "exclusiveMaximum": 1,
+        "minimum": 0,
+        "title": "Max Missing Fraction",
+        "type": "number"
+      },
+      "max_discarded_fraction": {
+        "exclusiveMaximum": 1,
+        "minimum": 0,
+        "title": "Max Discarded Fraction",
+        "type": "number"
+      },
+      "max_gap_s": {
+        "exclusiveMinimum": 0,
+        "title": "Max Gap S",
+        "type": "number"
+      },
+      "reset_backtrack_s": {
+        "exclusiveMinimum": 0,
+        "title": "Reset Backtrack S",
+        "type": "number"
+      },
+      "smoothing_samples": {
+        "maximum": 1001,
+        "minimum": 1,
+        "title": "Smoothing Samples",
+        "type": "integer"
+      },
+      "prominence_percent": {
+        "exclusiveMinimum": 0,
+        "title": "Prominence Percent",
+        "type": "number"
+      },
+      "min_rep_duration_s": {
+        "exclusiveMinimum": 0,
+        "title": "Min Rep Duration S",
+        "type": "number"
+      },
+      "max_rep_duration_s": {
+        "exclusiveMinimum": 0,
+        "title": "Max Rep Duration S",
+        "type": "number"
+      },
+      "background_window_s": {
+        "exclusiveMinimum": 0,
+        "title": "Background Window S",
+        "type": "number"
+      },
+      "min_segment_samples": {
+        "maximum": 100000,
+        "minimum": 3,
+        "title": "Min Segment Samples",
+        "type": "integer"
+      },
+      "allow_zero_segments": {
+        "title": "Allow Zero Segments",
+        "type": "boolean"
+      },
+      "regression_feature_ranges": {
+        "items": {
+          "items": {
+            "type": "number"
+          },
+          "type": "array"
+        },
+        "title": "Regression Feature Ranges",
+        "type": "array"
+      }
+    },
+    "required": [
+      "version",
+      "protocol",
+      "evidence_ref",
+      "required_sides",
+      "required_signals_by_stage",
+      "units",
+      "calibration_window_s",
+      "calibration_max_cv",
+      "min_samples",
+      "min_duration_s",
+      "min_rate_hz",
+      "max_rate_hz",
+      "max_missing_fraction",
+      "max_discarded_fraction",
+      "max_gap_s",
+      "reset_backtrack_s",
+      "smoothing_samples",
+      "prominence_percent",
+      "min_rep_duration_s",
+      "max_rep_duration_s",
+      "background_window_s",
+      "min_segment_samples",
+      "allow_zero_segments",
+      "regression_feature_ranges"
+    ],
+    "title": "Preprocessing",
+    "type": "object"
+  },
+  "decision_policy": {
+    "additionalProperties": false,
+    "properties": {
+      "version": {
+        "const": "mean_leaf_probability_v1",
+        "title": "Version",
+        "type": "string"
+      },
+      "thresholds": {
+        "items": {
+          "type": "number"
+        },
+        "title": "Thresholds",
+        "type": "array"
+      },
+      "min_probability_gap": {
+        "exclusiveMinimum": 0,
+        "maximum": 1,
+        "title": "Min Probability Gap",
+        "type": "number"
+      },
+      "tie_policy": {
+        "const": "abstain",
+        "title": "Tie Policy",
+        "type": "string"
+      },
+      "probabilities_calibrated": {
+        "const": false,
+        "title": "Probabilities Calibrated",
+        "type": "boolean"
+      },
+      "evidence_ref": {
+        "title": "Evidence Ref",
+        "type": "string"
+      }
+    },
+    "required": [
+      "version",
+      "thresholds",
+      "min_probability_gap",
+      "tie_policy",
+      "probabilities_calibrated",
+      "evidence_ref"
+    ],
+    "title": "DecisionPolicy",
+    "type": "object"
+  },
+  "provenance": {
+    "additionalProperties": false,
+    "properties": {
+      "source_commit": {
+        "title": "Source Commit",
+        "type": "string"
+      },
+      "training_implementation": {
+        "const": "manual_numpy_forest",
+        "title": "Training Implementation",
+        "type": "string"
+      },
+      "training_evidence_ref": {
+        "minLength": 1,
+        "title": "Training Evidence Ref",
+        "type": "string"
+      },
+      "adapter_code_hash": {
+        "pattern": "^[a-f0-9]{64}$",
+        "title": "Adapter Code Hash",
+        "type": "string"
+      },
+      "preprocessing_hash": {
+        "pattern": "^[a-f0-9]{64}$",
+        "title": "Preprocessing Hash",
+        "type": "string"
+      },
+      "feature_hash": {
+        "pattern": "^[a-f0-9]{64}$",
+        "title": "Feature Hash",
+        "type": "string"
+      },
+      "runtime_versions": {
+        "additionalProperties": {
+          "type": "string"
+        },
+        "title": "Runtime Versions",
+        "type": "object"
+      },
+      "seeds": {
+        "items": {
+          "type": "integer"
+        },
+        "title": "Seeds",
+        "type": "array"
+      },
+      "healthy_inclusion_definition": {
+        "minLength": 10,
+        "title": "Healthy Inclusion Definition",
+        "type": "string"
+      },
+      "target_derivation": {
+        "minLength": 10,
+        "title": "Target Derivation",
+        "type": "string"
+      },
+      "participant_splits": {
+        "additionalProperties": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "title": "Participant Splits",
+        "type": "object"
+      },
+      "synthetic_family_splits": {
+        "additionalProperties": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "title": "Synthetic Family Splits",
+        "type": "object"
+      },
+      "negative_types": {
+        "items": {
+          "type": "string"
+        },
+        "title": "Negative Types",
+        "type": "array"
+      },
+      "negative_evidence_ref": {
+        "title": "Negative Evidence Ref",
+        "type": "string"
+      },
+      "evaluation_evidence_ref": {
+        "title": "Evaluation Evidence Ref",
+        "type": "string"
+      },
+      "applicability": {
+        "maxLength": 2000,
+        "minLength": 10,
+        "title": "Applicability",
+        "type": "string"
+      }
+    },
+    "required": [
+      "source_commit",
+      "training_implementation",
+      "training_evidence_ref",
+      "adapter_code_hash",
+      "preprocessing_hash",
+      "feature_hash",
+      "runtime_versions",
+      "seeds",
+      "healthy_inclusion_definition",
+      "target_derivation",
+      "participant_splits",
+      "synthetic_family_splits",
+      "negative_types",
+      "negative_evidence_ref",
+      "evaluation_evidence_ref",
+      "applicability"
+    ],
+    "title": "Provenance",
+    "type": "object"
+  }
+}

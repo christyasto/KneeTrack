@@ -1,0 +1,22 @@
+{
+  "dataset": "Synthetic_Functional_v2_3",
+  "exercise_selected_model": "random forest (session-normalised features)",
+  "exercise_test": {
+    "accuracy": 0.872,
+    "macro_precision": 0.8826,
+    "macro_recall": 0.8693,
+    "macro_f1": 0.8718,
+    "heel_slide_precision": 0.7995,
+    "heel_slide_recall": 0.9545,
+    "heel_slide_f1": 0.8702,
+    "seated_knee_extension_precision": 0.9818,
+    "seated_knee_extension_recall": 0.8967,
+    "seated_knee_extension_f1": 0.9373,
+    "sit_to_stand_precision": 0.8664,
+    "sit_to_stand_recall": 0.7567,
+    "sit_to_stand_f1": 0.8078
+  },
+  "range_of_motion_best": "ridge regression",
+  "logic_checks_flagged": 1,
+  "seconds": 1053
+}

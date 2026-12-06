@@ -1,0 +1,10 @@
+{
+  "model_file": "build/live_both/live_both_model.npz",
+  "model_file_kb": 2019,
+  "trees": 40,
+  "nodes": 167220,
+  "live_replay_session": "V23B20001",
+  "live_vs_batch_agreement": 1.0,
+  "compared_guesses": 1691,
+  "forest_ms_per_guess": 6.227839499988477
+}

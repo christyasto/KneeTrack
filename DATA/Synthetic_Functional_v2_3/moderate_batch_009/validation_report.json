@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "category": "moderate",
+  "sessions": 10,
+  "profile_rows": 75150,
+  "repetitions": 298,
+  "movement_labels": {
+    "not_modelled": 98,
+    "moderate": 120,
+    "baseline": 80
+  },
+  "minimum_resistance_ohms": 23.7781,
+  "maximum_resistance_ohms": 238.0803,
+  "mean_forward_feature_outside_training_fraction": 0.011135597181875855,
+  "max_forward_feature_outside_training_fraction": 0.4527363184079602,
+  "deterministic_replay_sessions": [],
+  "checks": [
+    "Checksums",
+    "Training donor isolation",
+    "Category/side-aware labels",
+    "Finite positive resistance",
+    "Strict within-repetition clocks",
+    "Excursion/duration equations",
+    "Donor angle bounds",
+    "Recomputed features"
+  ],
+  "limits": [
+    "QA is not clinical validation.",
+    "Imported donor residuals are an assumption under modified motion.",
+    "Per-repetition format omits IMU quaternion/acceleration and whole-session transitions."
+  ]
+}

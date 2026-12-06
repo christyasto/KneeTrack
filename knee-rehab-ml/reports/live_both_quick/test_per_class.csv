@@ -1,0 +1,5 @@
+class,precision,recall,f1,support
+heel_slide,0.6585,0.9251,0.7693,1415
+seated_knee_extension,0.8904,0.3869,0.5394,1512
+sit_to_stand,0.8747,0.9304,0.9017,690
+none_detected,0.9254,0.9557,0.9403,7268

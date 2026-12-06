@@ -1,0 +1,1066 @@
+{
+  "fixed_hyperparameters": {
+    "alpha": 0.01,
+    "iterations": 1200
+  },
+  "no_test_based_selection": true,
+  "training_people": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06"
+  ],
+  "validation_person": "P07",
+  "test_person": "P08",
+  "real_exercise": {
+    "validation": {
+      "real_only": {
+        "rows": 30,
+        "accuracy": 0.9666666666666667,
+        "macro_f1": 0.9665831244778613,
+        "recall_by_class": {
+          "heel_slide": 1.0,
+          "seated_knee_extension": 1.0,
+          "sit_to_stand": 0.9
+        },
+        "f1_by_class": {
+          "heel_slide": 0.9523809523809523,
+          "seated_knee_extension": 1.0,
+          "sit_to_stand": 0.9473684210526316
+        },
+        "confusion_rows": [
+          "heel_slide",
+          "seated_knee_extension",
+          "sit_to_stand"
+        ],
+        "confusion_columns": [
+          "heel_slide",
+          "seated_knee_extension",
+          "sit_to_stand",
+          "not_modelled_or_other"
+        ],
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            9,
+            0
+          ]
+        ]
+      },
+      "real_plus_baseline": {
+        "rows": 30,
+        "accuracy": 0.9666666666666667,
+        "macro_f1": 0.9665831244778613,
+        "recall_by_class": {
+          "heel_slide": 1.0,
+          "seated_knee_extension": 1.0,
+          "sit_to_stand": 0.9
+        },
+        "f1_by_class": {
+          "heel_slide": 0.9523809523809523,
+          "seated_knee_extension": 1.0,
+          "sit_to_stand": 0.9473684210526316
+        },
+        "confusion_rows": [
+          "heel_slide",
+          "seated_knee_extension",
+          "sit_to_stand"
+        ],
+        "confusion_columns": [
+          "heel_slide",
+          "seated_knee_extension",
+          "sit_to_stand",
+          "not_modelled_or_other"
+        ],
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            9,
+            0
+          ]
+        ]
+      },
+      "real_plus_all_scenarios": {
+        "rows": 30,
+        "accuracy": 0.8666666666666667,
+        "macro_f1": 0.8653198653198654,
+        "recall_by_class": {
+          "heel_slide": 0.9,
+          "seated_knee_extension": 1.0,
+          "sit_to_stand": 0.7
+        },
+        "f1_by_class": {
+          "heel_slide": 0.8181818181818182,
+          "seated_knee_extension": 1.0,
+          "sit_to_stand": 0.7777777777777777
+        },
+        "confusion_rows": [
+          "heel_slide",
+          "seated_knee_extension",
+          "sit_to_stand"
+        ],
+        "confusion_columns": [
+          "heel_slide",
+          "seated_knee_extension",
+          "sit_to_stand",
+          "not_modelled_or_other"
+        ],
+        "confusion_matrix": [
+          [
+            9,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            7,
+            0
+          ]
+        ]
+      }
+    },
+    "test": {
+      "real_only": {
+        "rows": 31,
+        "accuracy": 0.8064516129032258,
+        "macro_f1": 0.8005698005698005,
+        "recall_by_class": {
+          "heel_slide": 1.0,
+          "seated_knee_extension": 0.8,
+          "sit_to_stand": 0.6
+        },
+        "f1_by_class": {
+          "heel_slide": 0.846153846153846,
+          "seated_knee_extension": 0.888888888888889,
+          "sit_to_stand": 0.6666666666666665
+        },
+        "confusion_rows": [
+          "heel_slide",
+          "seated_knee_extension",
+          "sit_to_stand"
+        ],
+        "confusion_columns": [
+          "heel_slide",
+          "seated_knee_extension",
+          "sit_to_stand",
+          "not_modelled_or_other"
+        ],
+        "confusion_matrix": [
+          [
+            11,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            2,
+            0
+          ],
+          [
+            4,
+            0,
+            6,
+            0
+          ]
+        ]
+      },
+      "real_plus_baseline": {
+        "rows": 31,
+        "accuracy": 0.8064516129032258,
+        "macro_f1": 0.8005698005698005,
+        "recall_by_class": {
+          "heel_slide": 1.0,
+          "seated_knee_extension": 0.8,
+          "sit_to_stand": 0.6
+        },
+        "f1_by_class": {
+          "heel_slide": 0.846153846153846,
+          "seated_knee_extension": 0.888888888888889,
+          "sit_to_stand": 0.6666666666666665
+        },
+        "confusion_rows": [
+          "heel_slide",
+          "seated_knee_extension",
+          "sit_to_stand"
+        ],
+        "confusion_columns": [
+          "heel_slide",
+          "seated_knee_extension",
+          "sit_to_stand",
+          "not_modelled_or_other"
+        ],
+        "confusion_matrix": [
+          [
+            11,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            2,
+            0
+          ],
+          [
+            4,
+            0,
+            6,
+            0
+          ]
+        ]
+      },
+      "real_plus_all_scenarios": {
+        "rows": 31,
+        "accuracy": 0.8387096774193549,
+        "macro_f1": 0.8376068376068376,
+        "recall_by_class": {
+          "heel_slide": 1.0,
+          "seated_knee_extension": 0.8,
+          "sit_to_stand": 0.7
+        },
+        "f1_by_class": {
+          "heel_slide": 0.846153846153846,
+          "seated_knee_extension": 0.888888888888889,
+          "sit_to_stand": 0.7777777777777777
+        },
+        "confusion_rows": [
+          "heel_slide",
+          "seated_knee_extension",
+          "sit_to_stand"
+        ],
+        "confusion_columns": [
+          "heel_slide",
+          "seated_knee_extension",
+          "sit_to_stand",
+          "not_modelled_or_other"
+        ],
+        "confusion_matrix": [
+          [
+            11,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            8,
+            1,
+            0
+          ],
+          [
+            3,
+            0,
+            7,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "synthetic_scenarios": {
+    "validation": {
+      "exercise": {
+        "rows": 900,
+        "accuracy": 0.7211111111111111,
+        "macro_f1": 0.7292986427852629,
+        "recall_by_class": {
+          "heel_slide": 0.7033333333333334,
+          "seated_knee_extension": 0.8166666666666667,
+          "sit_to_stand": 0.6433333333333333
+        },
+        "f1_by_class": {
+          "heel_slide": 0.6828478964401294,
+          "seated_knee_extension": 0.8990825688073394,
+          "sit_to_stand": 0.6059654631083202
+        },
+        "confusion_rows": [
+          "heel_slide",
+          "seated_knee_extension",
+          "sit_to_stand"
+        ],
+        "confusion_columns": [
+          "heel_slide",
+          "seated_knee_extension",
+          "sit_to_stand",
+          "not_modelled_or_other"
+        ],
+        "confusion_matrix": [
+          [
+            211,
+            0,
+            89,
+            0
+          ],
+          [
+            0,
+            245,
+            55,
+            0
+          ],
+          [
+            107,
+            0,
+            193,
+            0
+          ]
+        ]
+      },
+      "severity_with_known_exercise": {
+        "heel_slide": {
+          "all_features": {
+            "rows": 300,
+            "accuracy": 0.8133333333333334,
+            "macro_f1": 0.7679946043985089,
+            "recall_by_class": {
+              "baseline": 0.8647058823529412,
+              "moderate": 0.5333333333333333,
+              "severe": 0.9285714285714286
+            },
+            "f1_by_class": {
+              "baseline": 0.8802395209580838,
+              "moderate": 0.5333333333333333,
+              "severe": 0.8904109589041096
+            },
+            "confusion_rows": [
+              "baseline",
+              "moderate",
+              "severe"
+            ],
+            "confusion_columns": [
+              "baseline",
+              "moderate",
+              "severe",
+              "not_modelled_or_other"
+            ],
+            "confusion_matrix": [
+              [
+                147,
+                23,
+                0,
+                0
+              ],
+              [
+                17,
+                32,
+                11,
+                0
+              ],
+              [
+                0,
+                5,
+                65,
+                0
+              ]
+            ]
+          },
+          "duration_only": {
+            "rows": 300,
+            "accuracy": 0.83,
+            "macro_f1": 0.8071225307539175,
+            "recall_by_class": {
+              "baseline": 0.8352941176470589,
+              "moderate": 0.7666666666666667,
+              "severe": 0.8714285714285714
+            },
+            "f1_by_class": {
+              "baseline": 0.8875,
+              "moderate": 0.6433566433566433,
+              "severe": 0.8905109489051095
+            },
+            "confusion_rows": [
+              "baseline",
+              "moderate",
+              "severe"
+            ],
+            "confusion_columns": [
+              "baseline",
+              "moderate",
+              "severe",
+              "not_modelled_or_other"
+            ],
+            "confusion_matrix": [
+              [
+                142,
+                28,
+                0,
+                0
+              ],
+              [
+                8,
+                46,
+                6,
+                0
+              ],
+              [
+                0,
+                9,
+                61,
+                0
+              ]
+            ]
+          },
+          "textile_only": {
+            "rows": 300,
+            "accuracy": 0.7566666666666667,
+            "macro_f1": 0.6847544190827772,
+            "recall_by_class": {
+              "baseline": 0.8294117647058824,
+              "moderate": 0.31666666666666665,
+              "severe": 0.9571428571428572
+            },
+            "f1_by_class": {
+              "baseline": 0.8417910447761193,
+              "moderate": 0.34234234234234234,
+              "severe": 0.8701298701298702
+            },
+            "confusion_rows": [
+              "baseline",
+              "moderate",
+              "severe"
+            ],
+            "confusion_columns": [
+              "baseline",
+              "moderate",
+              "severe",
+              "not_modelled_or_other"
+            ],
+            "confusion_matrix": [
+              [
+                141,
+                29,
+                0,
+                0
+              ],
+              [
+                24,
+                19,
+                17,
+                0
+              ],
+              [
+                0,
+                3,
+                67,
+                0
+              ]
+            ]
+          }
+        },
+        "seated_knee_extension": {
+          "all_features": {
+            "rows": 300,
+            "accuracy": 0.7466666666666667,
+            "macro_f1": 0.6713275832299358,
+            "recall_by_class": {
+              "baseline": 0.8764705882352941,
+              "moderate": 0.3,
+              "severe": 0.8142857142857143
+            },
+            "f1_by_class": {
+              "baseline": 0.8418079096045198,
+              "moderate": 0.32142857142857145,
+              "severe": 0.8507462686567163
+            },
+            "confusion_rows": [
+              "baseline",
+              "moderate",
+              "severe"
+            ],
+            "confusion_columns": [
+              "baseline",
+              "moderate",
+              "severe",
+              "not_modelled_or_other"
+            ],
+            "confusion_matrix": [
+              [
+                149,
+                21,
+                0,
+                0
+              ],
+              [
+                35,
+                18,
+                7,
+                0
+              ],
+              [
+                0,
+                13,
+                57,
+                0
+              ]
+            ]
+          },
+          "duration_only": {
+            "rows": 300,
+            "accuracy": 0.84,
+            "macro_f1": 0.8264543675502581,
+            "recall_by_class": {
+              "baseline": 0.7941176470588235,
+              "moderate": 0.8166666666666667,
+              "severe": 0.9714285714285714
+            },
+            "f1_by_class": {
+              "baseline": 0.8766233766233766,
+              "moderate": 0.6712328767123289,
+              "severe": 0.9315068493150684
+            },
+            "confusion_rows": [
+              "baseline",
+              "moderate",
+              "severe"
+            ],
+            "confusion_columns": [
+              "baseline",
+              "moderate",
+              "severe",
+              "not_modelled_or_other"
+            ],
+            "confusion_matrix": [
+              [
+                135,
+                35,
+                0,
+                0
+              ],
+              [
+                3,
+                49,
+                8,
+                0
+              ],
+              [
+                0,
+                2,
+                68,
+                0
+              ]
+            ]
+          },
+          "textile_only": {
+            "rows": 300,
+            "accuracy": 0.6466666666666666,
+            "macro_f1": 0.5425677495667195,
+            "recall_by_class": {
+              "baseline": 0.8235294117647058,
+              "moderate": 0.11666666666666667,
+              "severe": 0.6714285714285714
+            },
+            "f1_by_class": {
+              "baseline": 0.8022922636103151,
+              "moderate": 0.11864406779661019,
+              "severe": 0.706766917293233
+            },
+            "confusion_rows": [
+              "baseline",
+              "moderate",
+              "severe"
+            ],
+            "confusion_columns": [
+              "baseline",
+              "moderate",
+              "severe",
+              "not_modelled_or_other"
+            ],
+            "confusion_matrix": [
+              [
+                140,
+                30,
+                0,
+                0
+              ],
+              [
+                37,
+                7,
+                16,
+                0
+              ],
+              [
+                2,
+                21,
+                47,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "severity_with_predicted_exercise": {
+        "rows": 600,
+        "accuracy": 0.58,
+        "macro_f1": 0.516180930077789,
+        "recall_by_class": {
+          "baseline": 0.8205882352941176,
+          "moderate": 0.24166666666666667,
+          "severe": 0.2857142857142857
+        },
+        "f1_by_class": {
+          "baseline": 0.8403614457831325,
+          "moderate": 0.2871287128712871,
+          "severe": 0.4210526315789473
+        },
+        "confusion_rows": [
+          "baseline",
+          "moderate",
+          "severe"
+        ],
+        "confusion_columns": [
+          "baseline",
+          "moderate",
+          "severe",
+          "not_modelled_or_other"
+        ],
+        "confusion_matrix": [
+          [
+            279,
+            41,
+            0,
+            20
+          ],
+          [
+            45,
+            29,
+            10,
+            36
+          ],
+          [
+            0,
+            12,
+            40,
+            88
+          ]
+        ]
+      },
+      "joint_exercise_and_severity_accuracy": 0.58,
+      "unique_donors": 1,
+      "synthetic_sessions": 30
+    },
+    "test": {
+      "exercise": {
+        "rows": 930,
+        "accuracy": 0.7688172043010753,
+        "macro_f1": 0.7674984005118363,
+        "recall_by_class": {
+          "heel_slide": 0.9696969696969697,
+          "seated_knee_extension": 0.7066666666666667,
+          "sit_to_stand": 0.61
+        },
+        "f1_by_class": {
+          "heel_slide": 0.7766990291262137,
+          "seated_knee_extension": 0.8233009708737864,
+          "sit_to_stand": 0.7024952015355086
+        },
+        "confusion_rows": [
+          "heel_slide",
+          "seated_knee_extension",
+          "sit_to_stand"
+        ],
+        "confusion_columns": [
+          "heel_slide",
+          "seated_knee_extension",
+          "sit_to_stand",
+          "not_modelled_or_other"
+        ],
+        "confusion_matrix": [
+          [
+            320,
+            0,
+            10,
+            0
+          ],
+          [
+            60,
+            212,
+            28,
+            0
+          ],
+          [
+            114,
+            3,
+            183,
+            0
+          ]
+        ]
+      },
+      "severity_with_known_exercise": {
+        "heel_slide": {
+          "all_features": {
+            "rows": 330,
+            "accuracy": 0.7636363636363637,
+            "macro_f1": 0.7611082804492547,
+            "recall_by_class": {
+              "baseline": 0.695,
+              "moderate": 0.7627118644067796,
+              "severe": 0.9577464788732394
+            },
+            "f1_by_class": {
+              "baseline": 0.7965616045845272,
+              "moderate": 0.5357142857142858,
+              "severe": 0.951048951048951
+            },
+            "confusion_rows": [
+              "baseline",
+              "moderate",
+              "severe"
+            ],
+            "confusion_columns": [
+              "baseline",
+              "moderate",
+              "severe",
+              "not_modelled_or_other"
+            ],
+            "confusion_matrix": [
+              [
+                139,
+                61,
+                0,
+                0
+              ],
+              [
+                10,
+                45,
+                4,
+                0
+              ],
+              [
+                0,
+                3,
+                68,
+                0
+              ]
+            ]
+          },
+          "duration_only": {
+            "rows": 330,
+            "accuracy": 0.796969696969697,
+            "macro_f1": 0.7058944894740155,
+            "recall_by_class": {
+              "baseline": 0.95,
+              "moderate": 0.3728813559322034,
+              "severe": 0.7183098591549296
+            },
+            "f1_by_class": {
+              "baseline": 0.892018779342723,
+              "moderate": 0.39639639639639646,
+              "severe": 0.8292682926829269
+            },
+            "confusion_rows": [
+              "baseline",
+              "moderate",
+              "severe"
+            ],
+            "confusion_columns": [
+              "baseline",
+              "moderate",
+              "severe",
+              "not_modelled_or_other"
+            ],
+            "confusion_matrix": [
+              [
+                190,
+                10,
+                0,
+                0
+              ],
+              [
+                36,
+                22,
+                1,
+                0
+              ],
+              [
+                0,
+                20,
+                51,
+                0
+              ]
+            ]
+          },
+          "textile_only": {
+            "rows": 330,
+            "accuracy": 0.696969696969697,
+            "macro_f1": 0.6997078950729438,
+            "recall_by_class": {
+              "baseline": 0.605,
+              "moderate": 0.6949152542372882,
+              "severe": 0.9577464788732394
+            },
+            "f1_by_class": {
+              "baseline": 0.7333333333333333,
+              "moderate": 0.4530386740331492,
+              "severe": 0.9127516778523489
+            },
+            "confusion_rows": [
+              "baseline",
+              "moderate",
+              "severe"
+            ],
+            "confusion_columns": [
+              "baseline",
+              "moderate",
+              "severe",
+              "not_modelled_or_other"
+            ],
+            "confusion_matrix": [
+              [
+                121,
+                78,
+                1,
+                0
+              ],
+              [
+                9,
+                41,
+                9,
+                0
+              ],
+              [
+                0,
+                3,
+                68,
+                0
+              ]
+            ]
+          }
+        },
+        "seated_knee_extension": {
+          "all_features": {
+            "rows": 300,
+            "accuracy": 0.7433333333333333,
+            "macro_f1": 0.6651973075094463,
+            "recall_by_class": {
+              "baseline": 0.8,
+              "moderate": 0.32727272727272727,
+              "severe": 0.9384615384615385
+            },
+            "f1_by_class": {
+              "baseline": 0.822857142857143,
+              "moderate": 0.4675324675324675,
+              "severe": 0.7052023121387283
+            },
+            "confusion_rows": [
+              "baseline",
+              "moderate",
+              "severe"
+            ],
+            "confusion_columns": [
+              "baseline",
+              "moderate",
+              "severe",
+              "not_modelled_or_other"
+            ],
+            "confusion_matrix": [
+              [
+                144,
+                0,
+                36,
+                0
+              ],
+              [
+                26,
+                18,
+                11,
+                0
+              ],
+              [
+                0,
+                4,
+                61,
+                0
+              ]
+            ]
+          },
+          "duration_only": {
+            "rows": 300,
+            "accuracy": 0.7366666666666667,
+            "macro_f1": 0.6679811894838176,
+            "recall_by_class": {
+              "baseline": 0.7833333333333333,
+              "moderate": 0.38181818181818183,
+              "severe": 0.9076923076923077
+            },
+            "f1_by_class": {
+              "baseline": 0.8197674418604651,
+              "moderate": 0.49411764705882355,
+              "severe": 0.6900584795321637
+            },
+            "confusion_rows": [
+              "baseline",
+              "moderate",
+              "severe"
+            ],
+            "confusion_columns": [
+              "baseline",
+              "moderate",
+              "severe",
+              "not_modelled_or_other"
+            ],
+            "confusion_matrix": [
+              [
+                141,
+                3,
+                36,
+                0
+              ],
+              [
+                23,
+                21,
+                11,
+                0
+              ],
+              [
+                0,
+                6,
+                59,
+                0
+              ]
+            ]
+          },
+          "textile_only": {
+            "rows": 300,
+            "accuracy": 0.7666666666666667,
+            "macro_f1": 0.7057783898166489,
+            "recall_by_class": {
+              "baseline": 0.8,
+              "moderate": 0.4,
+              "severe": 0.9846153846153847
+            },
+            "f1_by_class": {
+              "baseline": 0.8372093023255814,
+              "moderate": 0.5569620253164558,
+              "severe": 0.7231638418079096
+            },
+            "confusion_rows": [
+              "baseline",
+              "moderate",
+              "severe"
+            ],
+            "confusion_columns": [
+              "baseline",
+              "moderate",
+              "severe",
+              "not_modelled_or_other"
+            ],
+            "confusion_matrix": [
+              [
+                144,
+                1,
+                35,
+                0
+              ],
+              [
+                20,
+                22,
+                13,
+                0
+              ],
+              [
+                0,
+                1,
+                64,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "severity_with_predicted_exercise": {
+        "rows": 630,
+        "accuracy": 0.7,
+        "macro_f1": 0.6689947870384664,
+        "recall_by_class": {
+          "baseline": 0.7447368421052631,
+          "moderate": 0.5263157894736842,
+          "severe": 0.7205882352941176
+        },
+        "f1_by_class": {
+          "baseline": 0.809728183118741,
+          "moderate": 0.4819277108433735,
+          "severe": 0.7153284671532847
+        },
+        "confusion_rows": [
+          "baseline",
+          "moderate",
+          "severe"
+        ],
+        "confusion_columns": [
+          "baseline",
+          "moderate",
+          "severe",
+          "not_modelled_or_other"
+        ],
+        "confusion_matrix": [
+          [
+            283,
+            69,
+            25,
+            3
+          ],
+          [
+            36,
+            60,
+            15,
+            3
+          ],
+          [
+            0,
+            6,
+            98,
+            32
+          ]
+        ]
+      },
+      "joint_exercise_and_severity_accuracy": 0.6746031746031746,
+      "unique_donors": 1,
+      "synthetic_sessions": 30
+    }
+  },
+  "limits": [
+    "Only one real donor in validation and one in test; repetitions are not independent participants.",
+    "Synthetic severity evaluation tests the declared generator on held-out donors, not real impairment.",
+    "Per-exercise severity metrics route with known exercise labels; cascade metrics use predicted exercise.",
+    "All inputs are presegmented repetitions; no live repetition detector or clinical grade predictor.",
+    "No hyperparameters or generation ranges are selected against these reported scores."
+  ]
+}

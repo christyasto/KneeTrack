@@ -1,0 +1,6 @@
+# Optional test/development tools; not needed to deploy the web app.
+-r requirements.txt
+pytest==9.2.0
+httpx==0.28.1
+playwright==1.65.2
+PyYAML==6.0.3

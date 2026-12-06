@@ -1,0 +1,31 @@
+model,held_out_group,params,mae,rmse
+mean per exercise (baseline),P01,{},13.490402895639201,17.41370690515222
+ridge regression,P01,"{""alpha"": 100}",11.36748802464031,13.815309984946298
+decision tree,P01,"{""max_depth"": 4}",10.637810992685116,12.457244224949648
+random forest,P01,"{""min_samples_leaf"": 10}",10.849691473885487,12.168131151531746
+random forest (sklearn twin),P01,"{""min_samples_leaf"": 10}",10.95501901283582,12.193186281273656
+mean per exercise (baseline),P02,{},15.311130073396178,17.661864835008693
+ridge regression,P02,"{""alpha"": 100}",7.088116882664633,9.243424697148036
+decision tree,P02,"{""max_depth"": 12}",14.940259972302952,18.458984829134547
+random forest,P02,"{""min_samples_leaf"": 2}",13.825717735253047,16.008237352361117
+random forest (sklearn twin),P02,"{""min_samples_leaf"": 2}",14.092977648997776,16.324851005722895
+mean per exercise (baseline),P03,{},12.480437095895413,16.645734635017888
+ridge regression,P03,"{""alpha"": 100}",9.861236696169168,13.279323708878644
+decision tree,P03,"{""max_depth"": 8}",10.790431180713117,14.720641935925185
+random forest,P03,"{""min_samples_leaf"": 10}",9.30409620479015,11.988196537270682
+random forest (sklearn twin),P03,"{""min_samples_leaf"": 10}",9.229250250432994,11.900990788411946
+mean per exercise (baseline),P04,{},14.766567053745971,17.24178381434833
+ridge regression,P04,"{""alpha"": 100}",9.868219401497912,12.0020037186532
+decision tree,P04,"{""max_depth"": 4}",12.253112152996595,14.96477044624311
+random forest,P04,"{""min_samples_leaf"": 2}",9.599232751695686,12.469392146038466
+random forest (sklearn twin),P04,"{""min_samples_leaf"": 2}",9.000712266598047,11.630694321244746
+mean per exercise (baseline),P05,{},12.973541807514831,17.07673717185948
+ridge regression,P05,"{""alpha"": 100}",9.007332389603642,12.508164184340282
+decision tree,P05,"{""max_depth"": 8}",12.084755815443847,15.747785167585903
+random forest,P05,"{""min_samples_leaf"": 2}",10.376285791231963,14.138430797809583
+random forest (sklearn twin),P05,"{""min_samples_leaf"": 2}",9.82566107631114,13.106812415980412
+mean per exercise (baseline),P06,{},13.231268878193246,16.63469796337438
+ridge regression,P06,"{""alpha"": 100}",7.730794525961998,9.480468928266344
+decision tree,P06,"{""max_depth"": 4}",11.051537766923987,12.534317968864054
+random forest,P06,"{""min_samples_leaf"": 10}",7.706741915437516,9.44557026879967
+random forest (sklearn twin),P06,"{""min_samples_leaf"": 10}",6.827024724188781,8.571223963390148

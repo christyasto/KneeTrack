@@ -1,0 +1,16 @@
+{
+  "_comment": "Model-approval lock. A model release is only admitted when these code hashes and this runtime match exactly (knee_demo/bundle.py admit_release). CI fails if knee_demo code or the Docker runtime changes without this file being updated in the same pull request. Updating it means any previously approved model must be re-exported and re-approved.",
+  "adapter_code_hash": "16ab0e45b35e5b3568b977485af342812ecbf7e50b4a15941c84ff1d63b338fc",
+  "code_hashes": {
+    "schemas.py": "54bde3a666a958cf1d5c9638fee070f915b945a2cb9d1a937d227306f837c57b",
+    "raw.py": "740db9dc168acc1d6802cf0d366f2d817660baa145b25f30d13e7efa621a0828",
+    "forest.py": "71e3b77038b53798f4ce2e9e7dcafad710dc224853d8bdf54c7216fca4dc53f9",
+    "bundle.py": "d84a34800e06f51f89612b9a86e1a821dce58e89b7f46a79ee220aa6acf92028",
+    "exports.py": "ac09508936f73ef9007fe10eabb846fd7a945673056e1cfd47442db32cfaa6f3"
+  },
+  "runtime_versions": {
+    "python": "3.11.18",
+    "numpy": "2.4.4"
+  },
+  "approved_release": "synthetic-v2-3-rf-20261125-967015f5f8"
+}

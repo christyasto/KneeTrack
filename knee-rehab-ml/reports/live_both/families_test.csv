@@ -1,0 +1,9 @@
+family,setting,validation_macro_f1,test_macro_f1,test_macro_f1_low,test_macro_f1_high,test_block_macro_f1_with_memory
+random forest,"{""min_samples_leaf"": 5}",0.8521,0.8944,0.8896,0.8994,0.8346
+k-nearest neighbours,"{""k"": 5}",0.8262,0.8224,0.8110,0.8341,0.6970
+decision tree,"{""max_depth"": 8, ""min_samples_leaf"": 5}",0.7992,0.7953,0.7873,0.8031,0.6375
+softmax regression,"{""l2"": 0.0001}",0.7540,0.6771,0.6660,0.6890,0.5625
+linear SVM (hinge loss),"{""l2"": 0.001}",0.7413,0.6610,0.6530,0.6693,0.4919
+PCA + naive Bayes,"{""n_components"": 0.95}",0.6883,0.6107,0.6011,0.6199,0.4453
+naive Bayes,{},0.4398,0.4550,0.4396,0.4673,0.4168
+majority (baseline),{},0.1961,0.1952,0.1913,0.1993,0.0573

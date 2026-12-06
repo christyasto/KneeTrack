@@ -1,0 +1,13 @@
+model,window_s,min_samples_leaf,smoothing_frames,validation_macro_f1
+random_forest,1.0000,5,1,0.7940
+random_forest,1.0000,20,1,0.7594
+random_forest,2.0000,5,1,0.7778
+random_forest,2.0000,20,1,0.7903
+random_forest,3.0000,5,1,0.7799
+random_forest,3.0000,20,1,0.7403
+random_forest (smoothing step),1.0000,5,1,0.7940
+random_forest (smoothing step),1.0000,5,3,0.7775
+random_forest (smoothing step),1.0000,5,5,0.7529
+random_forest (smoothing step),1.0000,5,10,0.6853
+softmax_regression,1.0000,,,0.7543
+majority (always none),,,,0.1960

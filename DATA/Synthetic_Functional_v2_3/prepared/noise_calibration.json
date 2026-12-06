@@ -1,0 +1,282 @@
+{
+  "version": "observed-textile-v1.0.0",
+  "train_people": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06"
+  ],
+  "source_session_ids": [
+    "S10",
+    "S11",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20"
+  ],
+  "profiles": [
+    {
+      "baseline_cap": [
+        0.02,
+        0.02,
+        0.02
+      ],
+      "response_cap": [
+        0.022481736777401014,
+        0.016107246318683707,
+        0.0072749606006634465
+      ],
+      "drift_cap": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "noise_sigma": [
+        0.0017813827646491415,
+        0.0020351791058794634,
+        0.0017718931217556733
+      ],
+      "noise_correlation": [
+        [
+          1.0000000000000002,
+          0.3906996745141072,
+          0.3211199661919042
+        ],
+        [
+          0.3906996745141072,
+          1.0,
+          0.4242564079423813
+        ],
+        [
+          0.32111996619190414,
+          0.42425640794238123,
+          1.0
+        ]
+      ],
+      "noise_lag1": 0.5421115013782458,
+      "empirical_person_baseline_ohms": [
+        [
+          30.55,
+          20.16,
+          35.85
+        ],
+        [
+          31.15,
+          22.23,
+          39.91
+        ],
+        [
+          45.62,
+          60.6,
+          58.855000000000004
+        ],
+        [
+          40.85,
+          46.01,
+          44.24
+        ],
+        [
+          43.2,
+          47.54,
+          53.09
+        ],
+        [
+          38.11,
+          24.49,
+          39.7
+        ]
+      ],
+      "empirical_person_normalized_swing": [
+        [
+          0.8278232405891982,
+          1.0104166666666665,
+          0.6345885634588563
+        ],
+        [
+          0.6070626003210275,
+          1.3373819163292848,
+          0.9253319969932349
+        ],
+        [
+          1.1009747563109222,
+          1.671001552795031,
+          1.000349222978872
+        ],
+        [
+          0.9206854345165238,
+          1.5627037600521625,
+          0.9907323688969257
+        ],
+        [
+          0.9361111111111112,
+          1.571518721076988,
+          1.1115087587116217
+        ],
+        [
+          1.1878771975859355,
+          1.880359330338914,
+          0.93551637279597
+        ]
+      ],
+      "empirical_residual_sigma": [
+        0.007125531058596566,
+        0.008140716423517854,
+        0.007087572487022693
+      ]
+    },
+    {
+      "baseline_cap": [
+        0.02,
+        0.02,
+        0.02
+      ],
+      "response_cap": [
+        0.027344948981967366,
+        0.023829345940137203,
+        0.025980569809521355
+      ],
+      "drift_cap": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "noise_sigma": [
+        0.0018319346450686737,
+        0.003,
+        0.002225609217701192
+      ],
+      "noise_correlation": [
+        [
+          1.0000000000000002,
+          0.294915667119665,
+          0.2996140490266553
+        ],
+        [
+          0.294915667119665,
+          1.0000000000000002,
+          0.3436349337524393
+        ],
+        [
+          0.2996140490266553,
+          0.3436349337524393,
+          1.0000000000000002
+        ]
+      ],
+      "noise_lag1": 0.5127933348638319,
+      "empirical_person_baseline_ohms": [
+        [
+          50.21,
+          24.15,
+          32.56
+        ],
+        [
+          60.26,
+          30.185000000000002,
+          37.125
+        ],
+        [
+          141.52,
+          56.45,
+          108.82499999999999
+        ],
+        [
+          105.41,
+          59.31,
+          95.81
+        ],
+        [
+          142.36,
+          52.48,
+          123.75
+        ],
+        [
+          62.68,
+          30.46,
+          39.7
+        ]
+      ],
+      "empirical_person_normalized_swing": [
+        [
+          0.886476797450707,
+          0.906832298136646,
+          0.722972972972973
+        ],
+        [
+          0.6783936276136742,
+          1.9870796753354316,
+          0.8
+        ],
+        [
+          0.7334846931302182,
+          2.5680746998666075,
+          1.1486656069605958
+        ],
+        [
+          1.1629826392182905,
+          1.866801551171809,
+          1.2471558292453815
+        ],
+        [
+          0.786737847710031,
+          2.48266006097561,
+          1.1086060606060606
+        ],
+        [
+          1.0052648372686663,
+          2.075837163493105,
+          1.038790931989924
+        ]
+      ],
+      "empirical_residual_sigma": [
+        0.007327738580274695,
+        0.01274581588044495,
+        0.008902436870804768
+      ]
+    }
+  ],
+  "config": {
+    "version": "observed-textile-v1.0.0",
+    "master_seed": 20261113,
+    "mode": "observed_pattern_augmentation",
+    "train_people": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06"
+    ],
+    "validation_people": [
+      "P07"
+    ],
+    "test_people": [
+      "P08"
+    ],
+    "baseline_fraction_cap": 0.02,
+    "response_fraction_cap": 0.05,
+    "drift_fraction_cap": 0.01,
+    "added_noise_fraction_cap": 0.003,
+    "noise_relative_to_observed": 0.25,
+    "feature_window": "complete_imu_annotated_repetition",
+    "reference_quality_min": 0.97,
+    "normal_definition": "observed source movement patterns; no clinical normality diagnosis",
+    "preserve_kinematics": true,
+    "preserve_native_clock_and_packet_patterns": true,
+    "augment_dynamic": false,
+    "assumptions": [
+      "Small textile baseline, sensitivity and drift perturbations are engineering assumptions bounded by empirical training-participant variation and explicit conservative caps.",
+      "Added noise correlation and scale are estimated from training participants only; no test-participant calibration.",
+      "Motion, quaternions, acceleration, durations, repetitions and left/right coordination are inherited from one real session.",
+      "Synthetic participant IDs identify augmented session variants, not independent human participants.",
+      "Baseline is the median of the first 0.5 s on each knee clock, an operational reference that is not guaranteed to be motion-free.",
+      "No age, BMI, diagnosis, impairment class or clinical normal/abnormal label is invented."
+    ]
+  },
+  "noise_warning": "Moving-average residual contains motion as well as measurement noise."
+}

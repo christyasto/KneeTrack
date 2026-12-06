@@ -1,0 +1,4 @@
+split,folds,repeats,macro_f1,min,max,pieces
+by session (leave one out),7,1,0.8357,0.8357,0.8357,77
+by activity piece (random),7,3,0.7619,0.7464,0.7887,77
+by activity piece (balanced),7,3,0.7956,0.7820,0.8053,77

@@ -1,0 +1,14 @@
+{
+  "note": "rest and transition ramps are added between simulated reps; walking is a simulated ~1 Hz sinusoidal bout, not a forward-modelled walk (kneeml/app_recordings.py).",
+  "training_counts": {
+    "heel_slide": 3003,
+    "none_detected": 13160,
+    "seated_knee_extension": 2857,
+    "sit_to_stand": 2512
+  },
+  "types": [
+    "rest",
+    "transition",
+    "walking"
+  ]
+}

@@ -1,0 +1,19 @@
+model,window_s,feature_set,min_samples_leaf,smoothing_frames,validation_macro_f1,nodes
+random_forest,1.0000,all,5,1,0.8022,283866
+random_forest,1.0000,all,20,1,0.8054,145674
+random_forest,1.0000,shape_only,5,1,0.7559,356166
+random_forest,1.0000,shape_only,20,1,0.7488,168818
+random_forest,2.0000,all,5,1,0.8218,274088
+random_forest,2.0000,all,20,1,0.8156,146418
+random_forest,2.0000,shape_only,5,1,0.7884,359650
+random_forest,2.0000,shape_only,20,1,0.7784,172510
+random_forest,3.0000,all,5,1,0.7827,282496
+random_forest,3.0000,all,20,1,0.7925,150076
+random_forest,3.0000,shape_only,5,1,0.7584,365696
+random_forest,3.0000,shape_only,20,1,0.7545,179048
+random_forest (smoothing step),2.0000,all,5,1,0.8218,274088
+random_forest (smoothing step),2.0000,all,5,3,0.8178,274088
+random_forest (smoothing step),2.0000,all,5,5,0.8047,274088
+random_forest (smoothing step),2.0000,all,5,10,0.7451,274088
+softmax_regression,2.0000,all,,,0.5024,
+majority (always none),,,,,0.1995,

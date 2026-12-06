@@ -1,0 +1,3 @@
+# Operations tooling only (smoke and load tests). Not installed in the app image.
+# Install with: python -m pip install -r requirements-test.txt -r ops/requirements-ops.txt
+locust==2.47.0

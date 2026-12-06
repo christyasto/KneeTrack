@@ -1,0 +1,65 @@
+name: knee-demo
+services:
+  app:
+    image: ${APP_IMAGE:-knee-demo:local}
+    build:
+      context: .
+      target: production
+    init: true
+    restart: unless-stopped
+    read_only: true
+    user: "10001:10001"
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    cpus: 2
+    mem_limit: 2g
+    environment:
+      KNEE_ORIGIN: ${KNEE_ORIGIN:-https://localhost:8443}
+      KNEE_DATA_DIR: /data
+      KNEE_RELEASE_DIR: /release
+      KNEE_SECRET_FILE: /run/secrets/signing.key
+      KNEE_DATA_CAP_BYTES: "1073741824"
+      KNEE_DRIFT_DIR: /drift
+      KNEE_LIVE_MODEL: /live/live_both_model.npz
+    ports:
+      - "${BIND_ADDRESS:-127.0.0.1}:8443:8443"
+    volumes:
+      - knee-data:/data
+      - ./release:/release:ro
+      - ./local/drift:/drift:ro
+      - ./local/live:/live:ro
+      - ./local/secrets/signing.key:/run/secrets/signing.key:ro
+    tmpfs:
+      - /tmp:size=67108864,mode=1777
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health/service', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+    stop_grace_period: 15s
+  tls:
+    image: caddy:2.11.9-alpine
+    network_mode: service:app
+    depends_on:
+      app:
+        condition: service_healthy
+        restart: true
+    restart: unless-stopped
+    user: "10001:10001"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 128m
+    environment:
+      XDG_DATA_HOME: /tmp/data
+      XDG_CONFIG_HOME: /tmp/config
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./local/certs/server.crt:/certs/server.crt:ro
+      - ./local/certs/server.key:/certs/server.key:ro
+    tmpfs:
+      - /tmp:size=16777216,mode=1777
+volumes:
+  knee-data:
+

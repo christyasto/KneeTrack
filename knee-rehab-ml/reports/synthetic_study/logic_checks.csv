@@ -1,0 +1,23 @@
+check,value,expected,status
+"data, heel_slide: median rep duration (s) baseline/moderate/severe",2.11 / 2.82 / 4.24,increasing,OK
+"data, heel_slide: median range of motion (deg) baseline/moderate/severe",112 / 86 / 58,decreasing,OK
+"model (random forest), heel_slide: mean duration of test reps predicted baseline/moderate/severe",1.91 / 2.85 / 4.33,increasing,OK
+"model (random forest), heel_slide: share called baseline, true moderate vs true severe",46% vs 0%,severe missed less often than moderate,OK
+"range-of-motion model, heel_slide: mean predicted ROM (deg) baseline/moderate/severe",102 / 87 / 68,decreasing,OK
+"data, seated_knee_extension: median rep duration (s) baseline/moderate/severe",1.40 / 2.00 / 3.16,increasing,OK
+"data, seated_knee_extension: median range of motion (deg) baseline/moderate/severe",68 / 52 / 36,decreasing,OK
+"model (softmax regression), seated_knee_extension: mean duration of test reps predicted baseline/moderate/severe",1.33 / 2.25 / 5.55,increasing,OK
+"model (softmax regression), seated_knee_extension: share called baseline, true moderate vs true severe",56% vs 0%,severe missed less often than moderate,OK
+"range-of-motion model, seated_knee_extension: mean predicted ROM (deg) baseline/moderate/severe",65 / 54 / 37,decreasing,OK
+"exercise: best tuning macro-F1, raw vs session-normalised",0.645 vs 0.763,normalisation helps (it removes each person's offset),OK
+"exercise, selected model: recall of heel_slide on test",0.95,at least 0.5,OK
+"exercise, selected model: recall of seated_knee_extension on test",0.90,at least 0.5,OK
+"exercise, selected model: recall of sit_to_stand on test",0.76,at least 0.5,OK
+exercise: every real model beats the majority baseline on test,worst 0.53 vs majority 0.17,all above,OK
+learning curve: test macro-F1 gain from fewest to all sessions,+0.030,not negative,OK
+learning curve: training minus test macro-F1 at full size,0.120,small gap (< 0.15) = no heavy overfitting,OK
+unfamiliar reps: normal test reps flagged,3.8%,low (< 10%),OK
+unfamiliar reps: loose brace (weak central signal) flagged,37.6%,far more than normal reps,OK
+unfamiliar reps: simulated resistance-level drift (+25%) flagged,4.3%,"not required: level drift is caught by the batch drift check, not per rep",INFO
+unfamiliar reps: never-seen movement flagged,0.0%,far more than normal reps,FLAG
+"unfamiliar reps: exercise accuracy, flagged vs not flagged",0.06 vs 0.81,flagged reps are harder,OK

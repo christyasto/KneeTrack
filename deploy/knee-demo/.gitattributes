@@ -1,0 +1,9 @@
+* text=auto
+*.sh text eol=lf
+# Model approval hashes the bytes of knee_demo/*.py (bundle.CODE_FILES).
+# Force LF on every OS so Windows, macOS, Linux, Docker and Colab hash the same bytes.
+*.py text eol=lf
+*.ps1 text eol=crlf
+*.pkl binary
+# approval.json pins the SHA-256 of every release file, so git must never rewrite their line endings.
+release/** -text

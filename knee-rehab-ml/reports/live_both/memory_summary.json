@@ -1,0 +1,55 @@
+{
+  "chosen_on_validation": {
+    "hold_factor": 4.0,
+    "boost": 4.0
+  },
+  "test": {
+    "no memory (model alone)": {
+      "setting": {
+        "hold_factor": 0.0,
+        "boost": 0.0
+      },
+      "block_macro_f1": 0.4825306322775323,
+      "block_macro_f1_95ci": [
+        0.4732298216288229,
+        0.4912705711710691
+      ],
+      "rep_macro_f1": 0.8944483746923658,
+      "block_per_class_f1": {
+        "heel_slide": 0.5395018703839882,
+        "seated_knee_extension": 0.45430529499598,
+        "sit_to_stand": 0.6083982821695562,
+        "none_detected": 0.32791708156060473
+      },
+      "median_s_to_first_right_label_in_block": 0.0,
+      "median_s_label_lingers_after_block": 0.2,
+      "max_s_label_lingers_after_block": 0.30000000000000004,
+      "share_of_pauses_between_reps_shown_as_the_exercise": 0.02927235803495469
+    },
+    "with memory": {
+      "setting": {
+        "hold_factor": 4.0,
+        "boost": 4.0
+      },
+      "block_macro_f1": 0.8346247438348474,
+      "block_macro_f1_95ci": [
+        0.8201189320892316,
+        0.8487154032135482
+      ],
+      "rep_macro_f1": 0.462567375199063,
+      "block_per_class_f1": {
+        "heel_slide": 0.9127790867272524,
+        "seated_knee_extension": 0.8679635322802927,
+        "sit_to_stand": 0.9319410977242302,
+        "none_detected": 0.6258152586076141
+      },
+      "median_s_to_first_right_label_in_block": 0.0,
+      "median_s_label_lingers_after_block": 3.55,
+      "max_s_label_lingers_after_block": 12.4,
+      "share_of_pauses_between_reps_shown_as_the_exercise": 0.9269731030330479
+    }
+  },
+  "live_vs_batch_agreement": 1.0,
+  "compared_guesses": 1711,
+  "minutes": 1.6
+}

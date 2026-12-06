@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sign in · KneeTrack</title><link rel="stylesheet" href="/static/style.css"><script type="module" src="/static/login.js"></script></head>
+<body class="login-page">
+<section class="login-visual" aria-hidden="true">
+  <img src="/static/img/moneyshot.webp" alt="">
+  <div class="login-visual-copy">
+    <span class="brand-chip"><span class="brand-dot"></span>KneeTrack</span>
+    <h2>Your knee brace turns every exercise into clear feedback.</h2>
+    <ul class="login-points">
+      <li><span class="dot heel"></span>Recognises heel slides, knee extensions and sit-to-stands</li>
+      <li><span class="dot ext"></span>Measures pace, bend and left–right balance</li>
+      <li><span class="dot sts"></span>Shares the same results with your physiotherapist</li>
+    </ul>
+  </div>
+</section>
+<main class="login-card">
+<div class="brand"><span class="brand-mark" aria-hidden="true">K</span><span>KneeTrack <small>Rehab monitoring</small></span></div>
+<h1>Welcome back</h1><p class="muted">Sign in to see your recovery, upload a brace recording, or review your patients.</p>
+<form id="login-form"><input type="hidden" id="login-csrf" value="__LOGIN_CSRF__">
+<label for="username">Username</label><input id="username" name="username" autocomplete="username" required maxlength="100">
+<label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" required maxlength="1024">
+<button id="sign-in" type="submit">Sign in</button><p id="login-error" class="error" role="alert" tabindex="-1"></p></form>
+<p class="fine">Research demonstration with simulated sessions. Estimates are not clinical advice.</p>
+</main></body></html>

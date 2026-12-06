@@ -1,0 +1,527 @@
+{
+  "version": "functional-scenarios-v2.3.0",
+  "category": "moderate",
+  "start": 61,
+  "count": 10,
+  "master_seed": 2026111302,
+  "config_sha256": "cc1828dd7df449c511d5dc90b36578ffa4e2e9ce975c528d31db53c4dd6e7257",
+  "generator_sha256": "8aabfd8cbc2aaf56bc20bd1a945498527444ee6d28a15162f698c067216b6c0e",
+  "forward_model_sha256": "1b439253d48c2a736c9c5ecd9750b79a3019d04da01ff41bcbadb1d07b7bbfe4",
+  "noise_calibration_sha256": "787998d50a1ed4e8b4aa516717d267846a4dec4507449d561ce6602eaab831a9",
+  "template_metadata_sha256": "769458ae428a560478796207f84deb729fb5b5c467308a519dcd9ac6510c45e7",
+  "features_sha256": "cca4802bb730ff6cb55da853160acad6e847590a585f5c8ba002c1f5680761bd",
+  "repetitions_sha256": "cc4b178b8a08ba65da79e8064223836b6aada0a63e1726c218cf1d273d02b116",
+  "sessions": [
+    {
+      "session_id": "V23M0061",
+      "family_id": "V23FM0061",
+      "category": "moderate",
+      "number": 61,
+      "donor_person_id": "P02",
+      "source_session_id": "S11",
+      "affected_side": "R",
+      "slow_baseline_control": false,
+      "scenario_profile": 0.46602119794260133,
+      "nuisance_parameters": {
+        "L": {
+          "baseline": [
+            0.01904961423339794,
+            0.01124931627243183,
+            -0.002516819652456386
+          ],
+          "gain": [
+            0.9902266114243196,
+            1.0103966009503769,
+            1.0269867973974156
+          ],
+          "drift": [
+            -0.002304878457952573,
+            0.0010921476213847515,
+            0.006090966065684295
+          ]
+        },
+        "R": {
+          "baseline": [
+            -0.016027310918306576,
+            -0.01770782617780055,
+            0.008411888684332226
+          ],
+          "gain": [
+            0.993622858475093,
+            0.9790950772095812,
+            1.0227912369383714
+          ],
+          "drift": [
+            -0.009135666870223165,
+            0.002749433608384628,
+            -0.002175960566013917
+          ]
+        }
+      },
+      "profile_file": "profiles/V23M0061.csv",
+      "profile_sha256": "f3df58b37e9cefa7f3ac5c6b0a3ab9963d750aa8799e7d0ccbc4af0449bc472e",
+      "rows": 6650,
+      "repetitions": 30
+    },
+    {
+      "session_id": "V23M0062",
+      "family_id": "V23FM0062",
+      "category": "moderate",
+      "number": 62,
+      "donor_person_id": "P04",
+      "source_session_id": "S18",
+      "affected_side": "bilateral",
+      "slow_baseline_control": true,
+      "scenario_profile": 0.9091800344130598,
+      "nuisance_parameters": {
+        "L": {
+          "baseline": [
+            -0.0082119866795611,
+            -0.008634762037459578,
+            -0.010139971702417157
+          ],
+          "gain": [
+            1.00335306984368,
+            1.0180368524263996,
+            1.0012954042985853
+          ],
+          "drift": [
+            -0.0090606428900356,
+            0.005401858193146527,
+            0.006169587936224448
+          ]
+        },
+        "R": {
+          "baseline": [
+            0.011643292671880605,
+            -0.004141345463498385,
+            -0.005986135787683393
+          ],
+          "gain": [
+            0.987266640598025,
+            0.9985456714605436,
+            0.9779508914137965
+          ],
+          "drift": [
+            -0.009640711580591805,
+            0.0010715578539502934,
+            -0.007457372821516475
+          ]
+        }
+      },
+      "profile_file": "profiles/V23M0062.csv",
+      "profile_sha256": "13972165064081b0d3448480e8787102d24ea76726d150a16e1891c2f9cc3d45",
+      "rows": 9627,
+      "repetitions": 30
+    },
+    {
+      "session_id": "V23M0063",
+      "family_id": "V23FM0063",
+      "category": "moderate",
+      "number": 63,
+      "donor_person_id": "P05",
+      "source_session_id": "S19",
+      "affected_side": "bilateral",
+      "slow_baseline_control": true,
+      "scenario_profile": 0.5298657461722718,
+      "nuisance_parameters": {
+        "L": {
+          "baseline": [
+            -0.0004220794479041512,
+            0.008029792665577271,
+            0.0116932395005198
+          ],
+          "gain": [
+            1.0290905861038444,
+            0.9916544952650737,
+            0.9768690052876825
+          ],
+          "drift": [
+            -0.009366503795507868,
+            -0.002801966210058906,
+            -0.00031929203202061716
+          ]
+        },
+        "R": {
+          "baseline": [
+            0.0009865529823891218,
+            0.0070576334268209,
+            -0.0066898423213829755
+          ],
+          "gain": [
+            1.0209730859430193,
+            1.0246972365327691,
+            1.0037461993213306
+          ],
+          "drift": [
+            -0.006017093136848211,
+            -0.0007345479740063077,
+            0.007945755499680858
+          ]
+        }
+      },
+      "profile_file": "profiles/V23M0063.csv",
+      "profile_sha256": "05c8004f8233d515fc423be114e180fe4d9bd9eb1bda17c3d908aa6c0e9a8b84",
+      "rows": 11020,
+      "repetitions": 31
+    },
+    {
+      "session_id": "V23M0064",
+      "family_id": "V23FM0064",
+      "category": "moderate",
+      "number": 64,
+      "donor_person_id": "P06",
+      "source_session_id": "S20",
+      "affected_side": "R",
+      "slow_baseline_control": true,
+      "scenario_profile": 0.05886781226058091,
+      "nuisance_parameters": {
+        "L": {
+          "baseline": [
+            -0.00561456487401347,
+            -0.018857274068598658,
+            -2.14509271560015e-05
+          ],
+          "gain": [
+            0.9829405448650798,
+            0.9775300476885007,
+            0.9890891562587624
+          ],
+          "drift": [
+            0.007676540292464438,
+            -0.008812728879108831,
+            0.0009638167440448564
+          ]
+        },
+        "R": {
+          "baseline": [
+            -0.004959273015914314,
+            -0.004576272242678155,
+            0.012443174083075315
+          ],
+          "gain": [
+            1.0293863900305218,
+            1.0198010371002,
+            0.9963432799261833
+          ],
+          "drift": [
+            -0.00422940074916875,
+            7.31115722596365e-05,
+            -0.0076671985797229225
+          ]
+        }
+      },
+      "profile_file": "profiles/V23M0064.csv",
+      "profile_sha256": "1dbe99fd187ef73b9f0494665a4a6405ba0c90d253704577c5971d3577933ee6",
+      "rows": 7902,
+      "repetitions": 29
+    },
+    {
+      "session_id": "V23M0065",
+      "family_id": "V23FM0065",
+      "category": "moderate",
+      "number": 65,
+      "donor_person_id": "P01",
+      "source_session_id": "S10",
+      "affected_side": "L",
+      "slow_baseline_control": true,
+      "scenario_profile": 0.17184750692694462,
+      "nuisance_parameters": {
+        "L": {
+          "baseline": [
+            -0.012067810304120555,
+            0.014398948851046974,
+            -0.002971463567022572
+          ],
+          "gain": [
+            1.0127313218678249,
+            1.011130134859911,
+            0.9841852031232862
+          ],
+          "drift": [
+            0.000635603189103855,
+            -0.006581225963297615,
+            0.00752312963053845
+          ]
+        },
+        "R": {
+          "baseline": [
+            -0.013532450344190474,
+            -0.003220106505526088,
+            -0.008688748945908027
+          ],
+          "gain": [
+            0.9789115500891526,
+            1.0266783646653974,
+            0.9923932248095985
+          ],
+          "drift": [
+            -0.0051956911589684405,
+            0.009596429457459046,
+            -0.0010573266914612222
+          ]
+        }
+      },
+      "profile_file": "profiles/V23M0065.csv",
+      "profile_sha256": "791cf5f179bb33165984960058ed45b17eefc00273e3fa9d51427411e6cc8b02",
+      "rows": 8112,
+      "repetitions": 30
+    },
+    {
+      "session_id": "V23M0066",
+      "family_id": "V23FM0066",
+      "category": "moderate",
+      "number": 66,
+      "donor_person_id": "P03",
+      "source_session_id": "S16",
+      "affected_side": "bilateral",
+      "slow_baseline_control": false,
+      "scenario_profile": 0.649527855021125,
+      "nuisance_parameters": {
+        "L": {
+          "baseline": [
+            -0.015576900202500838,
+            -0.013437465196882799,
+            -0.017292166328462377
+          ],
+          "gain": [
+            0.9960553154101592,
+            1.0178142993386299,
+            1.01895019063766
+          ],
+          "drift": [
+            -0.002524964367526499,
+            -0.005988875128542792,
+            0.0048037130649340965
+          ]
+        },
+        "R": {
+          "baseline": [
+            -0.019337388586083675,
+            0.009144401884017647,
+            0.018687008495191195
+          ],
+          "gain": [
+            1.0242650963694562,
+            1.0194196425918283,
+            0.9785240315565435
+          ],
+          "drift": [
+            0.0033799045924897244,
+            0.006152594477449174,
+            0.0015233928184765811
+          ]
+        }
+      },
+      "profile_file": "profiles/V23M0066.csv",
+      "profile_sha256": "75b11488855280cf8d0573ced10a9b6d92c61e861a91158a315d26ef468ac502",
+      "rows": 6709,
+      "repetitions": 30
+    },
+    {
+      "session_id": "V23M0067",
+      "family_id": "V23FM0067",
+      "category": "moderate",
+      "number": 67,
+      "donor_person_id": "P02",
+      "source_session_id": "S11",
+      "affected_side": "R",
+      "slow_baseline_control": false,
+      "scenario_profile": 0.1624888915991527,
+      "nuisance_parameters": {
+        "L": {
+          "baseline": [
+            0.011219400895550718,
+            0.019646108575641523,
+            0.016263661124152676
+          ],
+          "gain": [
+            0.9887610757107523,
+            1.0060829190497507,
+            0.9994841075641833
+          ],
+          "drift": [
+            0.00660498609271108,
+            -0.006679011813049402,
+            -0.0019761755611115593
+          ]
+        },
+        "R": {
+          "baseline": [
+            -0.006752517221756884,
+            -0.004264799045183123,
+            -0.013835081785855881
+          ],
+          "gain": [
+            1.0191603804853737,
+            0.972263733683004,
+            1.0083017103451721
+          ],
+          "drift": [
+            0.009448325474547077,
+            0.002265982154935029,
+            -0.00766236831113387
+          ]
+        }
+      },
+      "profile_file": "profiles/V23M0067.csv",
+      "profile_sha256": "f4eea7611f1152261b5fdc40844da384e5d1df7548320643fb0f5e295f27379a",
+      "rows": 6339,
+      "repetitions": 30
+    },
+    {
+      "session_id": "V23M0068",
+      "family_id": "V23FM0068",
+      "category": "moderate",
+      "number": 68,
+      "donor_person_id": "P04",
+      "source_session_id": "S18",
+      "affected_side": "R",
+      "slow_baseline_control": false,
+      "scenario_profile": 0.7077654867560957,
+      "nuisance_parameters": {
+        "L": {
+          "baseline": [
+            0.006772278366781994,
+            -0.005994988204710712,
+            -0.014019344718819137
+          ],
+          "gain": [
+            0.9846101904766837,
+            0.9703941424514735,
+            0.9987556085983749
+          ],
+          "drift": [
+            -0.007468907239752616,
+            -0.00022950060219983025,
+            0.005494380975175504
+          ]
+        },
+        "R": {
+          "baseline": [
+            -0.002838127788745024,
+            -0.0025958090470498798,
+            0.015688774602698484
+          ],
+          "gain": [
+            1.0074039861202173,
+            0.9798476124276605,
+            1.023275732662588
+          ],
+          "drift": [
+            -0.00422102066579854,
+            0.009504413553659176,
+            0.007806743166083579
+          ]
+        }
+      },
+      "profile_file": "profiles/V23M0068.csv",
+      "profile_sha256": "4d23a8a583b8f7040a404e0e57a493f7ec11f7343a934355ada7a14645e2b398",
+      "rows": 6657,
+      "repetitions": 30
+    },
+    {
+      "session_id": "V23M0069",
+      "family_id": "V23FM0069",
+      "category": "moderate",
+      "number": 69,
+      "donor_person_id": "P05",
+      "source_session_id": "S19",
+      "affected_side": "L",
+      "slow_baseline_control": false,
+      "scenario_profile": 0.2822965881663584,
+      "nuisance_parameters": {
+        "L": {
+          "baseline": [
+            0.012338806001789066,
+            0.011876217434739047,
+            0.002695923012284327
+          ],
+          "gain": [
+            0.9962433783598743,
+            0.993755192988487,
+            1.0136603346885933
+          ],
+          "drift": [
+            -0.0038531034566541256,
+            0.005685984112886054,
+            0.0030401641563783956
+          ]
+        },
+        "R": {
+          "baseline": [
+            -0.009885050402414474,
+            0.005372573487112829,
+            0.016621282240548093
+          ],
+          "gain": [
+            1.0250192435604042,
+            0.97631206410298,
+            1.0127475892516773
+          ],
+          "drift": [
+            -0.0072145162963106755,
+            -0.0023402819385648964,
+            0.0076070987289702345
+          ]
+        }
+      },
+      "profile_file": "profiles/V23M0069.csv",
+      "profile_sha256": "d43cc16b865a60a3b5353e4e997c388681e4dc5385442aed3c1f872fa559d254",
+      "rows": 9102,
+      "repetitions": 31
+    },
+    {
+      "session_id": "V23M0070",
+      "family_id": "V23FM0070",
+      "category": "moderate",
+      "number": 70,
+      "donor_person_id": "P06",
+      "source_session_id": "S20",
+      "affected_side": "L",
+      "slow_baseline_control": false,
+      "scenario_profile": 0.7167324690237632,
+      "nuisance_parameters": {
+        "L": {
+          "baseline": [
+            -0.011088294514743092,
+            0.017928212435058086,
+            0.00046511137318501207
+          ],
+          "gain": [
+            1.0125548549679522,
+            1.0252752308476176,
+            0.9910438859868155
+          ],
+          "drift": [
+            0.005110888827670126,
+            0.00640004352544878,
+            0.003002127127144758
+          ]
+        },
+        "R": {
+          "baseline": [
+            0.009672887616921103,
+            0.0025868301381535555,
+            0.010834209628045826
+          ],
+          "gain": [
+            0.9819117540634295,
+            1.0296012516003559,
+            0.9978456513620954
+          ],
+          "drift": [
+            0.009673858954388827,
+            -0.0018200831985083843,
+            -0.0006181917020563588
+          ]
+        }
+      },
+      "profile_file": "profiles/V23M0070.csv",
+      "profile_sha256": "187bd0aa97c0817cb37fae158dccc5d68e154ad65b7ca0882cd44d0837c88085",
+      "rows": 7782,
+      "repetitions": 29
+    }
+  ],
+  "note": "Per-repetition profiles, not synchronized raw IMU recordings. All training-only. Unpaired sessions: each session is its own synthetic subject."
+}

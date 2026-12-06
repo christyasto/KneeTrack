@@ -1,0 +1,16 @@
+{
+  "classifier_params": {
+    "max_features": 0.5,
+    "min_samples_leaf": 15
+  },
+  "implementation": "knee-rehab-ml/src/kneeml/scratch.py RandomForest (NumPy CART, bootstrap, feature subsampling)",
+  "max_depth": 30,
+  "n_trees": 50,
+  "regressor_params": {
+    "max_features": 1.0,
+    "min_samples_leaf": 3
+  },
+  "script": "knee-rehab-ml/scripts/build_app_model.py",
+  "seed": 20261125,
+  "source_commit": "d036ca6174973f2a469c84e284be5ceb581a0044"
+}

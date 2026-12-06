@@ -1,0 +1,22 @@
+{
+  "decision_policy_evidence": {
+    "path": "evidence/decision_policy.json",
+    "sha256": "2959782ada4522895053d31deb06f04322c74307b7e771ed13f8044cd4b93f00"
+  },
+  "evaluation_evidence": {
+    "path": "evidence/evaluation.json",
+    "sha256": "a7d5e5aa53e015af6f5fd4b6a5e71c7c68ee40b782661fb83051810c890040ef"
+  },
+  "negative_evidence": {
+    "path": "evidence/negatives.json",
+    "sha256": "9cc586a73be9db5a010db26079c85fea5106d5c813816344833bcdab88eb6cb2"
+  },
+  "preprocessing_evidence": {
+    "path": "evidence/preprocessing.json",
+    "sha256": "81d33268c1e59ebe6d892c9360030924aa96f5d1c4587ce8ba92dba78f2b7aca"
+  },
+  "training_evidence": {
+    "path": "evidence/training.json",
+    "sha256": "3a5a7202a43089acc03ee35356a4142b9910b95c3c14c4b6836ce8b82a2e2ca6"
+  }
+}

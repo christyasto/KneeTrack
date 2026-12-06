@@ -1,0 +1,8 @@
+scenario,reps,flagged_share
+validation reps (normal),900,0.0
+test reps (normal),930,0.03763440860215054
+sensor drift: resistance level +10% (simulated),930,0.03763440860215054
+sensor drift: resistance level +25% (simulated),930,0.043010752688172046
+loose brace: central sensor signal halved (simulated),930,0.3763440860215054
+"new movement: sit-to-stand, detector trained without it",300,0.0
+"  (same detector, familiar heel slides / knee extensions)",630,0.047619047619047616

@@ -1,0 +1,10 @@
+# Direct runtime prerequisites. Install with: python -m pip install -r requirements.txt
+# Transitive dependencies are resolved by pip; retain the built image for repeat deployments.
+fastapi==0.163.1
+numpy==2.4.4
+pydantic==2.14.3
+pwdlib[argon2]==0.4.0
+PyJWT==2.15.1
+uvicorn==0.54.0
+websockets==17.4
+

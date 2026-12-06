@@ -1,0 +1,4 @@
+exercise,reps,share_of_guesses_right_during_rep,reps_right_and_holding_before_rep_ends,median_s_from_rep_start_to_right_and_holding,median_rep_duration_s,rep_majority_vote_accuracy,label_changes_per_rep,share_right_0_25,share_right_25_50,share_right_50_75,share_right_75_100
+heel_slide,330,0.8485,1.0000,0.1450,2.0650,1.0000,2.9273,0.7951,0.9665,0.9517,0.6834
+seated_knee_extension,300,0.7619,0.9633,0.0800,1.6100,0.7967,4.5033,0.8679,0.6926,0.7541,0.7352
+sit_to_stand,300,0.4791,0.7033,0.4300,2.3400,0.5200,6.5733,0.6144,0.5564,0.4246,0.3213

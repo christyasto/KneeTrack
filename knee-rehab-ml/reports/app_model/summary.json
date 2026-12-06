@@ -1,0 +1,116 @@
+{
+  "adapter_code_hash": "16ab0e45b35e5b3568b977485af342812ecbf7e50b4a15941c84ff1d63b338fc",
+  "bundle_id": "synthetic-v2-3-rf-20261125-967015f5f8",
+  "classifier_params": {
+    "max_features": 0.5,
+    "min_samples_leaf": 15
+  },
+  "decision_policy": {
+    "accuracy_on_kept": 0.9514713474445018,
+    "coverage": 0.9171401515151515,
+    "min_gap": 0.2,
+    "threshold": 0.55
+  },
+  "minutes": 7.3,
+  "model_hashes": {
+    "random_forest_classifier.pkl": "6c3701b4921e049c6ba9bbcfacba0553b0b9eb74e9fe40cc6228763d86c17e6c",
+    "random_forest_regressor.pkl": "73eb2f41544b801467659add9219011690998c7cd7823104a7fc56500a2b40ef"
+  },
+  "regressor_params": {
+    "max_features": 1.0,
+    "min_samples_leaf": 3
+  },
+  "regressor_training_segments": 2768,
+  "rep_finder": {
+    "candidates_per_true_rep": 1.6868131868131868,
+    "merge_gap_s": 0.6,
+    "rep_recall": 0.9912087912087912,
+    "reps_found": 902,
+    "reps_total": 910,
+    "threshold_pct_per_s": 15.0
+  },
+  "runtime": {
+    "numpy": "2.4.4",
+    "python": "3.11.18"
+  },
+  "test": {
+    "accuracy_on_kept": 0.9253938832252085,
+    "ambiguous_segments": 79,
+    "confusion": {
+      "heel_slide": {
+        "abstained": 49,
+        "heel_slide": 272,
+        "none_detected": 2,
+        "seated_knee_extension": 3,
+        "sit_to_stand": 0
+      },
+      "none_detected": {
+        "abstained": 23,
+        "heel_slide": 0,
+        "none_detected": 1427,
+        "seated_knee_extension": 2,
+        "sit_to_stand": 0
+      },
+      "seated_knee_extension": {
+        "abstained": 101,
+        "heel_slide": 0,
+        "none_detected": 61,
+        "seated_knee_extension": 192,
+        "sit_to_stand": 0
+      },
+      "sit_to_stand": {
+        "abstained": 44,
+        "heel_slide": 78,
+        "none_detected": 0,
+        "seated_knee_extension": 15,
+        "sit_to_stand": 106
+      }
+    },
+    "coverage": 0.9086315789473685,
+    "flexion_estimates": 620,
+    "macro_f1_abstained_counted_wrong": 0.7651792973702707,
+    "macro_f1_on_kept": 0.8415610308314966,
+    "majority_baseline_macro_f1": 0.1897047295531748,
+    "peak_flexion_baseline_mae_deg_all_scenarios": 16.701652461114655,
+    "peak_flexion_baseline_mae_deg_healthy": 10.668564604283457,
+    "peak_flexion_mae_deg_all_scenarios": 17.47816129032258,
+    "peak_flexion_mae_deg_healthy": 14.887870370370369,
+    "per_class": {
+      "heel_slide": {
+        "precision": 0.7771428571428571,
+        "recall": 0.9819494584837545,
+        "support": 326
+      },
+      "none_detected": {
+        "precision": 0.9577181208053691,
+        "recall": 0.9986004198740378,
+        "support": 1452
+      },
+      "seated_knee_extension": {
+        "precision": 0.9056603773584906,
+        "recall": 0.758893280632411,
+        "support": 354
+      },
+      "sit_to_stand": {
+        "precision": 1.0,
+        "recall": 0.5326633165829145,
+        "support": 243
+      }
+    },
+    "rep_count_exact_share": 0.2111111111111111,
+    "rep_count_mean_abs_error": 2.111111111111111,
+    "rep_finder_recall": 0.964516129032258,
+    "reps_total": 930,
+    "test_segments": 2454,
+    "test_sessions": 30
+  },
+  "training_segments": {
+    "heel_slide": 3003,
+    "none_detected": 13160,
+    "seated_knee_extension": 2857,
+    "sit_to_stand": 2512
+  },
+  "trees": 50,
+  "validation_macro_f1_normalised": 0.8621632532336122,
+  "validation_macro_f1_raw_features": 0.7277203891129003
+}

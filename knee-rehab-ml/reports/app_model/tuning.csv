@@ -1,0 +1,9 @@
+head,min_samples_leaf,max_features,validation_macro_f1,nodes,validation_peak_mae_deg
+classifier,8,sqrt,0.8569733223945042,32036,
+classifier,8,0.5,0.8608907908952721,25712,
+classifier,15,sqrt,0.8370102487472127,24726,
+classifier,15,0.5,0.8621632532336122,20324,
+regressor,3,0.5,,74698,10.48800742457643
+regressor,3,1.0,,74720,10.231322843863683
+regressor,10,0.5,,21684,10.575958690353165
+regressor,10,1.0,,21726,10.269458906537086

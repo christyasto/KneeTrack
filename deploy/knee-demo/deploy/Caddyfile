@@ -1,0 +1,29 @@
+{
+	# No reconfigure during runtime
+	admin off
+	auto_https off
+
+	# Prevent slow header attacks, time for sizeable uploads but prevent DoS attacks
+	servers {
+		timeouts {
+			read_header 10s
+			read_body 610s
+			read_body_idle 65s
+			write 620s
+			idle 65s
+		}
+	}
+}
+:8443 {
+	tls /certs/server.crt /certs/server.key
+	request_body {
+		max_size 20971520
+	}
+	reverse_proxy 127.0.0.1:8000 {
+		transport http {
+			dial_timeout 5s
+			response_header_timeout 615s
+			compression off
+		}
+	}
+}

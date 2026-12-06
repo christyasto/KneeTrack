@@ -1,0 +1,26 @@
+family,setting,validation_macro_f1,fit_s
+majority (baseline),{},0.1961,0
+softmax regression,"{""l2"": 0.0001}",0.7540,316
+softmax regression,"{""l2"": 0.001}",0.7508,311
+softmax regression,"{""l2"": 0.01}",0.7219,114
+softmax regression,"{""l2"": 0.1}",0.5758,2
+linear SVM (hinge loss),"{""l2"": 0.001}",0.7413,450
+linear SVM (hinge loss),"{""l2"": 0.01}",0.7206,450
+linear SVM (hinge loss),"{""l2"": 0.1}",0.5844,450
+naive Bayes,{},0.4398,2
+PCA + naive Bayes,"{""n_components"": 0.9}",0.6376,6
+PCA + naive Bayes,"{""n_components"": 0.95}",0.6883,6
+PCA + naive Bayes,"{""n_components"": 0.99}",0.6787,7
+k-nearest neighbours,"{""k"": 5}",0.8262,1133
+k-nearest neighbours,"{""k"": 15}",0.8260,1131
+k-nearest neighbours,"{""k"": 31}",0.8193,1128
+decision tree,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.7758,59
+decision tree,"{""max_depth"": 5, ""min_samples_leaf"": 20}",0.7758,58
+decision tree,"{""max_depth"": 8, ""min_samples_leaf"": 5}",0.7992,86
+decision tree,"{""max_depth"": 8, ""min_samples_leaf"": 20}",0.7986,85
+decision tree,"{""max_depth"": 12, ""min_samples_leaf"": 5}",0.7651,113
+decision tree,"{""max_depth"": 12, ""min_samples_leaf"": 20}",0.7943,112
+decision tree,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.7296,184
+decision tree,"{""max_depth"": null, ""min_samples_leaf"": 20}",0.7794,164
+random forest,"{""min_samples_leaf"": 5}",0.8521,474
+random forest,"{""min_samples_leaf"": 20}",0.8501,386

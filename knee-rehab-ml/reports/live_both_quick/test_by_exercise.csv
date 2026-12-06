@@ -1,0 +1,4 @@
+exercise,reps,share_of_guesses_right_during_rep,reps_right_and_holding_before_rep_ends,median_s_from_rep_start_to_right_and_holding,rep_majority_vote_accuracy
+heel_slide,66,0.9240,1.0000,0.0800,1.0000
+seated_knee_extension,60,0.4971,0.5833,0.1700,0.5667
+sit_to_stand,30,0.9337,1.0000,0.0900,1.0000

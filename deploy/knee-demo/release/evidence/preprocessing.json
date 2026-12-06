@@ -1,0 +1,302 @@
+{
+  "chosen": {
+    "candidates_per_true_rep": 1.6868131868131868,
+    "merge_gap_s": 0.6,
+    "rep_recall": 0.9912087912087912,
+    "reps_found": 902,
+    "reps_total": 910,
+    "threshold_pct_per_s": 15.0
+  },
+  "config": {
+    "activity_merge_gap_s": 0.6,
+    "activity_threshold_pct_per_s": 15.0,
+    "allow_zero_segments": true,
+    "background_window_s": 2.0,
+    "calibration_max_cv": 0.1,
+    "calibration_window_s": 1.0,
+    "classifier_normalisation": "within_upload_repetition_zscore_v1",
+    "evidence_ref": "preprocessing_evidence",
+    "max_discarded_fraction": 0.05,
+    "max_gap_s": 0.25,
+    "max_missing_fraction": 0.05,
+    "max_rate_hz": 120.0,
+    "max_rep_duration_s": 10.0,
+    "min_duration_s": 10.0,
+    "min_rate_hz": 80.0,
+    "min_rep_duration_s": 0.6,
+    "min_samples": 1000,
+    "min_segment_samples": 20,
+    "prominence_percent": 5.0,
+    "protocol": "static4ml_initial_rest",
+    "regression_feature_ranges": [
+      [
+        2.4098133827000003,
+        27.572601611299998
+      ],
+      [
+        -22.1551547575,
+        67.7566283355
+      ],
+      [
+        9.908941837850001,
+        114.00460749315
+      ],
+      [
+        10.08766481615,
+        102.34891987685
+      ],
+      [
+        19.08886421125,
+        190.61811271175
+      ],
+      [
+        -25.779466034800002,
+        53.9167192108
+      ],
+      [
+        3.00644827395,
+        65.09900693505
+      ],
+      [
+        -2.4178725717000003,
+        112.7022276597
+      ],
+      [
+        34.2280861737,
+        234.6937387763
+      ],
+      [
+        11.843675570049998,
+        222.86180216295
+      ],
+      [
+        8.102763525399997,
+        536.2452769206
+      ],
+      [
+        -92.5583772648,
+        103.20712402480001
+      ],
+      [
+        2.8739094948999995,
+        34.637207635100005
+      ],
+      [
+        -18.25090628095,
+        71.15679566195
+      ],
+      [
+        15.39080950485,
+        109.38311750015
+      ],
+      [
+        12.418960752249998,
+        110.18255185874999
+      ],
+      [
+        22.439267394749997,
+        206.58837080225
+      ],
+      [
+        -33.99564287195,
+        60.031311466949994
+      ],
+      [
+        -0.93373197415,
+        1.07199806315
+      ],
+      [
+        -0.9234088527000001,
+        1.0497102447
+      ],
+      [
+        -0.34743502705,
+        1.05785362805
+      ],
+      [
+        0.635,
+        8.665000000000001
+      ]
+    ],
+    "required_sides": [
+      "L",
+      "R"
+    ],
+    "required_signals_by_stage": {
+      "calibration": [
+        "L.knee.arduino_ms",
+        "L.knee.central",
+        "L.knee.lateral",
+        "L.knee.medial",
+        "R.knee.arduino_ms",
+        "R.knee.central",
+        "R.knee.lateral",
+        "R.knee.medial"
+      ],
+      "features": [
+        "L.knee.arduino_ms",
+        "L.knee.central",
+        "L.knee.lateral",
+        "L.knee.medial",
+        "R.knee.arduino_ms",
+        "R.knee.central",
+        "R.knee.lateral",
+        "R.knee.medial"
+      ],
+      "inference": [
+        "L.knee.arduino_ms",
+        "L.knee.central",
+        "L.knee.lateral",
+        "L.knee.medial",
+        "R.knee.arduino_ms",
+        "R.knee.central",
+        "R.knee.lateral",
+        "R.knee.medial"
+      ],
+      "segmentation": [
+        "L.knee.arduino_ms",
+        "L.knee.central",
+        "L.knee.lateral",
+        "L.knee.medial",
+        "R.knee.arduino_ms",
+        "R.knee.central",
+        "R.knee.lateral",
+        "R.knee.medial"
+      ]
+    },
+    "reset_backtrack_s": 1.0,
+    "smoothing_samples": 25,
+    "units": "ohm",
+    "version": "textile_activity_v1"
+  },
+  "detector_tuning_on_training_sessions": [
+    {
+      "candidates_per_true_rep": 1.6868131868131868,
+      "merge_gap_s": 0.6,
+      "rep_recall": 0.9912087912087912,
+      "reps_found": 902,
+      "reps_total": 910,
+      "threshold_pct_per_s": 15.0
+    },
+    {
+      "candidates_per_true_rep": 1.4703296703296704,
+      "merge_gap_s": 0.8,
+      "rep_recall": 0.8527472527472527,
+      "reps_found": 776,
+      "reps_total": 910,
+      "threshold_pct_per_s": 15.0
+    },
+    {
+      "candidates_per_true_rep": 1.1692307692307693,
+      "merge_gap_s": 1.0,
+      "rep_recall": 0.6626373626373626,
+      "reps_found": 603,
+      "reps_total": 910,
+      "threshold_pct_per_s": 15.0
+    },
+    {
+      "candidates_per_true_rep": 0.832967032967033,
+      "merge_gap_s": 1.2,
+      "rep_recall": 0.49230769230769234,
+      "reps_found": 448,
+      "reps_total": 910,
+      "threshold_pct_per_s": 15.0
+    },
+    {
+      "candidates_per_true_rep": 1.531868131868132,
+      "merge_gap_s": 0.6,
+      "rep_recall": 0.987912087912088,
+      "reps_found": 899,
+      "reps_total": 910,
+      "threshold_pct_per_s": 20.0
+    },
+    {
+      "candidates_per_true_rep": 1.3714285714285714,
+      "merge_gap_s": 0.8,
+      "rep_recall": 0.9032967032967033,
+      "reps_found": 822,
+      "reps_total": 910,
+      "threshold_pct_per_s": 20.0
+    },
+    {
+      "candidates_per_true_rep": 1.1967032967032967,
+      "merge_gap_s": 1.0,
+      "rep_recall": 0.7901098901098901,
+      "reps_found": 719,
+      "reps_total": 910,
+      "threshold_pct_per_s": 20.0
+    },
+    {
+      "candidates_per_true_rep": 0.9285714285714286,
+      "merge_gap_s": 1.2,
+      "rep_recall": 0.6351648351648351,
+      "reps_found": 578,
+      "reps_total": 910,
+      "threshold_pct_per_s": 20.0
+    },
+    {
+      "candidates_per_true_rep": 1.3758241758241758,
+      "merge_gap_s": 0.6,
+      "rep_recall": 0.945054945054945,
+      "reps_found": 860,
+      "reps_total": 910,
+      "threshold_pct_per_s": 30.0
+    },
+    {
+      "candidates_per_true_rep": 1.2615384615384615,
+      "merge_gap_s": 0.8,
+      "rep_recall": 0.9131868131868132,
+      "reps_found": 831,
+      "reps_total": 910,
+      "threshold_pct_per_s": 30.0
+    },
+    {
+      "candidates_per_true_rep": 1.1571428571428573,
+      "merge_gap_s": 1.0,
+      "rep_recall": 0.8747252747252747,
+      "reps_found": 796,
+      "reps_total": 910,
+      "threshold_pct_per_s": 30.0
+    },
+    {
+      "candidates_per_true_rep": 1.0516483516483517,
+      "merge_gap_s": 1.2,
+      "rep_recall": 0.8252747252747252,
+      "reps_found": 751,
+      "reps_total": 910,
+      "threshold_pct_per_s": 30.0
+    },
+    {
+      "candidates_per_true_rep": 1.2824175824175825,
+      "merge_gap_s": 0.6,
+      "rep_recall": 0.8846153846153846,
+      "reps_found": 805,
+      "reps_total": 910,
+      "threshold_pct_per_s": 40.0
+    },
+    {
+      "candidates_per_true_rep": 1.1725274725274726,
+      "merge_gap_s": 0.8,
+      "rep_recall": 0.9054945054945055,
+      "reps_found": 824,
+      "reps_total": 910,
+      "threshold_pct_per_s": 40.0
+    },
+    {
+      "candidates_per_true_rep": 1.0736263736263736,
+      "merge_gap_s": 1.0,
+      "rep_recall": 0.8736263736263736,
+      "reps_found": 795,
+      "reps_total": 910,
+      "threshold_pct_per_s": 40.0
+    },
+    {
+      "candidates_per_true_rep": 1.021978021978022,
+      "merge_gap_s": 1.2,
+      "rep_recall": 0.8747252747252747,
+      "reps_found": 796,
+      "reps_total": 910,
+      "threshold_pct_per_s": 40.0
+    }
+  ]
+}

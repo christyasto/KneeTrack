@@ -1,0 +1,29 @@
+21:34:28 train: 300 sessions, 140002 windows
+21:34:28 validation: 30 sessions, 70682 windows
+21:34:28 test: 30 sessions, 74012 windows
+21:34:28 tuning 12 forests (40 trees each)
+21:36:01   forest W=1.0s all        leaf= 5: validation macro-F1 0.802 (283866 nodes)
+21:36:01   forest W=1.0s all        leaf=20: validation macro-F1 0.805 (145674 nodes)
+21:36:01   forest W=1.0s shape_only leaf= 5: validation macro-F1 0.756 (356166 nodes)
+21:36:01   forest W=1.0s shape_only leaf=20: validation macro-F1 0.749 (168818 nodes)
+21:36:01   forest W=2.0s all        leaf= 5: validation macro-F1 0.822 (274088 nodes)
+21:36:01   forest W=2.0s all        leaf=20: validation macro-F1 0.816 (146418 nodes)
+21:36:01   forest W=2.0s shape_only leaf= 5: validation macro-F1 0.788 (359650 nodes)
+21:36:01   forest W=2.0s shape_only leaf=20: validation macro-F1 0.778 (172510 nodes)
+21:36:01   forest W=3.0s all        leaf= 5: validation macro-F1 0.783 (282496 nodes)
+21:36:01   forest W=3.0s all        leaf=20: validation macro-F1 0.793 (150076 nodes)
+21:36:01   forest W=3.0s shape_only leaf= 5: validation macro-F1 0.758 (365696 nodes)
+21:36:01   forest W=3.0s shape_only leaf=20: validation macro-F1 0.755 (179048 nodes)
+21:36:01   smoothing  1 guesses (0.1 s): validation macro-F1 0.822
+21:36:01   smoothing  3 guesses (0.3 s): validation macro-F1 0.818
+21:36:01   smoothing  5 guesses (0.5 s): validation macro-F1 0.805
+21:36:01   smoothing 10 guesses (1.0 s): validation macro-F1 0.745
+21:36:10 chosen on validation: {'window_s': 2.0, 'feature_set': 'all', 'min_samples_leaf': 5, 'smoothing_frames': 1, 'validation_macro_f1': 0.8218213610922701}
+21:38:06 exported build/live_window/live_window_model.npz (3348 kB); live replay agrees with batch on 100.0% of 1103 guesses; forest 2.7 ms per guess
+21:38:06 TEST (P08, 30 sessions, 74012 live guesses): macro-F1 0.740 [0.732-0.748]
+21:38:06   majority (always none): 0.202
+21:38:06   movement rule (moving -> heel_slide): 0.277
+21:38:06   softmax regression (same features, same smoothing): 0.578
+21:38:06   random forest without smoothing: 0.740
+21:38:06   reps: right and holding before the rep ends in 89%, median 0.1 s after the rep starts (median rep 2.2 s); majority vote per rep accuracy 0.78
+21:38:06 done in 3.8 min -> D:\MASTERS\61.501 Prod ML\MLProject\knee-rehab-ml\reports\live_window

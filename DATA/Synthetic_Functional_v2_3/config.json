@@ -1,0 +1,108 @@
+{
+  "version": "functional-scenarios-v2.3.0",
+  "master_seed": 2026111302,
+  "session_design": "unpaired",
+  "donor_offset_per_class": 2,
+  "counts": {
+    "baseline": 100,
+    "moderate": 100,
+    "severe": 100
+  },
+  "train_people": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06"
+  ],
+  "excluded_from_generation": [
+    "P07",
+    "P08"
+  ],
+  "exercises": [
+    "heel_slide",
+    "seated_knee_extension",
+    "sit_to_stand"
+  ],
+  "phase_points": 201,
+  "output_hz": 100,
+  "smoothing_points": 9,
+  "forward_ridge_alpha": 0.01,
+  "history_time_constant_s": 0.3,
+  "retained_excursion": {
+    "baseline": [
+      1.0,
+      1.0
+    ],
+    "moderate": [
+      0.65,
+      0.9
+    ],
+    "severe": [
+      0.35,
+      0.7
+    ]
+  },
+  "limitation_duration_multiplier": {
+    "baseline": [
+      1.0,
+      1.0
+    ],
+    "moderate": [
+      1.1,
+      1.5
+    ],
+    "severe": [
+      1.3,
+      2.0
+    ]
+  },
+  "extra_dwell_s": {
+    "baseline": [
+      0.0,
+      0.0
+    ],
+    "moderate": [
+      0.0,
+      0.5
+    ],
+    "severe": [
+      0.3,
+      1.5
+    ]
+  },
+  "baseline_speed_multiplier": [
+    0.85,
+    1.15
+  ],
+  "slow_baseline_probability": 0.15,
+  "slow_baseline_multiplier": [
+    1.15,
+    1.45
+  ],
+  "per_rep_excursion_jitter": 0.025,
+  "nuisance_log_baseline_bound": 0.02,
+  "nuisance_log_response_gain_bound": 0.03,
+  "nuisance_log_drift_bound": 0.01,
+  "maximum_forward_log_change": 1.3862943611198906,
+  "label_meaning": "Designed functional-limitation scenarios; not clinical severity or diagnosis",
+  "representation": "Separate per-leg repetition profiles, not 44-column raw IMU exports",
+  "assumptions": [
+    "Sessions are unpaired: each (class, number) session has its own random draws, and the baseline, moderate and severe sessions with the same number use three different donors.",
+    "Every class is balanced over the six training donors (16-17 sessions each), so donor identity carries no class information.",
+    "Parameter ranges are engineering scenario definitions, not medically validated thresholds.",
+    "A class-independent sensor renderer is used for baseline, moderate and severe.",
+    "A pooled log-resistance forward model estimates changes; donor residual profiles are transported along phase.",
+    "Unaffected legs retain baseline movement labels even within a severe session.",
+    "All generated sessions are training-only descendants of six real donors.",
+    "Sit-to-stand preserves donor excursion and uses common timing/measurement variation; its severity is not_modelled in every scenario.",
+    "Only heel slides and seated extensions carry simulated severity labels.",
+    "All three exercises and scenario classes share the renderer, time grid, precision and source-session R0 normalization.",
+    "v2.3: healthy timing is centred on the source recording's own speed (0.85-1.15x); 15% of sessions are slower healthy movers (1.15-1.45x). Moderate and severe slowing is applied on top, unchanged from v2.2."
+  ],
+  "severity_exercises": [
+    "heel_slide",
+    "seated_knee_extension"
+  ]
+}

@@ -1,0 +1,113 @@
+dataset Synthetic_Functional_v2_3; 12 worker processes
+train 8976 reps from 300 simulated sessions; validation 900; test 930
+A. Exercise recognition, raw features
+  majority (baseline)        tuning F1 0.169 (sd 0.003)  test F1 0.175 [95% CI 0.17-0.17]  sklearn nan  {}
+  duration only (baseline)   tuning F1 0.568 (sd 0.038)  test F1 0.520 [95% CI 0.46-0.57]  sklearn 0.520  {'max_depth': 4}
+  softmax regression         tuning F1 0.622 (sd 0.100)  test F1 0.730 [95% CI 0.71-0.75]  sklearn 0.729  {'l2': 0.01}
+  linear SVM (hinge loss)    tuning F1 0.612 (sd 0.103)  test F1 0.600 [95% CI 0.58-0.63]  sklearn 0.600  {'l2': 0.1}
+  naive Bayes                tuning F1 0.610 (sd 0.132)  test F1 0.738 [95% CI 0.72-0.75]  sklearn 0.738  {}
+  PCA + naive Bayes          tuning F1 0.583 (sd 0.165)  test F1 0.792 [95% CI 0.79-0.80]  sklearn 0.792  {'n_components': 0.95}
+  k-nearest neighbours       tuning F1 0.608 (sd 0.112)  test F1 0.570 [95% CI 0.54-0.60]  sklearn 0.570  {'k': 31}
+  decision tree              tuning F1 0.645 (sd 0.046)  test F1 0.656 [95% CI 0.61-0.70]  sklearn 0.656  {'max_depth': 3, 'min_samples_leaf': 20}
+  random forest              tuning F1 0.640 (sd 0.116)  test F1 0.531 [95% CI 0.52-0.55]  sklearn 0.577  {'max_depth': None, 'min_samples_leaf': 1, 'max_features': 'sqrt'}
+A. Exercise recognition, session-normalised features
+  majority (baseline)        tuning F1 0.169 (sd 0.003)  test F1 0.175 [95% CI 0.17-0.17]  sklearn nan  {}
+  duration only (baseline)   tuning F1 0.560 (sd 0.049)  test F1 0.361 [95% CI 0.33-0.39]  sklearn 0.361  {'max_depth': 4}
+  softmax regression         tuning F1 0.739 (sd 0.071)  test F1 0.759 [95% CI 0.74-0.78]  sklearn 0.759  {'l2': 0.1}
+  linear SVM (hinge loss)    tuning F1 0.731 (sd 0.073)  test F1 0.745 [95% CI 0.73-0.76]  sklearn 0.745  {'l2': 0.1}
+  naive Bayes                tuning F1 0.731 (sd 0.085)  test F1 0.745 [95% CI 0.71-0.78]  sklearn 0.745  {}
+  PCA + naive Bayes          tuning F1 0.713 (sd 0.062)  test F1 0.747 [95% CI 0.71-0.78]  sklearn 0.747  {'n_components': 0.9}
+  k-nearest neighbours       tuning F1 0.664 (sd 0.125)  test F1 0.833 [95% CI 0.81-0.85]  sklearn 0.833  {'k': 31}
+  decision tree              tuning F1 0.690 (sd 0.103)  test F1 0.689 [95% CI 0.65-0.73]  sklearn 0.687  {'max_depth': 12, 'min_samples_leaf': 20}
+  random forest              tuning F1 0.763 (sd 0.081)  test F1 0.872 [95% CI 0.85-0.89]  sklearn 0.857  {'max_depth': None, 'min_samples_leaf': 1, 'max_features': 'sqrt'}
+  selected: random forest on session-normalised features
+B. Severity, heel_slide
+  [raw features]
+  majority (baseline)        tuning F1 0.237 (sd 0.006)  test F1 0.252 [95% CI 0.22-0.28]  sklearn nan  {}
+  duration only (baseline)   tuning F1 0.615 (sd 0.118)  test F1 0.669 [95% CI 0.59-0.74]  sklearn 0.669  {'max_depth': 4}
+  softmax regression         tuning F1 0.633 (sd 0.095)  test F1 0.721 [95% CI 0.62-0.81]  sklearn 0.721  {'l2': 0.1}
+  linear SVM (hinge loss)    tuning F1 0.551 (sd 0.085)  test F1 0.698 [95% CI 0.62-0.76]  sklearn 0.675  {'l2': 0.01}
+  naive Bayes                tuning F1 0.547 (sd 0.177)  test F1 0.640 [95% CI 0.53-0.75]  sklearn 0.640  {}
+  PCA + naive Bayes          tuning F1 0.582 (sd 0.081)  test F1 0.635 [95% CI 0.57-0.72]  sklearn 0.635  {'n_components': 0.9}
+  k-nearest neighbours       tuning F1 0.595 (sd 0.103)  test F1 0.584 [95% CI 0.50-0.67]  sklearn 0.584  {'k': 15}
+  decision tree              tuning F1 0.639 (sd 0.124)  test F1 0.627 [95% CI 0.54-0.70]  sklearn 0.627  {'max_depth': 5, 'min_samples_leaf': 1}
+  random forest              tuning F1 0.647 (sd 0.113)  test F1 0.735 [95% CI 0.65-0.80]  sklearn 0.703  {'max_depth': None, 'min_samples_leaf': 5, 'max_features': 0.5}
+  [session-normalised features]
+  majority (baseline)        tuning F1 0.237 (sd 0.006)  test F1 0.252 [95% CI 0.22-0.28]  sklearn nan  {}
+  duration only (baseline)   tuning F1 0.622 (sd 0.043)  test F1 0.333 [95% CI 0.29-0.38]  sklearn 0.333  {'max_depth': 2}
+  softmax regression         tuning F1 0.602 (sd 0.047)  test F1 0.626 [95% CI 0.53-0.73]  sklearn 0.626  {'l2': 0.01}
+  linear SVM (hinge loss)    tuning F1 0.555 (sd 0.057)  test F1 0.530 [95% CI 0.45-0.61]  sklearn 0.530  {'l2': 0.001}
+  naive Bayes                tuning F1 0.638 (sd 0.094)  test F1 0.645 [95% CI 0.55-0.75]  sklearn 0.645  {}
+  PCA + naive Bayes          tuning F1 0.567 (sd 0.074)  test F1 0.617 [95% CI 0.52-0.73]  sklearn 0.617  {'n_components': 0.9}
+  k-nearest neighbours       tuning F1 0.572 (sd 0.082)  test F1 0.472 [95% CI 0.41-0.54]  sklearn 0.472  {'k': 31}
+  decision tree              tuning F1 0.584 (sd 0.058)  test F1 0.562 [95% CI 0.46-0.67]  sklearn 0.562  {'max_depth': None, 'min_samples_leaf': 20}
+  random forest              tuning F1 0.646 (sd 0.084)  test F1 0.554 [95% CI 0.46-0.66]  sklearn 0.565  {'max_depth': None, 'min_samples_leaf': 1, 'max_features': 0.5}
+B. Severity, seated_knee_extension
+  [raw features]
+  majority (baseline)        tuning F1 0.237 (sd 0.006)  test F1 0.250 [95% CI 0.22-0.28]  sklearn nan  {}
+  duration only (baseline)   tuning F1 0.728 (sd 0.117)  test F1 0.672 [95% CI 0.58-0.74]  sklearn 0.672  {'max_depth': 2}
+  softmax regression         tuning F1 0.757 (sd 0.081)  test F1 0.618 [95% CI 0.50-0.71]  sklearn 0.609  {'l2': 0.0001}
+  linear SVM (hinge loss)    tuning F1 0.695 (sd 0.056)  test F1 0.512 [95% CI 0.43-0.56]  sklearn 0.510  {'l2': 0.001}
+  naive Bayes                tuning F1 0.662 (sd 0.104)  test F1 0.543 [95% CI 0.45-0.62]  sklearn 0.543  {}
+  PCA + naive Bayes          tuning F1 0.635 (sd 0.142)  test F1 0.515 [95% CI 0.42-0.57]  sklearn 0.515  {'n_components': 0.95}
+  k-nearest neighbours       tuning F1 0.636 (sd 0.077)  test F1 0.598 [95% CI 0.51-0.67]  sklearn 0.598  {'k': 31}
+  decision tree              tuning F1 0.717 (sd 0.104)  test F1 0.672 [95% CI 0.58-0.74]  sklearn 0.672  {'max_depth': 3, 'min_samples_leaf': 1}
+  random forest              tuning F1 0.708 (sd 0.045)  test F1 0.682 [95% CI 0.58-0.76]  sklearn 0.662  {'max_depth': None, 'min_samples_leaf': 5, 'max_features': 0.5}
+  [session-normalised features]
+  majority (baseline)        tuning F1 0.237 (sd 0.006)  test F1 0.250 [95% CI 0.22-0.28]  sklearn nan  {}
+  duration only (baseline)   tuning F1 0.588 (sd 0.024)  test F1 0.635 [95% CI 0.57-0.68]  sklearn 0.635  {'max_depth': 3}
+  softmax regression         tuning F1 0.656 (sd 0.056)  test F1 0.549 [95% CI 0.48-0.60]  sklearn 0.553  {'l2': 0.001}
+  linear SVM (hinge loss)    tuning F1 0.578 (sd 0.035)  test F1 0.448 [95% CI 0.37-0.50]  sklearn 0.445  {'l2': 0.001}
+  naive Bayes                tuning F1 0.610 (sd 0.081)  test F1 0.641 [95% CI 0.57-0.69]  sklearn 0.641  {}
+  PCA + naive Bayes          tuning F1 0.586 (sd 0.057)  test F1 0.539 [95% CI 0.48-0.59]  sklearn 0.539  {'n_components': 0.95}
+  k-nearest neighbours       tuning F1 0.594 (sd 0.071)  test F1 0.536 [95% CI 0.48-0.58]  sklearn 0.536  {'k': 1}
+  decision tree              tuning F1 0.637 (sd 0.074)  test F1 0.390 [95% CI 0.33-0.45]  sklearn 0.390  {'max_depth': 8, 'min_samples_leaf': 20}
+  random forest              tuning F1 0.667 (sd 0.071)  test F1 0.532 [95% CI 0.47-0.58]  sklearn 0.534  {'max_depth': None, 'min_samples_leaf': 5, 'max_features': 0.5}
+C. Range of motion (regression)
+  held-out group P01: mean per exercise 13.5, ridge regression 11.4, decision tree 10.6, random forest 10.8, random forest (sklearn twin) 11.0
+  held-out group P02: mean per exercise 15.3, ridge regression 7.1, decision tree 14.9, random forest 13.8, random forest (sklearn twin) 14.1
+  held-out group P03: mean per exercise 12.5, ridge regression 9.9, decision tree 10.8, random forest 9.3, random forest (sklearn twin) 9.2
+  held-out group P04: mean per exercise 14.8, ridge regression 9.9, decision tree 12.3, random forest 9.6, random forest (sklearn twin) 9.0
+  held-out group P05: mean per exercise 13.0, ridge regression 9.0, decision tree 12.1, random forest 10.4, random forest (sklearn twin) 9.8
+  held-out group P06: mean per exercise 13.2, ridge regression 7.7, decision tree 11.1, random forest 7.7, random forest (sklearn twin) 6.8
+E. Loss curves and learning curve
+  softmax: 1720 steps, loss 1.099 -> 0.250; linear SVM: 5000 steps, objective 3.000 -> 0.681
+   15 sessions: train 0.947  validation 0.867  test 0.759
+   30 sessions: train 0.927  validation 0.879  test 0.741
+   60 sessions: train 0.918  validation 0.891  test 0.793
+  120 sessions: train 0.913  validation 0.904  test 0.777
+  200 sessions: train 0.915  validation 0.884  test 0.788
+  300 sessions: train 0.909  validation 0.895  test 0.789
+F. Unfamiliar-rep detector (Gaussian mixture, EM)
+  components: 1: BIC 275,992 / held-out log-lik -22.42, 2: BIC 237,792 / held-out log-lik -26.84, 3: BIC 210,594 / held-out log-lik -30.71, 4: BIC 192,134 / held-out log-lik -32.23 -> 1 (by held-out log-likelihood; BIC alone would pick 4)
+  validation reps (normal)                                     0.0% of 900 reps flagged
+  test reps (normal)                                           3.8% of 930 reps flagged
+  sensor drift: resistance level +10% (simulated)              3.8% of 930 reps flagged
+  sensor drift: resistance level +25% (simulated)              4.3% of 930 reps flagged
+  loose brace: central sensor signal halved (simulated)       37.6% of 930 reps flagged
+  new movement: sit-to-stand, detector trained without it      0.0% of 300 reps flagged
+    (same detector, familiar heel slides / knee extensions)    4.8% of 630 reps flagged
+  exercise accuracy on test reps: flagged 0.06 vs not flagged 0.81
+D. Logic checks
+  [OK] data, heel_slide: median rep duration (s) baseline/moderate/severe: 2.11 / 2.82 / 4.24 (expected increasing)
+  [OK] data, heel_slide: median range of motion (deg) baseline/moderate/severe: 112 / 86 / 58 (expected decreasing)
+  [OK] model (random forest), heel_slide: mean duration of test reps predicted baseline/moderate/severe: 1.91 / 2.85 / 4.33 (expected increasing)
+  [OK] model (random forest), heel_slide: share called baseline, true moderate vs true severe: 46% vs 0% (expected severe missed less often than moderate)
+  [OK] range-of-motion model, heel_slide: mean predicted ROM (deg) baseline/moderate/severe: 102 / 87 / 68 (expected decreasing)
+  [OK] data, seated_knee_extension: median rep duration (s) baseline/moderate/severe: 1.40 / 2.00 / 3.16 (expected increasing)
+  [OK] data, seated_knee_extension: median range of motion (deg) baseline/moderate/severe: 68 / 52 / 36 (expected decreasing)
+  [OK] model (softmax regression), seated_knee_extension: mean duration of test reps predicted baseline/moderate/severe: 1.33 / 2.25 / 5.55 (expected increasing)
+  [OK] model (softmax regression), seated_knee_extension: share called baseline, true moderate vs true severe: 56% vs 0% (expected severe missed less often than moderate)
+  [OK] range-of-motion model, seated_knee_extension: mean predicted ROM (deg) baseline/moderate/severe: 65 / 54 / 37 (expected decreasing)
+  [OK] exercise: best tuning macro-F1, raw vs session-normalised: 0.645 vs 0.763 (expected normalisation helps (it removes each person's offset))
+  [OK] exercise, selected model: recall of heel_slide on test: 0.95 (expected at least 0.5)
+  [OK] exercise, selected model: recall of seated_knee_extension on test: 0.90 (expected at least 0.5)
+  [OK] exercise, selected model: recall of sit_to_stand on test: 0.76 (expected at least 0.5)
+  [OK] exercise: every real model beats the majority baseline on test: worst 0.53 vs majority 0.17 (expected all above)
+  [OK] learning curve: test macro-F1 gain from fewest to all sessions: +0.030 (expected not negative)
+  [OK] learning curve: training minus test macro-F1 at full size: 0.120 (expected small gap (< 0.15) = no heavy overfitting)
+  [OK] unfamiliar reps: normal test reps flagged: 3.8% (expected low (< 10%))
+  [OK] unfamiliar reps: loose brace (weak central signal) flagged: 37.6% (expected far more than normal reps)
+  [INFO] level drift flagged per rep: 4.3% (caught by the batch drift check instead)
+  [FLAG] unfamiliar reps: never-seen movement flagged: 0.0% (expected far more than normal reps)
+  [OK] unfamiliar reps: exercise accuracy, flagged vs not flagged: 0.06 vs 0.81 (expected flagged reps are harder)

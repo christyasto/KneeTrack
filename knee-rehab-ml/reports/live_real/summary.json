@@ -1,0 +1,25 @@
+{
+  "live_sessions": 14,
+  "study_sessions": 16,
+  "people": 8,
+  "window_s": 1.0,
+  "leaf": 5,
+  "trees": 40,
+  "memory": {
+    "hold_factor": 0.0,
+    "boost": 4.0
+  },
+  "demo_memory": {
+    "hold_factor": 0.0,
+    "boost": 1.0
+  },
+  "leave_one_person_out_mean": {
+    "simulation_model": 0.23676374006659134,
+    "real_model": 0.7004898417095573,
+    "real_model_shown": 0.7874193643466332
+  },
+  "live_sessions_mean": {
+    "live only": 0.8189656033587511,
+    "live + study": 0.817810101454496
+  }
+}

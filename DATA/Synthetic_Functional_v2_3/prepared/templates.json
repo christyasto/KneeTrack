@@ -1,0 +1,5766 @@
+{
+  "records": [
+    {
+      "key": "S10_L_sit_to_stand_1",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        30.55,
+        20.16,
+        35.85
+      ],
+      "duration_s": 2.9400000000000004,
+      "angle_min_deg": 6.379383719884325,
+      "angle_max_deg": 83.01751339265542
+    },
+    {
+      "key": "S10_L_sit_to_stand_2",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        30.55,
+        20.16,
+        35.85
+      ],
+      "duration_s": 2.8389999999999995,
+      "angle_min_deg": 5.968630184022173,
+      "angle_max_deg": 81.24036793163143
+    },
+    {
+      "key": "S10_L_sit_to_stand_3",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        30.55,
+        20.16,
+        35.85
+      ],
+      "duration_s": 2.91,
+      "angle_min_deg": 7.209728782024834,
+      "angle_max_deg": 82.86784042499139
+    },
+    {
+      "key": "S10_L_sit_to_stand_4",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        30.55,
+        20.16,
+        35.85
+      ],
+      "duration_s": 3.1000000000000014,
+      "angle_min_deg": 7.782136589142233,
+      "angle_max_deg": 83.28802007502101
+    },
+    {
+      "key": "S10_L_sit_to_stand_5",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        30.55,
+        20.16,
+        35.85
+      ],
+      "duration_s": 2.889999999999997,
+      "angle_min_deg": 8.843024769852379,
+      "angle_max_deg": 81.87503902104054
+    },
+    {
+      "key": "S10_L_seated_knee_extension_1",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        30.55,
+        20.16,
+        35.85
+      ],
+      "duration_s": 1.3939999999999984,
+      "angle_min_deg": 4.155783057746195,
+      "angle_max_deg": 74.92845857108883
+    },
+    {
+      "key": "S10_L_seated_knee_extension_2",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        30.55,
+        20.16,
+        35.85
+      ],
+      "duration_s": 1.341000000000001,
+      "angle_min_deg": 8.173169184941166,
+      "angle_max_deg": 78.37224698408951
+    },
+    {
+      "key": "S10_L_seated_knee_extension_3",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        30.55,
+        20.16,
+        35.85
+      ],
+      "duration_s": 1.3329999999999984,
+      "angle_min_deg": 6.456033672148093,
+      "angle_max_deg": 77.4888117828982
+    },
+    {
+      "key": "S10_L_seated_knee_extension_4",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        30.55,
+        20.16,
+        35.85
+      ],
+      "duration_s": 1.1929999999999978,
+      "angle_min_deg": 6.242293662820151,
+      "angle_max_deg": 78.98437232750697
+    },
+    {
+      "key": "S10_L_seated_knee_extension_5",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        30.55,
+        20.16,
+        35.85
+      ],
+      "duration_s": 1.2729999999999961,
+      "angle_min_deg": 4.713452518269563,
+      "angle_max_deg": 80.20610665731103
+    },
+    {
+      "key": "S10_L_heel_slide_1",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        30.55,
+        20.16,
+        35.85
+      ],
+      "duration_s": 1.9879999999999995,
+      "angle_min_deg": 17.75558049933884,
+      "angle_max_deg": 128.32409323414944
+    },
+    {
+      "key": "S10_L_heel_slide_2",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        30.55,
+        20.16,
+        35.85
+      ],
+      "duration_s": 1.9059999999999917,
+      "angle_min_deg": 21.966756264967717,
+      "angle_max_deg": 121.67433884799395
+    },
+    {
+      "key": "S10_L_heel_slide_3",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        30.55,
+        20.16,
+        35.85
+      ],
+      "duration_s": 1.88900000000001,
+      "angle_min_deg": 21.577852701257537,
+      "angle_max_deg": 124.29356384482557
+    },
+    {
+      "key": "S10_L_heel_slide_4",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        30.55,
+        20.16,
+        35.85
+      ],
+      "duration_s": 1.6670000000000016,
+      "angle_min_deg": 23.538815593072282,
+      "angle_max_deg": 124.02232628175211
+    },
+    {
+      "key": "S10_L_heel_slide_5",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        30.55,
+        20.16,
+        35.85
+      ],
+      "duration_s": 1.907999999999987,
+      "angle_min_deg": 19.783454939549408,
+      "angle_max_deg": 121.62116666231513
+    },
+    {
+      "key": "S10_R_sit_to_stand_1",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        50.21,
+        24.15,
+        32.56
+      ],
+      "duration_s": 2.985,
+      "angle_min_deg": 6.7070317026787505,
+      "angle_max_deg": 81.95467441439654
+    },
+    {
+      "key": "S10_R_sit_to_stand_2",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        50.21,
+        24.15,
+        32.56
+      ],
+      "duration_s": 2.8359999999999994,
+      "angle_min_deg": 6.178843474080729,
+      "angle_max_deg": 81.48726462243724
+    },
+    {
+      "key": "S10_R_sit_to_stand_3",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        50.21,
+        24.15,
+        32.56
+      ],
+      "duration_s": 2.9239999999999995,
+      "angle_min_deg": 5.582146486927685,
+      "angle_max_deg": 83.44499809033094
+    },
+    {
+      "key": "S10_R_sit_to_stand_4",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        50.21,
+        24.15,
+        32.56
+      ],
+      "duration_s": 3.123000000000001,
+      "angle_min_deg": 5.374847131312642,
+      "angle_max_deg": 81.37100746779242
+    },
+    {
+      "key": "S10_R_sit_to_stand_5",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        50.21,
+        24.15,
+        32.56
+      ],
+      "duration_s": 2.853999999999999,
+      "angle_min_deg": 4.290655878798196,
+      "angle_max_deg": 81.34262122891592
+    },
+    {
+      "key": "S10_R_seated_knee_extension_1",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        50.21,
+        24.15,
+        32.56
+      ],
+      "duration_s": 1.5559999999999974,
+      "angle_min_deg": 4.528584028945812,
+      "angle_max_deg": 76.59819924183965
+    },
+    {
+      "key": "S10_R_seated_knee_extension_2",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        50.21,
+        24.15,
+        32.56
+      ],
+      "duration_s": 1.4000000000000057,
+      "angle_min_deg": 9.441762495805708,
+      "angle_max_deg": 77.69450506461011
+    },
+    {
+      "key": "S10_R_seated_knee_extension_3",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        50.21,
+        24.15,
+        32.56
+      ],
+      "duration_s": 1.3629999999999995,
+      "angle_min_deg": 7.327494335772717,
+      "angle_max_deg": 72.72982808036818
+    },
+    {
+      "key": "S10_R_seated_knee_extension_4",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        50.21,
+        24.15,
+        32.56
+      ],
+      "duration_s": 1.4529999999999959,
+      "angle_min_deg": 6.771928767579592,
+      "angle_max_deg": 76.25233507270231
+    },
+    {
+      "key": "S10_R_seated_knee_extension_5",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        50.21,
+        24.15,
+        32.56
+      ],
+      "duration_s": 1.2390000000000043,
+      "angle_min_deg": 7.119098071490024,
+      "angle_max_deg": 75.15042791963553
+    },
+    {
+      "key": "S10_R_heel_slide_1",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        50.21,
+        24.15,
+        32.56
+      ],
+      "duration_s": 2.3349999999999937,
+      "angle_min_deg": 11.92806196808732,
+      "angle_max_deg": 107.30837725216874
+    },
+    {
+      "key": "S10_R_heel_slide_2",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        50.21,
+        24.15,
+        32.56
+      ],
+      "duration_s": 1.929000000000002,
+      "angle_min_deg": 15.051042325892546,
+      "angle_max_deg": 118.46693169993452
+    },
+    {
+      "key": "S10_R_heel_slide_3",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        50.21,
+        24.15,
+        32.56
+      ],
+      "duration_s": 2.1049999999999898,
+      "angle_min_deg": 17.342245384615637,
+      "angle_max_deg": 118.83127191317081
+    },
+    {
+      "key": "S10_R_heel_slide_4",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        50.21,
+        24.15,
+        32.56
+      ],
+      "duration_s": 1.9549999999999983,
+      "angle_min_deg": 18.328136021346978,
+      "angle_max_deg": 120.0574937186457
+    },
+    {
+      "key": "S10_R_heel_slide_5",
+      "person_id": "P01",
+      "source_session_id": "S10",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        50.21,
+        24.15,
+        32.56
+      ],
+      "duration_s": 1.8770000000000095,
+      "angle_min_deg": 13.253646703860863,
+      "angle_max_deg": 118.10335822178713
+    },
+    {
+      "key": "S11_L_sit_to_stand_1",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        31.15,
+        22.23,
+        39.91
+      ],
+      "duration_s": 2.6169999999999995,
+      "angle_min_deg": 7.150189249353545,
+      "angle_max_deg": 87.14286464645355
+    },
+    {
+      "key": "S11_L_sit_to_stand_2",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        31.15,
+        22.23,
+        39.91
+      ],
+      "duration_s": 2.103999999999999,
+      "angle_min_deg": 7.694480038326973,
+      "angle_max_deg": 90.37888267422795
+    },
+    {
+      "key": "S11_L_sit_to_stand_3",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        31.15,
+        22.23,
+        39.91
+      ],
+      "duration_s": 2.0200000000000014,
+      "angle_min_deg": 8.75585981267172,
+      "angle_max_deg": 90.10643154440254
+    },
+    {
+      "key": "S11_L_sit_to_stand_4",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        31.15,
+        22.23,
+        39.91
+      ],
+      "duration_s": 2.3329999999999984,
+      "angle_min_deg": 10.667058815949517,
+      "angle_max_deg": 91.77486216690697
+    },
+    {
+      "key": "S11_L_sit_to_stand_5",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        31.15,
+        22.23,
+        39.91
+      ],
+      "duration_s": 2.184000000000001,
+      "angle_min_deg": 7.065062662741015,
+      "angle_max_deg": 92.97198160255846
+    },
+    {
+      "key": "S11_L_seated_knee_extension_1",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        31.15,
+        22.23,
+        39.91
+      ],
+      "duration_s": 0.9139999999999944,
+      "angle_min_deg": 21.29637347196926,
+      "angle_max_deg": 85.43605718088556
+    },
+    {
+      "key": "S11_L_seated_knee_extension_2",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        31.15,
+        22.23,
+        39.91
+      ],
+      "duration_s": 1.0769999999999982,
+      "angle_min_deg": 19.96242926288408,
+      "angle_max_deg": 86.35956273839028
+    },
+    {
+      "key": "S11_L_seated_knee_extension_3",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        31.15,
+        22.23,
+        39.91
+      ],
+      "duration_s": 0.9949999999999974,
+      "angle_min_deg": 19.3867875982404,
+      "angle_max_deg": 88.22689562003094
+    },
+    {
+      "key": "S11_L_seated_knee_extension_4",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        31.15,
+        22.23,
+        39.91
+      ],
+      "duration_s": 1.091000000000001,
+      "angle_min_deg": 19.28817376375179,
+      "angle_max_deg": 83.74093568742958
+    },
+    {
+      "key": "S11_L_seated_knee_extension_5",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        31.15,
+        22.23,
+        39.91
+      ],
+      "duration_s": 1.0079999999999956,
+      "angle_min_deg": 19.03561537009705,
+      "angle_max_deg": 85.44969810818246
+    },
+    {
+      "key": "S11_L_heel_slide_1",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        31.15,
+        22.23,
+        39.91
+      ],
+      "duration_s": 1.774000000000001,
+      "angle_min_deg": 14.799255516980377,
+      "angle_max_deg": 125.32217655195664
+    },
+    {
+      "key": "S11_L_heel_slide_2",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        31.15,
+        22.23,
+        39.91
+      ],
+      "duration_s": 2.0670000000000073,
+      "angle_min_deg": 13.009582939906714,
+      "angle_max_deg": 126.2348892085342
+    },
+    {
+      "key": "S11_L_heel_slide_3",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        31.15,
+        22.23,
+        39.91
+      ],
+      "duration_s": 2.075000000000003,
+      "angle_min_deg": 14.387169039681897,
+      "angle_max_deg": 129.6924804024246
+    },
+    {
+      "key": "S11_L_heel_slide_4",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        31.15,
+        22.23,
+        39.91
+      ],
+      "duration_s": 1.9720000000000084,
+      "angle_min_deg": 13.828879195694705,
+      "angle_max_deg": 127.19156783668446
+    },
+    {
+      "key": "S11_L_heel_slide_5",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        31.15,
+        22.23,
+        39.91
+      ],
+      "duration_s": 2.1720000000000113,
+      "angle_min_deg": 12.9674491305652,
+      "angle_max_deg": 127.804572922511
+    },
+    {
+      "key": "S11_R_sit_to_stand_1",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        60.26,
+        30.185000000000002,
+        37.125
+      ],
+      "duration_s": 2.5489999999999995,
+      "angle_min_deg": 6.226954836024667,
+      "angle_max_deg": 82.10110436901283
+    },
+    {
+      "key": "S11_R_sit_to_stand_2",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        60.26,
+        30.185000000000002,
+        37.125
+      ],
+      "duration_s": 2.0229999999999997,
+      "angle_min_deg": 8.677112465539963,
+      "angle_max_deg": 86.67611600647487
+    },
+    {
+      "key": "S11_R_sit_to_stand_3",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        60.26,
+        30.185000000000002,
+        37.125
+      ],
+      "duration_s": 1.9719999999999995,
+      "angle_min_deg": 8.336513434974421,
+      "angle_max_deg": 86.65190482229019
+    },
+    {
+      "key": "S11_R_sit_to_stand_4",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        60.26,
+        30.185000000000002,
+        37.125
+      ],
+      "duration_s": 2.2750000000000004,
+      "angle_min_deg": 9.075783290623574,
+      "angle_max_deg": 88.06476940995407
+    },
+    {
+      "key": "S11_R_sit_to_stand_5",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        60.26,
+        30.185000000000002,
+        37.125
+      ],
+      "duration_s": 2.126999999999999,
+      "angle_min_deg": 7.50798326642073,
+      "angle_max_deg": 87.88952530648184
+    },
+    {
+      "key": "S11_R_seated_knee_extension_1",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        60.26,
+        30.185000000000002,
+        37.125
+      ],
+      "duration_s": 1.365000000000002,
+      "angle_min_deg": 16.94263025309211,
+      "angle_max_deg": 81.97021540231715
+    },
+    {
+      "key": "S11_R_seated_knee_extension_2",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        60.26,
+        30.185000000000002,
+        37.125
+      ],
+      "duration_s": 1.3000000000000007,
+      "angle_min_deg": 16.273768696475827,
+      "angle_max_deg": 80.2313975721403
+    },
+    {
+      "key": "S11_R_seated_knee_extension_3",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        60.26,
+        30.185000000000002,
+        37.125
+      ],
+      "duration_s": 1.2690000000000055,
+      "angle_min_deg": 17.034275801778314,
+      "angle_max_deg": 81.3102397772638
+    },
+    {
+      "key": "S11_R_seated_knee_extension_4",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        60.26,
+        30.185000000000002,
+        37.125
+      ],
+      "duration_s": 1.3340000000000032,
+      "angle_min_deg": 15.645273313393849,
+      "angle_max_deg": 82.70850423604294
+    },
+    {
+      "key": "S11_R_seated_knee_extension_5",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        60.26,
+        30.185000000000002,
+        37.125
+      ],
+      "duration_s": 1.2070000000000007,
+      "angle_min_deg": 12.66127991532791,
+      "angle_max_deg": 82.28590095638265
+    },
+    {
+      "key": "S11_R_heel_slide_1",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        60.26,
+        30.185000000000002,
+        37.125
+      ],
+      "duration_s": 1.7249999999999943,
+      "angle_min_deg": 18.398244725913823,
+      "angle_max_deg": 130.64824415397595
+    },
+    {
+      "key": "S11_R_heel_slide_2",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        60.26,
+        30.185000000000002,
+        37.125
+      ],
+      "duration_s": 1.804000000000002,
+      "angle_min_deg": 15.270291399776918,
+      "angle_max_deg": 130.19453723487328
+    },
+    {
+      "key": "S11_R_heel_slide_3",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        60.26,
+        30.185000000000002,
+        37.125
+      ],
+      "duration_s": 1.7909999999999968,
+      "angle_min_deg": 17.117993521611517,
+      "angle_max_deg": 131.10496268434136
+    },
+    {
+      "key": "S11_R_heel_slide_4",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        60.26,
+        30.185000000000002,
+        37.125
+      ],
+      "duration_s": 1.7950000000000017,
+      "angle_min_deg": 18.410572165945275,
+      "angle_max_deg": 131.4831998397841
+    },
+    {
+      "key": "S11_R_heel_slide_5",
+      "person_id": "P02",
+      "source_session_id": "S11",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        60.26,
+        30.185000000000002,
+        37.125
+      ],
+      "duration_s": 1.7600000000000051,
+      "angle_min_deg": 14.155786772887422,
+      "angle_max_deg": 130.75797722628027
+    },
+    {
+      "key": "S13_L_sit_to_stand_1",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        40.01,
+        51.52,
+        57.27
+      ],
+      "duration_s": 3.1820000000000004,
+      "angle_min_deg": 7.321520269663028,
+      "angle_max_deg": 70.5337695740368
+    },
+    {
+      "key": "S13_L_sit_to_stand_2",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        40.01,
+        51.52,
+        57.27
+      ],
+      "duration_s": 2.3,
+      "angle_min_deg": 6.8059170732340215,
+      "angle_max_deg": 69.50068400694813
+    },
+    {
+      "key": "S13_L_sit_to_stand_3",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        40.01,
+        51.52,
+        57.27
+      ],
+      "duration_s": 2.6289999999999996,
+      "angle_min_deg": 7.4615490136857705,
+      "angle_max_deg": 69.4665706940304
+    },
+    {
+      "key": "S13_L_sit_to_stand_4",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        40.01,
+        51.52,
+        57.27
+      ],
+      "duration_s": 2.636000000000001,
+      "angle_min_deg": 7.1331330511483495,
+      "angle_max_deg": 69.29566630130377
+    },
+    {
+      "key": "S13_L_sit_to_stand_5",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        40.01,
+        51.52,
+        57.27
+      ],
+      "duration_s": 2.5860000000000003,
+      "angle_min_deg": 8.579341831580756,
+      "angle_max_deg": 70.65725009263387
+    },
+    {
+      "key": "S13_L_seated_knee_extension_1",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        40.01,
+        51.52,
+        57.27
+      ],
+      "duration_s": 1.2819999999999965,
+      "angle_min_deg": 1.8655726399089834,
+      "angle_max_deg": 74.1736690096239
+    },
+    {
+      "key": "S13_L_seated_knee_extension_2",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        40.01,
+        51.52,
+        57.27
+      ],
+      "duration_s": 1.2590000000000003,
+      "angle_min_deg": 7.189801547639533,
+      "angle_max_deg": 71.6640393082514
+    },
+    {
+      "key": "S13_L_seated_knee_extension_3",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        40.01,
+        51.52,
+        57.27
+      ],
+      "duration_s": 1.283999999999999,
+      "angle_min_deg": 2.1744735356220213,
+      "angle_max_deg": 72.18868103869511
+    },
+    {
+      "key": "S13_L_seated_knee_extension_4",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        40.01,
+        51.52,
+        57.27
+      ],
+      "duration_s": 1.225999999999999,
+      "angle_min_deg": 2.084012128484642,
+      "angle_max_deg": 72.89433364614466
+    },
+    {
+      "key": "S13_L_seated_knee_extension_5",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        40.01,
+        51.52,
+        57.27
+      ],
+      "duration_s": 1.132000000000005,
+      "angle_min_deg": 2.109745380775052,
+      "angle_max_deg": 71.13366855696208
+    },
+    {
+      "key": "S13_L_heel_slide_1",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        40.01,
+        51.52,
+        57.27
+      ],
+      "duration_s": 1.9279999999999973,
+      "angle_min_deg": 5.303085523468218,
+      "angle_max_deg": 109.02708564538382
+    },
+    {
+      "key": "S13_L_heel_slide_2",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        40.01,
+        51.52,
+        57.27
+      ],
+      "duration_s": 1.8049999999999926,
+      "angle_min_deg": 11.375182503629166,
+      "angle_max_deg": 108.30136684980236
+    },
+    {
+      "key": "S13_L_heel_slide_3",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        40.01,
+        51.52,
+        57.27
+      ],
+      "duration_s": 1.8230000000000075,
+      "angle_min_deg": 11.575149992287725,
+      "angle_max_deg": 108.0812240621334
+    },
+    {
+      "key": "S13_L_heel_slide_4",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        40.01,
+        51.52,
+        57.27
+      ],
+      "duration_s": 1.6670000000000016,
+      "angle_min_deg": 13.990536027198377,
+      "angle_max_deg": 106.74329384713523
+    },
+    {
+      "key": "S13_L_heel_slide_5",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        40.01,
+        51.52,
+        57.27
+      ],
+      "duration_s": 1.6209999999999951,
+      "angle_min_deg": 7.8168655625244705,
+      "angle_max_deg": 108.08595236050763
+    },
+    {
+      "key": "S13_R_sit_to_stand_1",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        169.74,
+        56.45,
+        114.11
+      ],
+      "duration_s": 3.1400000000000006,
+      "angle_min_deg": 7.29372098077075,
+      "angle_max_deg": 71.41378553927794
+    },
+    {
+      "key": "S13_R_sit_to_stand_2",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        169.74,
+        56.45,
+        114.11
+      ],
+      "duration_s": 2.2410000000000005,
+      "angle_min_deg": 3.2816946451498974,
+      "angle_max_deg": 67.97672100700957
+    },
+    {
+      "key": "S13_R_sit_to_stand_3",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        169.74,
+        56.45,
+        114.11
+      ],
+      "duration_s": 2.596,
+      "angle_min_deg": 2.080447790561696,
+      "angle_max_deg": 65.28505635081274
+    },
+    {
+      "key": "S13_R_sit_to_stand_4",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        169.74,
+        56.45,
+        114.11
+      ],
+      "duration_s": 2.6140000000000008,
+      "angle_min_deg": 2.4862489781432537,
+      "angle_max_deg": 65.30138415131557
+    },
+    {
+      "key": "S13_R_sit_to_stand_5",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        169.74,
+        56.45,
+        114.11
+      ],
+      "duration_s": 2.5639999999999983,
+      "angle_min_deg": 3.574772255723779,
+      "angle_max_deg": 66.19967038517527
+    },
+    {
+      "key": "S13_R_seated_knee_extension_1",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        169.74,
+        56.45,
+        114.11
+      ],
+      "duration_s": 1.203000000000003,
+      "angle_min_deg": -4.780725191501385,
+      "angle_max_deg": 62.90338212887151
+    },
+    {
+      "key": "S13_R_seated_knee_extension_2",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        169.74,
+        56.45,
+        114.11
+      ],
+      "duration_s": 1.088000000000001,
+      "angle_min_deg": -2.181777959542094,
+      "angle_max_deg": 63.339164336700016
+    },
+    {
+      "key": "S13_R_seated_knee_extension_3",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        169.74,
+        56.45,
+        114.11
+      ],
+      "duration_s": 1.134999999999998,
+      "angle_min_deg": -2.5403992989151334,
+      "angle_max_deg": 65.08192473376926
+    },
+    {
+      "key": "S13_R_seated_knee_extension_4",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        169.74,
+        56.45,
+        114.11
+      ],
+      "duration_s": 1.0930000000000035,
+      "angle_min_deg": -0.02196769872547087,
+      "angle_max_deg": 64.65286207216647
+    },
+    {
+      "key": "S13_R_seated_knee_extension_5",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        169.74,
+        56.45,
+        114.11
+      ],
+      "duration_s": 1.1159999999999997,
+      "angle_min_deg": 1.8640350277205033,
+      "angle_max_deg": 63.37465497203976
+    },
+    {
+      "key": "S13_R_heel_slide_1",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        169.74,
+        56.45,
+        114.11
+      ],
+      "duration_s": 2.0800000000000125,
+      "angle_min_deg": -1.182845645649644,
+      "angle_max_deg": 107.75877511967767
+    },
+    {
+      "key": "S13_R_heel_slide_2",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        169.74,
+        56.45,
+        114.11
+      ],
+      "duration_s": 1.7999999999999972,
+      "angle_min_deg": 0.17572188917197884,
+      "angle_max_deg": 105.0051593420711
+    },
+    {
+      "key": "S13_R_heel_slide_3",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        169.74,
+        56.45,
+        114.11
+      ],
+      "duration_s": 1.8199999999999932,
+      "angle_min_deg": 1.900553937420152,
+      "angle_max_deg": 103.67121723231011
+    },
+    {
+      "key": "S13_R_heel_slide_4",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        169.74,
+        56.45,
+        114.11
+      ],
+      "duration_s": 1.8410000000000082,
+      "angle_min_deg": 5.251833756110545,
+      "angle_max_deg": 104.42889398793504
+    },
+    {
+      "key": "S13_R_heel_slide_5",
+      "person_id": "P03",
+      "source_session_id": "S13",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        169.74,
+        56.45,
+        114.11
+      ],
+      "duration_s": 1.9329999999999927,
+      "angle_min_deg": -5.99772194332399,
+      "angle_max_deg": 103.15451135461961
+    },
+    {
+      "key": "S14_L_sit_to_stand_1",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        35.65,
+        22.85,
+        48.35
+      ],
+      "duration_s": 2.114,
+      "angle_min_deg": 5.792889334916725,
+      "angle_max_deg": 56.12186637989403
+    },
+    {
+      "key": "S14_L_sit_to_stand_2",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        35.65,
+        22.85,
+        48.35
+      ],
+      "duration_s": 2.108,
+      "angle_min_deg": 5.5201646357920975,
+      "angle_max_deg": 56.18875473152823
+    },
+    {
+      "key": "S14_L_sit_to_stand_3",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        35.65,
+        22.85,
+        48.35
+      ],
+      "duration_s": 2.008000000000001,
+      "angle_min_deg": 6.4561510506824105,
+      "angle_max_deg": 56.80039750567129
+    },
+    {
+      "key": "S14_L_sit_to_stand_4",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        35.65,
+        22.85,
+        48.35
+      ],
+      "duration_s": 2.029,
+      "angle_min_deg": 4.1543624803300485,
+      "angle_max_deg": 54.35041505303489
+    },
+    {
+      "key": "S14_L_sit_to_stand_5",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        35.65,
+        22.85,
+        48.35
+      ],
+      "duration_s": 2.58,
+      "angle_min_deg": 2.879312768800873,
+      "angle_max_deg": 51.73872823616424
+    },
+    {
+      "key": "S14_L_seated_knee_extension_1",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        35.65,
+        22.85,
+        48.35
+      ],
+      "duration_s": 0.9220000000000041,
+      "angle_min_deg": -6.467373954990701,
+      "angle_max_deg": 57.36382249576391
+    },
+    {
+      "key": "S14_L_seated_knee_extension_2",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        35.65,
+        22.85,
+        48.35
+      ],
+      "duration_s": 0.8590000000000018,
+      "angle_min_deg": -3.4312134331852056,
+      "angle_max_deg": 58.899169831751465
+    },
+    {
+      "key": "S14_L_seated_knee_extension_3",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        35.65,
+        22.85,
+        48.35
+      ],
+      "duration_s": 0.8589999999999947,
+      "angle_min_deg": -5.033814634865447,
+      "angle_max_deg": 57.901840573053995
+    },
+    {
+      "key": "S14_L_seated_knee_extension_4",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        35.65,
+        22.85,
+        48.35
+      ],
+      "duration_s": 0.847999999999999,
+      "angle_min_deg": -4.387049638948156,
+      "angle_max_deg": 57.126878281842316
+    },
+    {
+      "key": "S14_L_seated_knee_extension_5",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        35.65,
+        22.85,
+        48.35
+      ],
+      "duration_s": 0.9000000000000057,
+      "angle_min_deg": -6.0154844823396365,
+      "angle_max_deg": 63.91711257737313
+    },
+    {
+      "key": "S14_L_heel_slide_1",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        35.65,
+        22.85,
+        48.35
+      ],
+      "duration_s": 1.7199999999999989,
+      "angle_min_deg": -2.3347499498554467,
+      "angle_max_deg": 108.12375472492619
+    },
+    {
+      "key": "S14_L_heel_slide_2",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        35.65,
+        22.85,
+        48.35
+      ],
+      "duration_s": 1.7399999999999949,
+      "angle_min_deg": 3.146751445284664,
+      "angle_max_deg": 114.22671950459147
+    },
+    {
+      "key": "S14_L_heel_slide_3",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        35.65,
+        22.85,
+        48.35
+      ],
+      "duration_s": 1.8569999999999993,
+      "angle_min_deg": 4.155181533982343,
+      "angle_max_deg": 114.20865939300016
+    },
+    {
+      "key": "S14_L_heel_slide_4",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        35.65,
+        22.85,
+        48.35
+      ],
+      "duration_s": 1.7199999999999989,
+      "angle_min_deg": 5.376685079514362,
+      "angle_max_deg": 111.25462019512439
+    },
+    {
+      "key": "S14_L_heel_slide_5",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        35.65,
+        22.85,
+        48.35
+      ],
+      "duration_s": 1.850999999999999,
+      "angle_min_deg": 3.9770314304429926,
+      "angle_max_deg": 114.7670850251942
+    },
+    {
+      "key": "S14_R_sit_to_stand_1",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        65.93,
+        31.81,
+        37.875
+      ],
+      "duration_s": 2.146,
+      "angle_min_deg": 6.0066799945547436,
+      "angle_max_deg": 59.63855856757543
+    },
+    {
+      "key": "S14_R_sit_to_stand_2",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        65.93,
+        31.81,
+        37.875
+      ],
+      "duration_s": 2.078,
+      "angle_min_deg": 7.209835686135251,
+      "angle_max_deg": 59.08581853173685
+    },
+    {
+      "key": "S14_R_sit_to_stand_3",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        65.93,
+        31.81,
+        37.875
+      ],
+      "duration_s": 2.0039999999999996,
+      "angle_min_deg": 6.0942378387128215,
+      "angle_max_deg": 57.7340075921723
+    },
+    {
+      "key": "S14_R_sit_to_stand_4",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        65.93,
+        31.81,
+        37.875
+      ],
+      "duration_s": 2.0429999999999993,
+      "angle_min_deg": 2.639369479962878,
+      "angle_max_deg": 54.8238817779765
+    },
+    {
+      "key": "S14_R_sit_to_stand_5",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        65.93,
+        31.81,
+        37.875
+      ],
+      "duration_s": 2.539999999999999,
+      "angle_min_deg": 1.5923196606124865,
+      "angle_max_deg": 51.072928342458844
+    },
+    {
+      "key": "S14_R_seated_knee_extension_1",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        65.93,
+        31.81,
+        37.875
+      ],
+      "duration_s": 1.032,
+      "angle_min_deg": -5.712481738011572,
+      "angle_max_deg": 56.350892234319346
+    },
+    {
+      "key": "S14_R_seated_knee_extension_2",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        65.93,
+        31.81,
+        37.875
+      ],
+      "duration_s": 1.0060000000000002,
+      "angle_min_deg": -7.518097495476112,
+      "angle_max_deg": 56.928008211476026
+    },
+    {
+      "key": "S14_R_seated_knee_extension_3",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        65.93,
+        31.81,
+        37.875
+      ],
+      "duration_s": 0.982999999999997,
+      "angle_min_deg": -4.905317184299944,
+      "angle_max_deg": 55.35806178513518
+    },
+    {
+      "key": "S14_R_seated_knee_extension_4",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        65.93,
+        31.81,
+        37.875
+      ],
+      "duration_s": 0.9490000000000016,
+      "angle_min_deg": -4.605016672704216,
+      "angle_max_deg": 59.381436428238246
+    },
+    {
+      "key": "S14_R_seated_knee_extension_5",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        65.93,
+        31.81,
+        37.875
+      ],
+      "duration_s": 0.9500000000000028,
+      "angle_min_deg": -5.061908268844866,
+      "angle_max_deg": 59.435862742922446
+    },
+    {
+      "key": "S14_R_heel_slide_1",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        65.93,
+        31.81,
+        37.875
+      ],
+      "duration_s": 1.6630000000000038,
+      "angle_min_deg": 2.565042611519144,
+      "angle_max_deg": 115.454621933223
+    },
+    {
+      "key": "S14_R_heel_slide_2",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        65.93,
+        31.81,
+        37.875
+      ],
+      "duration_s": 1.6739999999999995,
+      "angle_min_deg": 7.07389814716825,
+      "angle_max_deg": 118.26957325318493
+    },
+    {
+      "key": "S14_R_heel_slide_3",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        65.93,
+        31.81,
+        37.875
+      ],
+      "duration_s": 1.7449999999999974,
+      "angle_min_deg": 7.093144089234996,
+      "angle_max_deg": 115.94962687373418
+    },
+    {
+      "key": "S14_R_heel_slide_4",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        65.93,
+        31.81,
+        37.875
+      ],
+      "duration_s": 1.8079999999999998,
+      "angle_min_deg": 6.6830209487670125,
+      "angle_max_deg": 117.8160371329358
+    },
+    {
+      "key": "S14_R_heel_slide_5",
+      "person_id": "P03",
+      "source_session_id": "S14",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        65.93,
+        31.81,
+        37.875
+      ],
+      "duration_s": 1.9520000000000053,
+      "angle_min_deg": 2.5204665572062455,
+      "angle_max_deg": 117.55970539923041
+    },
+    {
+      "key": "S15_L_sit_to_stand_1",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        55.5,
+        60.6,
+        59.15
+      ],
+      "duration_s": 2.7820000000000005,
+      "angle_min_deg": 7.648441042468734,
+      "angle_max_deg": 69.79591119408326
+    },
+    {
+      "key": "S15_L_sit_to_stand_2",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        55.5,
+        60.6,
+        59.15
+      ],
+      "duration_s": 2.553,
+      "angle_min_deg": 6.624879290018531,
+      "angle_max_deg": 69.14060081965522
+    },
+    {
+      "key": "S15_L_sit_to_stand_3",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        55.5,
+        60.6,
+        59.15
+      ],
+      "duration_s": 2.4060000000000006,
+      "angle_min_deg": 5.7963826577120106,
+      "angle_max_deg": 69.85441668307443
+    },
+    {
+      "key": "S15_L_sit_to_stand_4",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        55.5,
+        60.6,
+        59.15
+      ],
+      "duration_s": 2.285,
+      "angle_min_deg": 6.0604694397081245,
+      "angle_max_deg": 68.00892384952995
+    },
+    {
+      "key": "S15_L_sit_to_stand_5",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        55.5,
+        60.6,
+        59.15
+      ],
+      "duration_s": 2.513,
+      "angle_min_deg": 6.836388571705051,
+      "angle_max_deg": 69.49490730829403
+    },
+    {
+      "key": "S15_L_seated_knee_extension_1",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        55.5,
+        60.6,
+        59.15
+      ],
+      "duration_s": 0.8760000000000048,
+      "angle_min_deg": 9.349607450051415,
+      "angle_max_deg": 67.44999306235086
+    },
+    {
+      "key": "S15_L_seated_knee_extension_2",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        55.5,
+        60.6,
+        59.15
+      ],
+      "duration_s": 1.064,
+      "angle_min_deg": 3.409297746513778,
+      "angle_max_deg": 61.696276775010126
+    },
+    {
+      "key": "S15_L_seated_knee_extension_3",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        55.5,
+        60.6,
+        59.15
+      ],
+      "duration_s": 0.8979999999999961,
+      "angle_min_deg": 4.069463262294904,
+      "angle_max_deg": 60.63939249919184
+    },
+    {
+      "key": "S15_L_seated_knee_extension_4",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        55.5,
+        60.6,
+        59.15
+      ],
+      "duration_s": 0.8850000000000051,
+      "angle_min_deg": 4.28530191240672,
+      "angle_max_deg": 63.89903707413858
+    },
+    {
+      "key": "S15_L_seated_knee_extension_5",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        55.5,
+        60.6,
+        59.15
+      ],
+      "duration_s": 0.9350000000000023,
+      "angle_min_deg": 3.8884459895046466,
+      "angle_max_deg": 68.4195223968945
+    },
+    {
+      "key": "S15_L_heel_slide_1",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        55.5,
+        60.6,
+        59.15
+      ],
+      "duration_s": 1.7360000000000042,
+      "angle_min_deg": -1.7258733040917889,
+      "angle_max_deg": 100.87189463477921
+    },
+    {
+      "key": "S15_L_heel_slide_2",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        55.5,
+        60.6,
+        59.15
+      ],
+      "duration_s": 1.8279999999999887,
+      "angle_min_deg": 1.3695530883327807,
+      "angle_max_deg": 100.51578692626506
+    },
+    {
+      "key": "S15_L_heel_slide_3",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        55.5,
+        60.6,
+        59.15
+      ],
+      "duration_s": 1.7950000000000017,
+      "angle_min_deg": 1.0587753007001992,
+      "angle_max_deg": 99.8476079021044
+    },
+    {
+      "key": "S15_L_heel_slide_4",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        55.5,
+        60.6,
+        59.15
+      ],
+      "duration_s": 1.6920000000000073,
+      "angle_min_deg": 1.595784443247523,
+      "angle_max_deg": 99.9468179656893
+    },
+    {
+      "key": "S15_L_heel_slide_5",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        55.5,
+        60.6,
+        59.15
+      ],
+      "duration_s": 1.757000000000005,
+      "angle_min_deg": 0.5164623927123217,
+      "angle_max_deg": 100.81481945866383
+    },
+    {
+      "key": "S15_R_sit_to_stand_1",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        136.54,
+        61.295,
+        99.33
+      ],
+      "duration_s": 2.5760000000000005,
+      "angle_min_deg": 5.85338476565015,
+      "angle_max_deg": 74.09648971023555
+    },
+    {
+      "key": "S15_R_sit_to_stand_2",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        136.54,
+        61.295,
+        99.33
+      ],
+      "duration_s": 2.58,
+      "angle_min_deg": 5.851550428353402,
+      "angle_max_deg": 73.68547435279059
+    },
+    {
+      "key": "S15_R_sit_to_stand_3",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        136.54,
+        61.295,
+        99.33
+      ],
+      "duration_s": 2.4030000000000005,
+      "angle_min_deg": 6.207732364807028,
+      "angle_max_deg": 74.48078378864949
+    },
+    {
+      "key": "S15_R_sit_to_stand_4",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        136.54,
+        61.295,
+        99.33
+      ],
+      "duration_s": 2.234,
+      "angle_min_deg": 5.860887667421176,
+      "angle_max_deg": 72.80432733739836
+    },
+    {
+      "key": "S15_R_sit_to_stand_5",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        136.54,
+        61.295,
+        99.33
+      ],
+      "duration_s": 2.512999999999998,
+      "angle_min_deg": 5.483574059659204,
+      "angle_max_deg": 74.26698765372993
+    },
+    {
+      "key": "S15_R_seated_knee_extension_1",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        136.54,
+        61.295,
+        99.33
+      ],
+      "duration_s": 0.929000000000002,
+      "angle_min_deg": 3.389126304837174,
+      "angle_max_deg": 68.77139689715088
+    },
+    {
+      "key": "S15_R_seated_knee_extension_2",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        136.54,
+        61.295,
+        99.33
+      ],
+      "duration_s": 0.9400000000000013,
+      "angle_min_deg": 3.239762643176942,
+      "angle_max_deg": 72.30064771440404
+    },
+    {
+      "key": "S15_R_seated_knee_extension_3",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        136.54,
+        61.295,
+        99.33
+      ],
+      "duration_s": 0.8550000000000004,
+      "angle_min_deg": 5.664338378579488,
+      "angle_max_deg": 73.38002795169648
+    },
+    {
+      "key": "S15_R_seated_knee_extension_4",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        136.54,
+        61.295,
+        99.33
+      ],
+      "duration_s": 0.9179999999999993,
+      "angle_min_deg": 5.602844051430213,
+      "angle_max_deg": 72.0333544094134
+    },
+    {
+      "key": "S15_R_seated_knee_extension_5",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        136.54,
+        61.295,
+        99.33
+      ],
+      "duration_s": 0.8789999999999978,
+      "angle_min_deg": 7.3584492214729496,
+      "angle_max_deg": 71.01404950501967
+    },
+    {
+      "key": "S15_R_heel_slide_1",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        136.54,
+        61.295,
+        99.33
+      ],
+      "duration_s": 2.1370000000000005,
+      "angle_min_deg": -0.44846795423580504,
+      "angle_max_deg": 109.51961144434324
+    },
+    {
+      "key": "S15_R_heel_slide_2",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        136.54,
+        61.295,
+        99.33
+      ],
+      "duration_s": 2.0109999999999957,
+      "angle_min_deg": 4.535482853676984,
+      "angle_max_deg": 109.5584491028722
+    },
+    {
+      "key": "S15_R_heel_slide_3",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        136.54,
+        61.295,
+        99.33
+      ],
+      "duration_s": 1.75,
+      "angle_min_deg": 3.785544292304364,
+      "angle_max_deg": 109.32750102235461
+    },
+    {
+      "key": "S15_R_heel_slide_4",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        136.54,
+        61.295,
+        99.33
+      ],
+      "duration_s": 1.784000000000006,
+      "angle_min_deg": 3.985288485597248,
+      "angle_max_deg": 109.81421066573157
+    },
+    {
+      "key": "S15_R_heel_slide_5",
+      "person_id": "P03",
+      "source_session_id": "S15",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        136.54,
+        61.295,
+        99.33
+      ],
+      "duration_s": 1.632000000000005,
+      "angle_min_deg": 4.032468189575196,
+      "angle_max_deg": 110.44211362689175
+    },
+    {
+      "key": "S16_L_sit_to_stand_1",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        48.35,
+        62.34,
+        59.15
+      ],
+      "duration_s": 2.8900000000000006,
+      "angle_min_deg": 7.819493724818697,
+      "angle_max_deg": 70.52338006117382
+    },
+    {
+      "key": "S16_L_sit_to_stand_2",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        48.35,
+        62.34,
+        59.15
+      ],
+      "duration_s": 2.3229999999999995,
+      "angle_min_deg": 6.91246853824093,
+      "angle_max_deg": 70.14733014203969
+    },
+    {
+      "key": "S16_L_sit_to_stand_3",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        48.35,
+        62.34,
+        59.15
+      ],
+      "duration_s": 2.2169999999999996,
+      "angle_min_deg": 6.743751192829346,
+      "angle_max_deg": 67.30588743384872
+    },
+    {
+      "key": "S16_L_sit_to_stand_4",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        48.35,
+        62.34,
+        59.15
+      ],
+      "duration_s": 2.289999999999999,
+      "angle_min_deg": 6.457053119081871,
+      "angle_max_deg": 69.97870251171689
+    },
+    {
+      "key": "S16_L_sit_to_stand_5",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        48.35,
+        62.34,
+        59.15
+      ],
+      "duration_s": 2.5169999999999995,
+      "angle_min_deg": 4.618085624573922,
+      "angle_max_deg": 69.81803665168023
+    },
+    {
+      "key": "S16_L_seated_knee_extension_1",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        48.35,
+        62.34,
+        59.15
+      ],
+      "duration_s": 1.0459999999999994,
+      "angle_min_deg": 2.3611491176869794,
+      "angle_max_deg": 71.66568937140812
+    },
+    {
+      "key": "S16_L_seated_knee_extension_2",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        48.35,
+        62.34,
+        59.15
+      ],
+      "duration_s": 0.9279999999999973,
+      "angle_min_deg": 0.6099250612896693,
+      "angle_max_deg": 68.12264976420455
+    },
+    {
+      "key": "S16_L_seated_knee_extension_3",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        48.35,
+        62.34,
+        59.15
+      ],
+      "duration_s": 1.0330000000000013,
+      "angle_min_deg": 1.0838141794672804,
+      "angle_max_deg": 63.48557522880013
+    },
+    {
+      "key": "S16_L_seated_knee_extension_4",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        48.35,
+        62.34,
+        59.15
+      ],
+      "duration_s": 1.0250000000000057,
+      "angle_min_deg": -3.113965016630813,
+      "angle_max_deg": 63.60267352406451
+    },
+    {
+      "key": "S16_L_seated_knee_extension_5",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        48.35,
+        62.34,
+        59.15
+      ],
+      "duration_s": 0.9930000000000021,
+      "angle_min_deg": -3.1710439060974576,
+      "angle_max_deg": 64.1798231649996
+    },
+    {
+      "key": "S16_L_heel_slide_1",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        48.35,
+        62.34,
+        59.15
+      ],
+      "duration_s": 1.7349999999999994,
+      "angle_min_deg": -1.1438615477086795,
+      "angle_max_deg": 101.00095573682985
+    },
+    {
+      "key": "S16_L_heel_slide_2",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        48.35,
+        62.34,
+        59.15
+      ],
+      "duration_s": 1.6539999999999964,
+      "angle_min_deg": 1.7136022583180723,
+      "angle_max_deg": 100.6552391898387
+    },
+    {
+      "key": "S16_L_heel_slide_3",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        48.35,
+        62.34,
+        59.15
+      ],
+      "duration_s": 1.6499999999999986,
+      "angle_min_deg": 1.3946537107296995,
+      "angle_max_deg": 99.93607731776252
+    },
+    {
+      "key": "S16_L_heel_slide_4",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        48.35,
+        62.34,
+        59.15
+      ],
+      "duration_s": 1.7280000000000015,
+      "angle_min_deg": 4.168014771836432,
+      "angle_max_deg": 98.65363206508637
+    },
+    {
+      "key": "S16_L_heel_slide_5",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        48.35,
+        62.34,
+        59.15
+      ],
+      "duration_s": 1.6280000000000001,
+      "angle_min_deg": 4.332559429156039,
+      "angle_max_deg": 102.16029418854575
+    },
+    {
+      "key": "S16_R_sit_to_stand_1",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        153.91,
+        68.13,
+        119.53
+      ],
+      "duration_s": 2.92,
+      "angle_min_deg": 7.680090721269111,
+      "angle_max_deg": 74.92742374890614
+    },
+    {
+      "key": "S16_R_sit_to_stand_2",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        153.91,
+        68.13,
+        119.53
+      ],
+      "duration_s": 2.317,
+      "angle_min_deg": 8.112011918167061,
+      "angle_max_deg": 73.16279196477514
+    },
+    {
+      "key": "S16_R_sit_to_stand_3",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        153.91,
+        68.13,
+        119.53
+      ],
+      "duration_s": 2.2079999999999993,
+      "angle_min_deg": 7.287412052499137,
+      "angle_max_deg": 71.72361830066839
+    },
+    {
+      "key": "S16_R_sit_to_stand_4",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        153.91,
+        68.13,
+        119.53
+      ],
+      "duration_s": 2.2889999999999997,
+      "angle_min_deg": 8.033014418328376,
+      "angle_max_deg": 71.50537406273993
+    },
+    {
+      "key": "S16_R_sit_to_stand_5",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        153.91,
+        68.13,
+        119.53
+      ],
+      "duration_s": 2.501999999999999,
+      "angle_min_deg": 4.143249821388552,
+      "angle_max_deg": 70.43710373061502
+    },
+    {
+      "key": "S16_R_seated_knee_extension_1",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        153.91,
+        68.13,
+        119.53
+      ],
+      "duration_s": 1.1260000000000012,
+      "angle_min_deg": 0.8163080952284135,
+      "angle_max_deg": 66.48510106654115
+    },
+    {
+      "key": "S16_R_seated_knee_extension_2",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        153.91,
+        68.13,
+        119.53
+      ],
+      "duration_s": 0.8900000000000006,
+      "angle_min_deg": 2.433894107893449,
+      "angle_max_deg": 67.57160723642978
+    },
+    {
+      "key": "S16_R_seated_knee_extension_3",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        153.91,
+        68.13,
+        119.53
+      ],
+      "duration_s": 0.8960000000000008,
+      "angle_min_deg": -1.2400781714688909,
+      "angle_max_deg": 70.33848760372395
+    },
+    {
+      "key": "S16_R_seated_knee_extension_4",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        153.91,
+        68.13,
+        119.53
+      ],
+      "duration_s": 0.9110000000000014,
+      "angle_min_deg": 1.2635862562166442,
+      "angle_max_deg": 71.53381423240451
+    },
+    {
+      "key": "S16_R_seated_knee_extension_5",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        153.91,
+        68.13,
+        119.53
+      ],
+      "duration_s": 0.8869999999999969,
+      "angle_min_deg": 4.345749052544068,
+      "angle_max_deg": 71.70923159866415
+    },
+    {
+      "key": "S16_R_heel_slide_1",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        153.91,
+        68.13,
+        119.53
+      ],
+      "duration_s": 1.2719999999999985,
+      "angle_min_deg": -3.623201871428181,
+      "angle_max_deg": 101.30311745851654
+    },
+    {
+      "key": "S16_R_heel_slide_2",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        153.91,
+        68.13,
+        119.53
+      ],
+      "duration_s": 1.573999999999998,
+      "angle_min_deg": 3.9553913045034443,
+      "angle_max_deg": 105.0364579407957
+    },
+    {
+      "key": "S16_R_heel_slide_3",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        153.91,
+        68.13,
+        119.53
+      ],
+      "duration_s": 1.639000000000003,
+      "angle_min_deg": 1.9267691972900045,
+      "angle_max_deg": 107.79152872363423
+    },
+    {
+      "key": "S16_R_heel_slide_4",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        153.91,
+        68.13,
+        119.53
+      ],
+      "duration_s": 1.6289999999999978,
+      "angle_min_deg": 4.135491746774625,
+      "angle_max_deg": 107.71953541427328
+    },
+    {
+      "key": "S16_R_heel_slide_5",
+      "person_id": "P03",
+      "source_session_id": "S16",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        153.91,
+        68.13,
+        119.53
+      ],
+      "duration_s": 1.7399999999999949,
+      "angle_min_deg": -2.388209795033621,
+      "angle_max_deg": 107.8444975018292
+    },
+    {
+      "key": "S17_L_sit_to_stand_1",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        45.62,
+        61.565,
+        58.855000000000004
+      ],
+      "duration_s": 3.032,
+      "angle_min_deg": 7.471812342588404,
+      "angle_max_deg": 71.25276027593397
+    },
+    {
+      "key": "S17_L_sit_to_stand_2",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        45.62,
+        61.565,
+        58.855000000000004
+      ],
+      "duration_s": 2.0859999999999994,
+      "angle_min_deg": 8.18679435637022,
+      "angle_max_deg": 69.06813503119865
+    },
+    {
+      "key": "S17_L_sit_to_stand_3",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        45.62,
+        61.565,
+        58.855000000000004
+      ],
+      "duration_s": 2.0070000000000006,
+      "angle_min_deg": 8.523000802025134,
+      "angle_max_deg": 68.27071164452522
+    },
+    {
+      "key": "S17_L_sit_to_stand_4",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        45.62,
+        61.565,
+        58.855000000000004
+      ],
+      "duration_s": 2.3870000000000005,
+      "angle_min_deg": 5.120266691837419,
+      "angle_max_deg": 69.79869987002733
+    },
+    {
+      "key": "S17_L_seated_knee_extension_1",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        45.62,
+        61.565,
+        58.855000000000004
+      ],
+      "duration_s": 1.0219999999999985,
+      "angle_min_deg": 6.3992247040671195,
+      "angle_max_deg": 67.8510526032174
+    },
+    {
+      "key": "S17_L_seated_knee_extension_2",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        45.62,
+        61.565,
+        58.855000000000004
+      ],
+      "duration_s": 1.347999999999999,
+      "angle_min_deg": 6.264025943667299,
+      "angle_max_deg": 67.21712158853471
+    },
+    {
+      "key": "S17_L_seated_knee_extension_3",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        45.62,
+        61.565,
+        58.855000000000004
+      ],
+      "duration_s": 0.9589999999999996,
+      "angle_min_deg": 4.485863494390931,
+      "angle_max_deg": 65.77814331937667
+    },
+    {
+      "key": "S17_L_seated_knee_extension_4",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        45.62,
+        61.565,
+        58.855000000000004
+      ],
+      "duration_s": 0.9810000000000016,
+      "angle_min_deg": 3.4174145351136826,
+      "angle_max_deg": 66.22460898555727
+    },
+    {
+      "key": "S17_L_seated_knee_extension_5",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        45.62,
+        61.565,
+        58.855000000000004
+      ],
+      "duration_s": 0.8669999999999973,
+      "angle_min_deg": 1.7427978338013275,
+      "angle_max_deg": 64.27206387144375
+    },
+    {
+      "key": "S17_L_heel_slide_1",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        45.62,
+        61.565,
+        58.855000000000004
+      ],
+      "duration_s": 1.618000000000002,
+      "angle_min_deg": 1.3592828141899165,
+      "angle_max_deg": 102.39537543428791
+    },
+    {
+      "key": "S17_L_heel_slide_2",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        45.62,
+        61.565,
+        58.855000000000004
+      ],
+      "duration_s": 1.632000000000005,
+      "angle_min_deg": 4.185520231202649,
+      "angle_max_deg": 104.98176743437226
+    },
+    {
+      "key": "S17_L_heel_slide_3",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        45.62,
+        61.565,
+        58.855000000000004
+      ],
+      "duration_s": 1.7209999999999965,
+      "angle_min_deg": 5.392882026413882,
+      "angle_max_deg": 104.55883720690855
+    },
+    {
+      "key": "S17_L_heel_slide_4",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        45.62,
+        61.565,
+        58.855000000000004
+      ],
+      "duration_s": 1.6199999999999974,
+      "angle_min_deg": 4.795482299928594,
+      "angle_max_deg": 100.61335198100575
+    },
+    {
+      "key": "S17_L_heel_slide_5",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        45.62,
+        61.565,
+        58.855000000000004
+      ],
+      "duration_s": 1.7560000000000002,
+      "angle_min_deg": 2.972140460506666,
+      "angle_max_deg": 103.17106583951389
+    },
+    {
+      "key": "S17_R_sit_to_stand_1",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        141.52,
+        56.225,
+        108.82499999999999
+      ],
+      "duration_s": 2.776,
+      "angle_min_deg": 7.04005455334682,
+      "angle_max_deg": 71.08992007245948
+    },
+    {
+      "key": "S17_R_sit_to_stand_2",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        141.52,
+        56.225,
+        108.82499999999999
+      ],
+      "duration_s": 2.091,
+      "angle_min_deg": 7.940433707201265,
+      "angle_max_deg": 71.21023298294391
+    },
+    {
+      "key": "S17_R_sit_to_stand_3",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        141.52,
+        56.225,
+        108.82499999999999
+      ],
+      "duration_s": 1.9909999999999997,
+      "angle_min_deg": 8.35980932805745,
+      "angle_max_deg": 70.78213053256066
+    },
+    {
+      "key": "S17_R_sit_to_stand_4",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        141.52,
+        56.225,
+        108.82499999999999
+      ],
+      "duration_s": 2.346,
+      "angle_min_deg": 6.7419028437225315,
+      "angle_max_deg": 71.1594993399795
+    },
+    {
+      "key": "S17_R_seated_knee_extension_1",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        141.52,
+        56.225,
+        108.82499999999999
+      ],
+      "duration_s": 1.051000000000002,
+      "angle_min_deg": -1.8530619850752645,
+      "angle_max_deg": 67.15228823250835
+    },
+    {
+      "key": "S17_R_seated_knee_extension_2",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        141.52,
+        56.225,
+        108.82499999999999
+      ],
+      "duration_s": 0.934000000000001,
+      "angle_min_deg": -1.9176782968537625,
+      "angle_max_deg": 68.40969497150039
+    },
+    {
+      "key": "S17_R_seated_knee_extension_3",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        141.52,
+        56.225,
+        108.82499999999999
+      ],
+      "duration_s": 1.0120000000000005,
+      "angle_min_deg": 2.160088014149302,
+      "angle_max_deg": 69.41618151135212
+    },
+    {
+      "key": "S17_R_seated_knee_extension_4",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        141.52,
+        56.225,
+        108.82499999999999
+      ],
+      "duration_s": 1.0440000000000005,
+      "angle_min_deg": 3.7340960862261787,
+      "angle_max_deg": 71.61817343970694
+    },
+    {
+      "key": "S17_R_seated_knee_extension_5",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        141.52,
+        56.225,
+        108.82499999999999
+      ],
+      "duration_s": 1.0079999999999991,
+      "angle_min_deg": 2.1638990883888978,
+      "angle_max_deg": 71.34407101489651
+    },
+    {
+      "key": "S17_R_heel_slide_1",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        141.52,
+        56.225,
+        108.82499999999999
+      ],
+      "duration_s": 1.4969999999999999,
+      "angle_min_deg": -0.6211774609835248,
+      "angle_max_deg": 95.08244867714231
+    },
+    {
+      "key": "S17_R_heel_slide_2",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        141.52,
+        56.225,
+        108.82499999999999
+      ],
+      "duration_s": 1.686,
+      "angle_min_deg": 1.7941751467499667,
+      "angle_max_deg": 100.96419875686325
+    },
+    {
+      "key": "S17_R_heel_slide_3",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        141.52,
+        56.225,
+        108.82499999999999
+      ],
+      "duration_s": 1.5730000000000004,
+      "angle_min_deg": 3.544811816673246,
+      "angle_max_deg": 104.83574110558833
+    },
+    {
+      "key": "S17_R_heel_slide_4",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        141.52,
+        56.225,
+        108.82499999999999
+      ],
+      "duration_s": 1.625,
+      "angle_min_deg": 1.57441384576532,
+      "angle_max_deg": 104.4626490653413
+    },
+    {
+      "key": "S17_R_heel_slide_5",
+      "person_id": "P03",
+      "source_session_id": "S17",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        141.52,
+        56.225,
+        108.82499999999999
+      ],
+      "duration_s": 1.7319999999999993,
+      "angle_min_deg": -1.7247922538095128,
+      "angle_max_deg": 106.2093637044689
+    },
+    {
+      "key": "S18_L_sit_to_stand_1",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        40.85,
+        46.01,
+        44.24
+      ],
+      "duration_s": 2.8359999999999994,
+      "angle_min_deg": 6.673374889925774,
+      "angle_max_deg": 67.10417803775441
+    },
+    {
+      "key": "S18_L_sit_to_stand_2",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        40.85,
+        46.01,
+        44.24
+      ],
+      "duration_s": 2.7489999999999997,
+      "angle_min_deg": 7.925503719351408,
+      "angle_max_deg": 67.88127573290463
+    },
+    {
+      "key": "S18_L_sit_to_stand_3",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        40.85,
+        46.01,
+        44.24
+      ],
+      "duration_s": 2.671999999999999,
+      "angle_min_deg": 8.581327104868999,
+      "angle_max_deg": 68.72824306980318
+    },
+    {
+      "key": "S18_L_sit_to_stand_4",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        40.85,
+        46.01,
+        44.24
+      ],
+      "duration_s": 2.120000000000001,
+      "angle_min_deg": 8.838834657258065,
+      "angle_max_deg": 66.64755229424536
+    },
+    {
+      "key": "S18_L_sit_to_stand_5",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        40.85,
+        46.01,
+        44.24
+      ],
+      "duration_s": 2.4209999999999994,
+      "angle_min_deg": 9.011131014299181,
+      "angle_max_deg": 68.3972710452841
+    },
+    {
+      "key": "S18_L_seated_knee_extension_1",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        40.85,
+        46.01,
+        44.24
+      ],
+      "duration_s": 2.146000000000001,
+      "angle_min_deg": 6.201196385653092,
+      "angle_max_deg": 72.87344181231313
+    },
+    {
+      "key": "S18_L_seated_knee_extension_2",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        40.85,
+        46.01,
+        44.24
+      ],
+      "duration_s": 1.679000000000002,
+      "angle_min_deg": 7.273390957039642,
+      "angle_max_deg": 71.9488363700555
+    },
+    {
+      "key": "S18_L_seated_knee_extension_3",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        40.85,
+        46.01,
+        44.24
+      ],
+      "duration_s": 1.5429999999999993,
+      "angle_min_deg": 8.215023918822666,
+      "angle_max_deg": 75.81602849498474
+    },
+    {
+      "key": "S18_L_seated_knee_extension_4",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        40.85,
+        46.01,
+        44.24
+      ],
+      "duration_s": 1.485999999999997,
+      "angle_min_deg": 7.678907788316965,
+      "angle_max_deg": 77.45773718521791
+    },
+    {
+      "key": "S18_L_seated_knee_extension_5",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        40.85,
+        46.01,
+        44.24
+      ],
+      "duration_s": 1.439,
+      "angle_min_deg": 7.738233923841616,
+      "angle_max_deg": 78.82134769167314
+    },
+    {
+      "key": "S18_L_heel_slide_1",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        40.85,
+        46.01,
+        44.24
+      ],
+      "duration_s": 2.1499999999999915,
+      "angle_min_deg": 20.398329574400712,
+      "angle_max_deg": 136.84227710502722
+    },
+    {
+      "key": "S18_L_heel_slide_2",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        40.85,
+        46.01,
+        44.24
+      ],
+      "duration_s": 2.0160000000000053,
+      "angle_min_deg": 20.591014361257898,
+      "angle_max_deg": 139.2111595959133
+    },
+    {
+      "key": "S18_L_heel_slide_3",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        40.85,
+        46.01,
+        44.24
+      ],
+      "duration_s": 2.1099999999999994,
+      "angle_min_deg": 21.304924968531267,
+      "angle_max_deg": 135.815506410629
+    },
+    {
+      "key": "S18_L_heel_slide_4",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        40.85,
+        46.01,
+        44.24
+      ],
+      "duration_s": 2.2169999999999987,
+      "angle_min_deg": 21.69395346336615,
+      "angle_max_deg": 129.94899440717552
+    },
+    {
+      "key": "S18_L_heel_slide_5",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        40.85,
+        46.01,
+        44.24
+      ],
+      "duration_s": 1.8930000000000007,
+      "angle_min_deg": 24.126400957175786,
+      "angle_max_deg": 133.44613872969762
+    },
+    {
+      "key": "S18_R_sit_to_stand_1",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        105.41,
+        59.31,
+        95.81
+      ],
+      "duration_s": 2.8410000000000006,
+      "angle_min_deg": 7.969421273452367,
+      "angle_max_deg": 70.57095107495495
+    },
+    {
+      "key": "S18_R_sit_to_stand_2",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        105.41,
+        59.31,
+        95.81
+      ],
+      "duration_s": 2.8129999999999997,
+      "angle_min_deg": 7.5935997129183574,
+      "angle_max_deg": 66.86906341787976
+    },
+    {
+      "key": "S18_R_sit_to_stand_3",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        105.41,
+        59.31,
+        95.81
+      ],
+      "duration_s": 2.6049999999999986,
+      "angle_min_deg": 9.651435734409755,
+      "angle_max_deg": 71.13182746269905
+    },
+    {
+      "key": "S18_R_sit_to_stand_4",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        105.41,
+        59.31,
+        95.81
+      ],
+      "duration_s": 2.183,
+      "angle_min_deg": 6.678669838309963,
+      "angle_max_deg": 69.91855859198635
+    },
+    {
+      "key": "S18_R_sit_to_stand_5",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        105.41,
+        59.31,
+        95.81
+      ],
+      "duration_s": 2.3810000000000002,
+      "angle_min_deg": 7.174100365252259,
+      "angle_max_deg": 71.41913820225149
+    },
+    {
+      "key": "S18_R_seated_knee_extension_1",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        105.41,
+        59.31,
+        95.81
+      ],
+      "duration_s": 1.7570000000000014,
+      "angle_min_deg": 0.17187782718400757,
+      "angle_max_deg": 77.23475131881324
+    },
+    {
+      "key": "S18_R_seated_knee_extension_2",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        105.41,
+        59.31,
+        95.81
+      ],
+      "duration_s": 1.6069999999999993,
+      "angle_min_deg": 1.4562658357819513,
+      "angle_max_deg": 75.93359157937778
+    },
+    {
+      "key": "S18_R_seated_knee_extension_3",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        105.41,
+        59.31,
+        95.81
+      ],
+      "duration_s": 1.7249999999999943,
+      "angle_min_deg": 2.281123996498663,
+      "angle_max_deg": 75.84198868165859
+    },
+    {
+      "key": "S18_R_seated_knee_extension_4",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        105.41,
+        59.31,
+        95.81
+      ],
+      "duration_s": 1.6970000000000027,
+      "angle_min_deg": 3.05194438338384,
+      "angle_max_deg": 76.08039513553653
+    },
+    {
+      "key": "S18_R_seated_knee_extension_5",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        105.41,
+        59.31,
+        95.81
+      ],
+      "duration_s": 1.3939999999999984,
+      "angle_min_deg": 1.7749649262506044,
+      "angle_max_deg": 74.21954526014407
+    },
+    {
+      "key": "S18_R_heel_slide_1",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        105.41,
+        59.31,
+        95.81
+      ],
+      "duration_s": 2.503,
+      "angle_min_deg": 15.308212432134363,
+      "angle_max_deg": 135.5072596715488
+    },
+    {
+      "key": "S18_R_heel_slide_2",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        105.41,
+        59.31,
+        95.81
+      ],
+      "duration_s": 2.209000000000003,
+      "angle_min_deg": 19.941983311213058,
+      "angle_max_deg": 141.5435504302753
+    },
+    {
+      "key": "S18_R_heel_slide_3",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        105.41,
+        59.31,
+        95.81
+      ],
+      "duration_s": 1.9439999999999884,
+      "angle_min_deg": 17.046885960873553,
+      "angle_max_deg": 143.32249350301686
+    },
+    {
+      "key": "S18_R_heel_slide_4",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        105.41,
+        59.31,
+        95.81
+      ],
+      "duration_s": 2.0619999999999976,
+      "angle_min_deg": 17.64516047683509,
+      "angle_max_deg": 134.92179782036754
+    },
+    {
+      "key": "S18_R_heel_slide_5",
+      "person_id": "P04",
+      "source_session_id": "S18",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        105.41,
+        59.31,
+        95.81
+      ],
+      "duration_s": 1.9680000000000035,
+      "angle_min_deg": 19.567973363590365,
+      "angle_max_deg": 145.09452350803244
+    },
+    {
+      "key": "S19_L_sit_to_stand_1",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        43.2,
+        47.54,
+        53.09
+      ],
+      "duration_s": 3.945999999999999,
+      "angle_min_deg": 8.050940009244728,
+      "angle_max_deg": 65.96065152174438
+    },
+    {
+      "key": "S19_L_sit_to_stand_2",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        43.2,
+        47.54,
+        53.09
+      ],
+      "duration_s": 2.9060000000000006,
+      "angle_min_deg": 11.173055160335457,
+      "angle_max_deg": 68.1568426427883
+    },
+    {
+      "key": "S19_L_sit_to_stand_3",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        43.2,
+        47.54,
+        53.09
+      ],
+      "duration_s": 3.1110000000000007,
+      "angle_min_deg": 11.17982593094439,
+      "angle_max_deg": 66.31598311703898
+    },
+    {
+      "key": "S19_L_sit_to_stand_4",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        43.2,
+        47.54,
+        53.09
+      ],
+      "duration_s": 2.7200000000000024,
+      "angle_min_deg": 12.998739696452137,
+      "angle_max_deg": 63.53888166341462
+    },
+    {
+      "key": "S19_L_sit_to_stand_5",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        43.2,
+        47.54,
+        53.09
+      ],
+      "duration_s": 3.128999999999998,
+      "angle_min_deg": 9.681347884356837,
+      "angle_max_deg": 64.76037229051268
+    },
+    {
+      "key": "S19_L_seated_knee_extension_1",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        43.2,
+        47.54,
+        53.09
+      ],
+      "duration_s": 1.4989999999999952,
+      "angle_min_deg": 9.981838498626594,
+      "angle_max_deg": 68.39606791169342
+    },
+    {
+      "key": "S19_L_seated_knee_extension_2",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        43.2,
+        47.54,
+        53.09
+      ],
+      "duration_s": 1.4309999999999974,
+      "angle_min_deg": 7.322254381005991,
+      "angle_max_deg": 67.82964097178625
+    },
+    {
+      "key": "S19_L_seated_knee_extension_3",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        43.2,
+        47.54,
+        53.09
+      ],
+      "duration_s": 1.4919999999999902,
+      "angle_min_deg": 9.288591270498081,
+      "angle_max_deg": 72.64169749550206
+    },
+    {
+      "key": "S19_L_seated_knee_extension_4",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        43.2,
+        47.54,
+        53.09
+      ],
+      "duration_s": 1.465999999999994,
+      "angle_min_deg": 13.630110448743496,
+      "angle_max_deg": 70.97292317665004
+    },
+    {
+      "key": "S19_L_seated_knee_extension_5",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        43.2,
+        47.54,
+        53.09
+      ],
+      "duration_s": 1.3600000000000136,
+      "angle_min_deg": 12.827033053882818,
+      "angle_max_deg": 68.22418275441792
+    },
+    {
+      "key": "S19_L_heel_slide_1",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        43.2,
+        47.54,
+        53.09
+      ],
+      "duration_s": 3.319999999999993,
+      "angle_min_deg": 4.00662167233355,
+      "angle_max_deg": 107.54636421737072
+    },
+    {
+      "key": "S19_L_heel_slide_2",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        43.2,
+        47.54,
+        53.09
+      ],
+      "duration_s": 3.1599999999999966,
+      "angle_min_deg": 4.0470032896366845,
+      "angle_max_deg": 106.04069370281303
+    },
+    {
+      "key": "S19_L_heel_slide_3",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        43.2,
+        47.54,
+        53.09
+      ],
+      "duration_s": 2.429000000000002,
+      "angle_min_deg": 8.470461867104067,
+      "angle_max_deg": 109.34751228329766
+    },
+    {
+      "key": "S19_L_heel_slide_4",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        43.2,
+        47.54,
+        53.09
+      ],
+      "duration_s": 2.4919999999999902,
+      "angle_min_deg": 11.222907985334631,
+      "angle_max_deg": 107.22339778719892
+    },
+    {
+      "key": "S19_L_heel_slide_5",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        43.2,
+        47.54,
+        53.09
+      ],
+      "duration_s": 2.7109999999999843,
+      "angle_min_deg": 12.975447410997234,
+      "angle_max_deg": 108.09964914289287
+    },
+    {
+      "key": "S19_R_sit_to_stand_1",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        142.36,
+        52.48,
+        123.75
+      ],
+      "duration_s": 3.989,
+      "angle_min_deg": 8.812307313811369,
+      "angle_max_deg": 76.57035092857164
+    },
+    {
+      "key": "S19_R_sit_to_stand_2",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        142.36,
+        52.48,
+        123.75
+      ],
+      "duration_s": 3.0069999999999997,
+      "angle_min_deg": 9.180579258390551,
+      "angle_max_deg": 79.29014307279593
+    },
+    {
+      "key": "S19_R_sit_to_stand_3",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        142.36,
+        52.48,
+        123.75
+      ],
+      "duration_s": 3.1630000000000003,
+      "angle_min_deg": 13.578104896181882,
+      "angle_max_deg": 78.19773646751975
+    },
+    {
+      "key": "S19_R_sit_to_stand_4",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        142.36,
+        52.48,
+        123.75
+      ],
+      "duration_s": 2.7639999999999993,
+      "angle_min_deg": 13.62180126096155,
+      "angle_max_deg": 76.537310161597
+    },
+    {
+      "key": "S19_R_sit_to_stand_5",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        142.36,
+        52.48,
+        123.75
+      ],
+      "duration_s": 3.1479999999999997,
+      "angle_min_deg": 6.431464827016529,
+      "angle_max_deg": 76.22148688880331
+    },
+    {
+      "key": "S19_R_seated_knee_extension_1",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        142.36,
+        52.48,
+        123.75
+      ],
+      "duration_s": 1.509999999999998,
+      "angle_min_deg": 10.116264202823327,
+      "angle_max_deg": 82.35866408366923
+    },
+    {
+      "key": "S19_R_seated_knee_extension_2",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        142.36,
+        52.48,
+        123.75
+      ],
+      "duration_s": 1.3710000000000022,
+      "angle_min_deg": 9.029904755881054,
+      "angle_max_deg": 79.75587197019644
+    },
+    {
+      "key": "S19_R_seated_knee_extension_3",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        142.36,
+        52.48,
+        123.75
+      ],
+      "duration_s": 1.4649999999999963,
+      "angle_min_deg": 8.498144642759392,
+      "angle_max_deg": 77.45982136837493
+    },
+    {
+      "key": "S19_R_seated_knee_extension_4",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        142.36,
+        52.48,
+        123.75
+      ],
+      "duration_s": 1.1469999999999985,
+      "angle_min_deg": 10.767005177789123,
+      "angle_max_deg": 77.51993122439215
+    },
+    {
+      "key": "S19_R_seated_knee_extension_5",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        142.36,
+        52.48,
+        123.75
+      ],
+      "duration_s": 1.3159999999999954,
+      "angle_min_deg": 17.83084287285021,
+      "angle_max_deg": 78.01173898836572
+    },
+    {
+      "key": "S19_R_heel_slide_1",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        142.36,
+        52.48,
+        123.75
+      ],
+      "duration_s": 3.4990000000000094,
+      "angle_min_deg": 4.457811213833595,
+      "angle_max_deg": 122.1242103795711
+    },
+    {
+      "key": "S19_R_heel_slide_2",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        142.36,
+        52.48,
+        123.75
+      ],
+      "duration_s": 4.393000000000001,
+      "angle_min_deg": 3.6697769006608163,
+      "angle_max_deg": 121.30151001187104
+    },
+    {
+      "key": "S19_R_heel_slide_3",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        142.36,
+        52.48,
+        123.75
+      ],
+      "duration_s": 2.9809999999999945,
+      "angle_min_deg": 7.747722913364601,
+      "angle_max_deg": 121.80293358519127
+    },
+    {
+      "key": "S19_R_heel_slide_4",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        142.36,
+        52.48,
+        123.75
+      ],
+      "duration_s": 3.034000000000006,
+      "angle_min_deg": 7.75279695871836,
+      "angle_max_deg": 121.95409413594935
+    },
+    {
+      "key": "S19_R_heel_slide_5",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        142.36,
+        52.48,
+        123.75
+      ],
+      "duration_s": 2.9009999999999962,
+      "angle_min_deg": 10.558172901271195,
+      "angle_max_deg": 121.73747894179628
+    },
+    {
+      "key": "S19_R_heel_slide_6",
+      "person_id": "P05",
+      "source_session_id": "S19",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 6,
+      "r0": [
+        142.36,
+        52.48,
+        123.75
+      ],
+      "duration_s": 2.3359999999999985,
+      "angle_min_deg": 6.448198655849544,
+      "angle_max_deg": 118.59696536554392
+    },
+    {
+      "key": "S20_L_sit_to_stand_1",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        38.11,
+        24.49,
+        39.7
+      ],
+      "duration_s": 3.278,
+      "angle_min_deg": 8.829850782065627,
+      "angle_max_deg": 88.74800648608498
+    },
+    {
+      "key": "S20_L_sit_to_stand_2",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        38.11,
+        24.49,
+        39.7
+      ],
+      "duration_s": 2.609000000000001,
+      "angle_min_deg": 11.845644242726902,
+      "angle_max_deg": 85.84436744054275
+    },
+    {
+      "key": "S20_L_sit_to_stand_3",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        38.11,
+        24.49,
+        39.7
+      ],
+      "duration_s": 2.7509999999999994,
+      "angle_min_deg": 11.90958305004491,
+      "angle_max_deg": 81.45033685590045
+    },
+    {
+      "key": "S20_L_sit_to_stand_4",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        38.11,
+        24.49,
+        39.7
+      ],
+      "duration_s": 2.8789999999999996,
+      "angle_min_deg": 13.283212976865311,
+      "angle_max_deg": 88.05896173606311
+    },
+    {
+      "key": "S20_L_sit_to_stand_5",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        38.11,
+        24.49,
+        39.7
+      ],
+      "duration_s": 2.687000000000001,
+      "angle_min_deg": 7.590222645926124,
+      "angle_max_deg": 81.80440330012674
+    },
+    {
+      "key": "S20_L_seated_knee_extension_1",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        38.11,
+        24.49,
+        39.7
+      ],
+      "duration_s": 1.5450000000000017,
+      "angle_min_deg": 10.967505863196605,
+      "angle_max_deg": 79.27514496122514
+    },
+    {
+      "key": "S20_L_seated_knee_extension_2",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        38.11,
+        24.49,
+        39.7
+      ],
+      "duration_s": 1.6029999999999944,
+      "angle_min_deg": 4.225011362720512,
+      "angle_max_deg": 77.89706106160574
+    },
+    {
+      "key": "S20_L_seated_knee_extension_3",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        38.11,
+        24.49,
+        39.7
+      ],
+      "duration_s": 1.6410000000000053,
+      "angle_min_deg": 7.451675846776113,
+      "angle_max_deg": 72.45838368042905
+    },
+    {
+      "key": "S20_L_seated_knee_extension_4",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        38.11,
+        24.49,
+        39.7
+      ],
+      "duration_s": 1.4980000000000047,
+      "angle_min_deg": 7.153671368927105,
+      "angle_max_deg": 74.72462518302243
+    },
+    {
+      "key": "S20_L_heel_slide_1",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        38.11,
+        24.49,
+        39.7
+      ],
+      "duration_s": 1.8689999999999998,
+      "angle_min_deg": 14.080081760544768,
+      "angle_max_deg": 134.48314885927095
+    },
+    {
+      "key": "S20_L_heel_slide_2",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        38.11,
+        24.49,
+        39.7
+      ],
+      "duration_s": 2.0109999999999957,
+      "angle_min_deg": 11.1245314523799,
+      "angle_max_deg": 133.12458123332004
+    },
+    {
+      "key": "S20_L_heel_slide_3",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        38.11,
+        24.49,
+        39.7
+      ],
+      "duration_s": 1.9930000000000092,
+      "angle_min_deg": 12.7896916279888,
+      "angle_max_deg": 134.55710477156265
+    },
+    {
+      "key": "S20_L_heel_slide_4",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        38.11,
+        24.49,
+        39.7
+      ],
+      "duration_s": 2.103999999999999,
+      "angle_min_deg": 13.306675013656033,
+      "angle_max_deg": 132.4146629156966
+    },
+    {
+      "key": "S20_L_heel_slide_5",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        38.11,
+        24.49,
+        39.7
+      ],
+      "duration_s": 1.882000000000005,
+      "angle_min_deg": 16.27154532933192,
+      "angle_max_deg": 134.78282277739206
+    },
+    {
+      "key": "S20_R_sit_to_stand_1",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        62.68,
+        30.46,
+        39.7
+      ],
+      "duration_s": 3.327,
+      "angle_min_deg": 9.3732838456073,
+      "angle_max_deg": 83.02679747413386
+    },
+    {
+      "key": "S20_R_sit_to_stand_2",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        62.68,
+        30.46,
+        39.7
+      ],
+      "duration_s": 2.6400000000000006,
+      "angle_min_deg": 9.572993459169403,
+      "angle_max_deg": 80.65723684655914
+    },
+    {
+      "key": "S20_R_sit_to_stand_3",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        62.68,
+        30.46,
+        39.7
+      ],
+      "duration_s": 2.7379999999999995,
+      "angle_min_deg": 9.551572632157997,
+      "angle_max_deg": 78.46269655765929
+    },
+    {
+      "key": "S20_R_sit_to_stand_4",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        62.68,
+        30.46,
+        39.7
+      ],
+      "duration_s": 2.8749999999999982,
+      "angle_min_deg": 9.75237388085625,
+      "angle_max_deg": 80.08013713580272
+    },
+    {
+      "key": "S20_R_sit_to_stand_5",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        62.68,
+        30.46,
+        39.7
+      ],
+      "duration_s": 2.684000000000001,
+      "angle_min_deg": 5.025126406766655,
+      "angle_max_deg": 78.64413970391557
+    },
+    {
+      "key": "S20_R_seated_knee_extension_1",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        62.68,
+        30.46,
+        39.7
+      ],
+      "duration_s": 1.703999999999997,
+      "angle_min_deg": 4.724659058063848,
+      "angle_max_deg": 74.80940999591434
+    },
+    {
+      "key": "S20_R_seated_knee_extension_2",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        62.68,
+        30.46,
+        39.7
+      ],
+      "duration_s": 1.5429999999999993,
+      "angle_min_deg": 6.471556389088934,
+      "angle_max_deg": 74.08578105368748
+    },
+    {
+      "key": "S20_R_seated_knee_extension_3",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        62.68,
+        30.46,
+        39.7
+      ],
+      "duration_s": 1.7629999999999981,
+      "angle_min_deg": 6.5002200425734245,
+      "angle_max_deg": 72.39053523918827
+    },
+    {
+      "key": "S20_R_seated_knee_extension_4",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        62.68,
+        30.46,
+        39.7
+      ],
+      "duration_s": 1.5489999999999995,
+      "angle_min_deg": 10.15574285374176,
+      "angle_max_deg": 72.77969410146075
+    },
+    {
+      "key": "S20_R_seated_knee_extension_5",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        62.68,
+        30.46,
+        39.7
+      ],
+      "duration_s": 1.502999999999993,
+      "angle_min_deg": 9.512690171418662,
+      "angle_max_deg": 72.71055138421373
+    },
+    {
+      "key": "S20_R_heel_slide_1",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        62.68,
+        30.46,
+        39.7
+      ],
+      "duration_s": 2.2830000000000013,
+      "angle_min_deg": 6.997567687063014,
+      "angle_max_deg": 125.35234858009754
+    },
+    {
+      "key": "S20_R_heel_slide_2",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        62.68,
+        30.46,
+        39.7
+      ],
+      "duration_s": 2.161999999999992,
+      "angle_min_deg": 6.581187233980209,
+      "angle_max_deg": 129.47390505655207
+    },
+    {
+      "key": "S20_R_heel_slide_3",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        62.68,
+        30.46,
+        39.7
+      ],
+      "duration_s": 2.1970000000000027,
+      "angle_min_deg": 10.30949341943549,
+      "angle_max_deg": 128.05595629799697
+    },
+    {
+      "key": "S20_R_heel_slide_4",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        62.68,
+        30.46,
+        39.7
+      ],
+      "duration_s": 2.0529999999999973,
+      "angle_min_deg": 10.620634281706266,
+      "angle_max_deg": 128.80797137622642
+    },
+    {
+      "key": "S20_R_heel_slide_5",
+      "person_id": "P06",
+      "source_session_id": "S20",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        62.68,
+        30.46,
+        39.7
+      ],
+      "duration_s": 1.990000000000009,
+      "angle_min_deg": 8.667553229550965,
+      "angle_max_deg": 126.74286198829418
+    },
+    {
+      "key": "S21_L_sit_to_stand_1",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        34.04,
+        38.98,
+        48.69
+      ],
+      "duration_s": 2.859,
+      "angle_min_deg": 7.6484121372515705,
+      "angle_max_deg": 75.3617033307619
+    },
+    {
+      "key": "S21_L_sit_to_stand_2",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        34.04,
+        38.98,
+        48.69
+      ],
+      "duration_s": 2.548000000000001,
+      "angle_min_deg": 11.720676255724221,
+      "angle_max_deg": 74.14066981926548
+    },
+    {
+      "key": "S21_L_sit_to_stand_3",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        34.04,
+        38.98,
+        48.69
+      ],
+      "duration_s": 2.6950000000000003,
+      "angle_min_deg": 11.30823465026111,
+      "angle_max_deg": 73.41980630829306
+    },
+    {
+      "key": "S21_L_sit_to_stand_4",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        34.04,
+        38.98,
+        48.69
+      ],
+      "duration_s": 2.7430000000000003,
+      "angle_min_deg": 10.547731308797754,
+      "angle_max_deg": 71.5821986943169
+    },
+    {
+      "key": "S21_L_sit_to_stand_5",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        34.04,
+        38.98,
+        48.69
+      ],
+      "duration_s": 2.5589999999999975,
+      "angle_min_deg": 9.119230917688247,
+      "angle_max_deg": 69.95169658388579
+    },
+    {
+      "key": "S21_L_seated_knee_extension_1",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        34.04,
+        38.98,
+        48.69
+      ],
+      "duration_s": 1.4849999999999994,
+      "angle_min_deg": 6.131599967944137,
+      "angle_max_deg": 71.75078388271936
+    },
+    {
+      "key": "S21_L_seated_knee_extension_2",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        34.04,
+        38.98,
+        48.69
+      ],
+      "duration_s": 1.4680000000000035,
+      "angle_min_deg": 5.23113631975613,
+      "angle_max_deg": 74.3157099902763
+    },
+    {
+      "key": "S21_L_seated_knee_extension_3",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        34.04,
+        38.98,
+        48.69
+      ],
+      "duration_s": 1.5110000000000028,
+      "angle_min_deg": 6.282988693438811,
+      "angle_max_deg": 74.23437570070284
+    },
+    {
+      "key": "S21_L_seated_knee_extension_4",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        34.04,
+        38.98,
+        48.69
+      ],
+      "duration_s": 1.5180000000000007,
+      "angle_min_deg": 8.456453047491522,
+      "angle_max_deg": 72.96636780032559
+    },
+    {
+      "key": "S21_L_seated_knee_extension_5",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        34.04,
+        38.98,
+        48.69
+      ],
+      "duration_s": 1.2830000000000013,
+      "angle_min_deg": 6.161893436658793,
+      "angle_max_deg": 73.94725130274936
+    },
+    {
+      "key": "S21_L_heel_slide_1",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        34.04,
+        38.98,
+        48.69
+      ],
+      "duration_s": 2.091000000000008,
+      "angle_min_deg": 10.619002085009711,
+      "angle_max_deg": 112.96873990780553
+    },
+    {
+      "key": "S21_L_heel_slide_2",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        34.04,
+        38.98,
+        48.69
+      ],
+      "duration_s": 2.0730000000000075,
+      "angle_min_deg": 12.754620196047318,
+      "angle_max_deg": 112.59776599292361
+    },
+    {
+      "key": "S21_L_heel_slide_3",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        34.04,
+        38.98,
+        48.69
+      ],
+      "duration_s": 2.0259999999999962,
+      "angle_min_deg": 14.042216595371748,
+      "angle_max_deg": 110.11329163642061
+    },
+    {
+      "key": "S21_L_heel_slide_4",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        34.04,
+        38.98,
+        48.69
+      ],
+      "duration_s": 2.1119999999999948,
+      "angle_min_deg": 13.097685551837692,
+      "angle_max_deg": 109.90177281091503
+    },
+    {
+      "key": "S21_L_heel_slide_5",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        34.04,
+        38.98,
+        48.69
+      ],
+      "duration_s": 2.149000000000001,
+      "angle_min_deg": 12.831781554381596,
+      "angle_max_deg": 110.08542028377687
+    },
+    {
+      "key": "S21_R_sit_to_stand_1",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        114.0,
+        42.42,
+        85.475
+      ],
+      "duration_s": 3.048,
+      "angle_min_deg": 8.585375441790827,
+      "angle_max_deg": 80.88530959926914
+    },
+    {
+      "key": "S21_R_sit_to_stand_2",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        114.0,
+        42.42,
+        85.475
+      ],
+      "duration_s": 2.567,
+      "angle_min_deg": 13.75491349727341,
+      "angle_max_deg": 79.67110495511156
+    },
+    {
+      "key": "S21_R_sit_to_stand_3",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        114.0,
+        42.42,
+        85.475
+      ],
+      "duration_s": 2.731,
+      "angle_min_deg": 13.271654610712204,
+      "angle_max_deg": 79.86911708904545
+    },
+    {
+      "key": "S21_R_sit_to_stand_4",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        114.0,
+        42.42,
+        85.475
+      ],
+      "duration_s": 2.8230000000000004,
+      "angle_min_deg": 14.438445546516459,
+      "angle_max_deg": 78.56098933764265
+    },
+    {
+      "key": "S21_R_sit_to_stand_5",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        114.0,
+        42.42,
+        85.475
+      ],
+      "duration_s": 2.7310000000000016,
+      "angle_min_deg": 10.808645380644649,
+      "angle_max_deg": 76.98328264555107
+    },
+    {
+      "key": "S21_R_seated_knee_extension_1",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        114.0,
+        42.42,
+        85.475
+      ],
+      "duration_s": 1.5060000000000002,
+      "angle_min_deg": 2.428903123509312,
+      "angle_max_deg": 72.01834643016358
+    },
+    {
+      "key": "S21_R_seated_knee_extension_2",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        114.0,
+        42.42,
+        85.475
+      ],
+      "duration_s": 1.493000000000002,
+      "angle_min_deg": 2.090757773874215,
+      "angle_max_deg": 77.1305728752391
+    },
+    {
+      "key": "S21_R_seated_knee_extension_3",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        114.0,
+        42.42,
+        85.475
+      ],
+      "duration_s": 1.2999999999999972,
+      "angle_min_deg": 3.7031652811769993,
+      "angle_max_deg": 78.28520289896062
+    },
+    {
+      "key": "S21_R_seated_knee_extension_4",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        114.0,
+        42.42,
+        85.475
+      ],
+      "duration_s": 1.5600000000000023,
+      "angle_min_deg": 2.544396229112528,
+      "angle_max_deg": 76.26634469801374
+    },
+    {
+      "key": "S21_R_seated_knee_extension_5",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        114.0,
+        42.42,
+        85.475
+      ],
+      "duration_s": 1.4519999999999982,
+      "angle_min_deg": 4.769523113148714,
+      "angle_max_deg": 77.36604940224525
+    },
+    {
+      "key": "S21_R_heel_slide_1",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        114.0,
+        42.42,
+        85.475
+      ],
+      "duration_s": 2.3090000000000117,
+      "angle_min_deg": 13.60496019019352,
+      "angle_max_deg": 116.14892186828924
+    },
+    {
+      "key": "S21_R_heel_slide_2",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        114.0,
+        42.42,
+        85.475
+      ],
+      "duration_s": 2.537000000000006,
+      "angle_min_deg": 12.366126043694619,
+      "angle_max_deg": 114.02482046514476
+    },
+    {
+      "key": "S21_R_heel_slide_3",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        114.0,
+        42.42,
+        85.475
+      ],
+      "duration_s": 2.1779999999999973,
+      "angle_min_deg": 11.525994780058616,
+      "angle_max_deg": 116.33283057873778
+    },
+    {
+      "key": "S21_R_heel_slide_4",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        114.0,
+        42.42,
+        85.475
+      ],
+      "duration_s": 1.9479999999999933,
+      "angle_min_deg": 12.658272796244152,
+      "angle_max_deg": 117.10195547735046
+    },
+    {
+      "key": "S21_R_heel_slide_5",
+      "person_id": "P07",
+      "source_session_id": "S21",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        114.0,
+        42.42,
+        85.475
+      ],
+      "duration_s": 1.7730000000000103,
+      "angle_min_deg": 15.362907226822221,
+      "angle_max_deg": 115.52889930339924
+    },
+    {
+      "key": "S22_L_sit_to_stand_1",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        38.82,
+        43.26,
+        48.69
+      ],
+      "duration_s": 2.7199999999999998,
+      "angle_min_deg": 6.7529117295989085,
+      "angle_max_deg": 63.905414849705814
+    },
+    {
+      "key": "S22_L_sit_to_stand_2",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        38.82,
+        43.26,
+        48.69
+      ],
+      "duration_s": 2.348,
+      "angle_min_deg": 7.379018512502629,
+      "angle_max_deg": 64.85929849976765
+    },
+    {
+      "key": "S22_L_sit_to_stand_3",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        38.82,
+        43.26,
+        48.69
+      ],
+      "duration_s": 2.155999999999999,
+      "angle_min_deg": 6.44507206790167,
+      "angle_max_deg": 65.39808442455742
+    },
+    {
+      "key": "S22_L_sit_to_stand_4",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        38.82,
+        43.26,
+        48.69
+      ],
+      "duration_s": 2.2639999999999993,
+      "angle_min_deg": 5.883845199806302,
+      "angle_max_deg": 62.59323329910403
+    },
+    {
+      "key": "S22_L_sit_to_stand_5",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "sit_to_stand",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        38.82,
+        43.26,
+        48.69
+      ],
+      "duration_s": 2.371999999999998,
+      "angle_min_deg": 5.999620019622063,
+      "angle_max_deg": 63.37338364722418
+    },
+    {
+      "key": "S22_L_seated_knee_extension_1",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        38.82,
+        43.26,
+        48.69
+      ],
+      "duration_s": 1.232999999999997,
+      "angle_min_deg": 15.231507923514108,
+      "angle_max_deg": 58.18857200724674
+    },
+    {
+      "key": "S22_L_seated_knee_extension_2",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        38.82,
+        43.26,
+        48.69
+      ],
+      "duration_s": 1.1559999999999988,
+      "angle_min_deg": 15.667496600576197,
+      "angle_max_deg": 57.3375509845979
+    },
+    {
+      "key": "S22_L_seated_knee_extension_3",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        38.82,
+        43.26,
+        48.69
+      ],
+      "duration_s": 1.1640000000000015,
+      "angle_min_deg": 14.93306159409574,
+      "angle_max_deg": 58.016385519225224
+    },
+    {
+      "key": "S22_L_seated_knee_extension_4",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        38.82,
+        43.26,
+        48.69
+      ],
+      "duration_s": 1.2240000000000038,
+      "angle_min_deg": 13.706854791336848,
+      "angle_max_deg": 56.64163940636869
+    },
+    {
+      "key": "S22_L_seated_knee_extension_5",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "seated_knee_extension",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        38.82,
+        43.26,
+        48.69
+      ],
+      "duration_s": 4.578000000000003,
+      "angle_min_deg": 14.049064899901694,
+      "angle_max_deg": 59.85346640895879
+    },
+    {
+      "key": "S22_L_heel_slide_1",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 1,
+      "r0": [
+        38.82,
+        43.26,
+        48.69
+      ],
+      "duration_s": 1.8329999999999984,
+      "angle_min_deg": 8.223192753784165,
+      "angle_max_deg": 110.56010592474482
+    },
+    {
+      "key": "S22_L_heel_slide_2",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 2,
+      "r0": [
+        38.82,
+        43.26,
+        48.69
+      ],
+      "duration_s": 1.7989999999999924,
+      "angle_min_deg": 11.707123545013797,
+      "angle_max_deg": 110.92966283926442
+    },
+    {
+      "key": "S22_L_heel_slide_3",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 3,
+      "r0": [
+        38.82,
+        43.26,
+        48.69
+      ],
+      "duration_s": 1.7450000000000045,
+      "angle_min_deg": 11.567398733850132,
+      "angle_max_deg": 110.8409738419195
+    },
+    {
+      "key": "S22_L_heel_slide_4",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 4,
+      "r0": [
+        38.82,
+        43.26,
+        48.69
+      ],
+      "duration_s": 1.7469999999999999,
+      "angle_min_deg": 11.985366799091832,
+      "angle_max_deg": 111.63391649779268
+    },
+    {
+      "key": "S22_L_heel_slide_5",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "heel_slide",
+      "side": "L",
+      "source_rep_id": 5,
+      "r0": [
+        38.82,
+        43.26,
+        48.69
+      ],
+      "duration_s": 1.8049999999999926,
+      "angle_min_deg": 11.265857564813368,
+      "angle_max_deg": 110.59031096030104
+    },
+    {
+      "key": "S22_R_sit_to_stand_1",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        124.72,
+        42.45,
+        71.5
+      ],
+      "duration_s": 2.741,
+      "angle_min_deg": 7.933969267988212,
+      "angle_max_deg": 71.41084980701262
+    },
+    {
+      "key": "S22_R_sit_to_stand_2",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        124.72,
+        42.45,
+        71.5
+      ],
+      "duration_s": 2.383000000000001,
+      "angle_min_deg": 9.642201552821273,
+      "angle_max_deg": 71.31110803412
+    },
+    {
+      "key": "S22_R_sit_to_stand_3",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        124.72,
+        42.45,
+        71.5
+      ],
+      "duration_s": 2.205,
+      "angle_min_deg": 8.924663333595431,
+      "angle_max_deg": 71.96565698108219
+    },
+    {
+      "key": "S22_R_sit_to_stand_4",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        124.72,
+        42.45,
+        71.5
+      ],
+      "duration_s": 2.2539999999999996,
+      "angle_min_deg": 9.436216646954472,
+      "angle_max_deg": 69.22454520424687
+    },
+    {
+      "key": "S22_R_sit_to_stand_5",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "sit_to_stand",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        124.72,
+        42.45,
+        71.5
+      ],
+      "duration_s": 2.343,
+      "angle_min_deg": 9.642130764764731,
+      "angle_max_deg": 68.91205298370986
+    },
+    {
+      "key": "S22_R_seated_knee_extension_1",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        124.72,
+        42.45,
+        71.5
+      ],
+      "duration_s": 7.103999999999999,
+      "angle_min_deg": 14.056419600091855,
+      "angle_max_deg": 64.63236891861477
+    },
+    {
+      "key": "S22_R_seated_knee_extension_2",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        124.72,
+        42.45,
+        71.5
+      ],
+      "duration_s": 1.3550000000000004,
+      "angle_min_deg": 10.492298679969766,
+      "angle_max_deg": 65.6877606943293
+    },
+    {
+      "key": "S22_R_seated_knee_extension_3",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        124.72,
+        42.45,
+        71.5
+      ],
+      "duration_s": 1.2920000000000016,
+      "angle_min_deg": 10.754335430512715,
+      "angle_max_deg": 66.67978284867148
+    },
+    {
+      "key": "S22_R_seated_knee_extension_4",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        124.72,
+        42.45,
+        71.5
+      ],
+      "duration_s": 1.291000000000004,
+      "angle_min_deg": 9.253067918887636,
+      "angle_max_deg": 61.226212341734424
+    },
+    {
+      "key": "S22_R_seated_knee_extension_5",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "seated_knee_extension",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        124.72,
+        42.45,
+        71.5
+      ],
+      "duration_s": 1.2150000000000034,
+      "angle_min_deg": 10.790910051844197,
+      "angle_max_deg": 62.71714552799901
+    },
+    {
+      "key": "S22_R_heel_slide_1",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 1,
+      "r0": [
+        124.72,
+        42.45,
+        71.5
+      ],
+      "duration_s": 2.6500000000000057,
+      "angle_min_deg": 6.641487290405232,
+      "angle_max_deg": 115.24735018447242
+    },
+    {
+      "key": "S22_R_heel_slide_2",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 2,
+      "r0": [
+        124.72,
+        42.45,
+        71.5
+      ],
+      "duration_s": 1.7750000000000057,
+      "angle_min_deg": 4.763876182234075,
+      "angle_max_deg": 115.14655099340929
+    },
+    {
+      "key": "S22_R_heel_slide_3",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 3,
+      "r0": [
+        124.72,
+        42.45,
+        71.5
+      ],
+      "duration_s": 1.8050000000000068,
+      "angle_min_deg": 9.103469926070588,
+      "angle_max_deg": 115.70068757361472
+    },
+    {
+      "key": "S22_R_heel_slide_4",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 4,
+      "r0": [
+        124.72,
+        42.45,
+        71.5
+      ],
+      "duration_s": 1.7600000000000051,
+      "angle_min_deg": 7.870498756369184,
+      "angle_max_deg": 115.2901689497159
+    },
+    {
+      "key": "S22_R_heel_slide_5",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 5,
+      "r0": [
+        124.72,
+        42.45,
+        71.5
+      ],
+      "duration_s": 1.6809999999999974,
+      "angle_min_deg": 9.500001625811914,
+      "angle_max_deg": 117.49722496199578
+    },
+    {
+      "key": "S22_R_heel_slide_6",
+      "person_id": "P08",
+      "source_session_id": "S22",
+      "exercise": "heel_slide",
+      "side": "R",
+      "source_rep_id": 6,
+      "r0": [
+        124.72,
+        42.45,
+        71.5
+      ],
+      "duration_s": 1.8400000000000034,
+      "angle_min_deg": 6.966758168133828,
+      "angle_max_deg": 114.79080682326816
+    }
+  ],
+  "v1_manifest_sha256": "fa7209d22c02d71a0e888884fd03df1b402f51fa463625a1f695dd8074b4f499",
+  "source_cache_hashes": {
+    "S10": "06a555e9aad17d592012d4d93f4bd8ccc18fe0f854c748d8904fb6522491c061",
+    "S11": "9d17eda48e2dfbc67efae309e46ad3c4f9e3086b5a29ef938679a07d4edab37b",
+    "S13": "f0f88fe3ee8c4fc8aa9808d8cd934b323e73d0f1f9358398e49df793f1cd96c5",
+    "S14": "cb1f869c2c1364835f3173fa8debf2e536cc631ab8b3e9dfaf66d548f39d5ccd",
+    "S15": "e2cd61567972f236b5e1e19c01fc9638e0827828f25778f820f3fec211ddd9ec",
+    "S16": "68fa119438f6c072b5de73153ebe874e5dc4647a6b1a7ff82aa73ae61d6e596d",
+    "S17": "f30c50233cef84b808b738763cfe1673b87099b26e5052f73f1fdd792f8d60cc",
+    "S18": "fda3cbd3b607f29c8ce2ed55346b5ada56ebcbe19d9f4bf72e8f4448d43dd4b4",
+    "S19": "b58306ccc3363ec3992737983e1f443fa8070fcdd171c62ed20156a237371067",
+    "S20": "9dcfe212f8ce0042e7cf03b19511a13b47593a59f4ce5717bf0423acb058c3f6",
+    "S21": "47dd2c0d2abf35cfd6d35eafbb17d0c180be25fc9889ab11e03f9a7e0cc2b53e",
+    "S22": "483ffc25c36a9dd996fc48be9200f7578c86458a2a47384f2e597d0de69cadd0"
+  },
+  "config_sha256": "cc1828dd7df449c511d5dc90b36578ffa4e2e9ce975c528d31db53c4dd6e7257",
+  "template_arrays_sha256": "c214dfccb6aea091d9a1f862bcac85188a9be625755f81695d50b584e82824df",
+  "config_restamp_note": "v2.3 copies v2.2's prepared templates unchanged; prepare() does not use the timing settings that changed, so only this hash was updated."
+}

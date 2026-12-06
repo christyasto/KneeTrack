@@ -1,0 +1,4 @@
+severity,guesses,macro_f1,reps,reps_right_and_holding_before_rep_ends,median_s_from_rep_start_to_right_and_holding
+baseline,23410,0.7405,310,0.9032,0.0900
+moderate,23428,0.7460,310,0.8742,0.1000
+severe,27174,0.7340,310,0.9000,0.1900

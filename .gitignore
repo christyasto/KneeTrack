@@ -1,0 +1,18 @@
+DATA/~$ID.xlsx
+DATA/ID.xlsx
+
+# team Drive exports: contain real participant names, never commit
+/Production Ready Machine Learning*.zip
+
+# Python and notebook caches, local environments (every folder)
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+
+# Real live-brace recordings (a real person): never committed
+/DATA/RealBrace_live/
+
+# Participants' raw study recordings: kept locally, never committed
+/to_be_deleted_superseded/

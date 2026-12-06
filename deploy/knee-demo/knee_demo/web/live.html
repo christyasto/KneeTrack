@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Live brace · KneeTrack</title><link rel="stylesheet" href="/static/style.css"><script type="module" src="/static/live.js"></script></head>
+<body class="live-page">
+<main class="live-shell">
+<a class="back" href="/">← Back to KneeTrack</a>
+<header><p class="eyebrow">Live brace</p><h1>What exercise am I doing?</h1>
+  <p class="muted">Connect the board on each knee, keep both legs straight and still, press Start. The guess updates every 0.1 s.</p></header>
+<p id="live-status" class="notice" role="status" aria-live="polite">Checking…</p>
+<label class="check fine"><input type="checkbox" id="all-devices"> Board not in the Bluetooth list? Show all devices</label>
+
+<section class="card live-session">
+  <div class="section-heading"><div><p class="eyebrow">Both knees · 6 sensors</p><h2 id="session-label" class="session-label">Not started</h2>
+    <p id="session-prob" class="muted"></p></div>
+    <div class="row"><button id="start" disabled>Start (hold still)</button><button id="stop" class="quiet" disabled>Stop</button></div></div>
+  <div id="session-bars" class="live-bars"></div>
+  <p id="session-state" class="status"></p>
+  <div class="row"><button id="save-recording" class="quiet small" disabled>Download recording</button><button id="save-guesses" class="quiet small" disabled>Download guesses</button>
+    <span class="fine">Both knees from Start to Stop (upload format), and every guess, for checking the model offline. Saved to this computer only.</span></div>
+  <p class="fine">One model reads all 6 sensors and gives one answer for the person. Both boards are needed. Trained on real brace recordings; it leans slightly towards the exercise it last saw.</p>
+</section>
+
+<div id="legs" class="live-legs"></div>
+
+<details class="card live-replay"><summary><strong>No brace? Replay a recording</strong></summary>
+  <p class="fine">Sends both knees of a saved brace CSV (the upload format) to the same live model at real speed, 8 samples every 80 ms.
+    Disconnect the boards first. The simulated recordings in <code>release/fixtures/</code> move the two legs on separate timelines, so expect odd answers there;
+    recordings made with both knees, such as your own, are the fair test.</p>
+  <div class="row"><input type="file" id="replay-file" accept=".csv,text/csv">
+    <button id="replay-start" class="quiet" disabled>Replay</button></div>
+  <p id="replay-state" class="fine"></p>
+</details>
+<p class="fine">Chrome or Edge only (Web Bluetooth). The live guess has no severity or bend angle; for those, upload the recording. Research demonstration, not clinical advice.</p>
+</main>
+
+<template id="leg-template">
+<section class="card live-leg">
+  <div class="section-heading"><div><p class="eyebrow leg-name"></p><h2 class="leg-label">Not connected</h2></div></div>
+  <canvas class="live-trace" width="600" height="140" aria-label="Last 10 seconds of this knee's three sensors"></canvas>
+  <p class="fine trace-key"><span class="key lateral">Lateral</span> <span class="key central">Central</span> <span class="key medial">Medial</span> · % change, last 10 s</p>
+  <div class="row"><button class="connect quiet">Connect board</button><button class="disconnect quiet small" disabled>Disconnect</button></div>
+  <p class="leg-state fine"></p>
+  <p class="leg-stats fine"></p>
+</section>
+</template>
+</body></html>

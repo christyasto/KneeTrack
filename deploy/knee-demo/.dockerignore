@@ -1,0 +1,13 @@
+**
+!knee_demo/
+!knee_demo/**
+!requirements.txt
+!requirements-test.txt
+!tests/
+!tests/**
+!Dockerfile
+
+
+**/__pycache__/
+**/*.pyc
+**/.pytest_cache/

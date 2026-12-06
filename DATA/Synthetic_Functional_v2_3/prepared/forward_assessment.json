@@ -1,0 +1,585 @@
+{
+  "method": "Held-out donor prediction of resistance change using known IMU angle and initial resistance; no donor residual correction in this assessment.",
+  "summary": {
+    "heel_slide": {
+      "forward_mae_percentage_points_R0": [
+        12.196139083038851,
+        21.242339646493825,
+        12.372378666569384
+      ],
+      "constant_baseline_mae_percentage_points_R0": [
+        12.23188192946023,
+        29.04323423868757,
+        16.534627368276194
+      ],
+      "mean_relative_improvement": 0.20755819704963463
+    },
+    "seated_knee_extension": {
+      "forward_mae_percentage_points_R0": [
+        11.407342369375522,
+        18.60384397933215,
+        11.013165667302617
+      ],
+      "constant_baseline_mae_percentage_points_R0": [
+        13.076713912266866,
+        36.40425770510403,
+        17.700736237202797
+      ],
+      "mean_relative_improvement": 0.38935235012461245
+    },
+    "sit_to_stand": {
+      "forward_mae_percentage_points_R0": [
+        12.30627247677199,
+        20.162455009062494,
+        10.122936979647932
+      ],
+      "constant_baseline_mae_percentage_points_R0": [
+        12.644730178387752,
+        28.266401057809304,
+        15.057010342350797
+      ],
+      "mean_relative_improvement": 0.2390016308526589
+    }
+  },
+  "per_person": [
+    {
+      "held_out_person": "P01",
+      "exercise": "heel_slide",
+      "forward_mae_percentage_points_R0": [
+        6.093894580692179,
+        9.739865207422223,
+        8.937620914110784
+      ],
+      "constant_start_baseline_mae_percentage_points_R0": [
+        8.498398101198104,
+        16.65110658632674,
+        9.583516903800454
+      ],
+      "repetitions": 10,
+      "fit_people": [
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "held_out_person": "P01",
+      "exercise": "seated_knee_extension",
+      "forward_mae_percentage_points_R0": [
+        17.58714910669489,
+        12.636502077593478,
+        9.081619997234032
+      ],
+      "constant_start_baseline_mae_percentage_points_R0": [
+        14.079797977910042,
+        22.059267740257958,
+        11.599660288130767
+      ],
+      "repetitions": 10,
+      "fit_people": [
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "held_out_person": "P01",
+      "exercise": "sit_to_stand",
+      "forward_mae_percentage_points_R0": [
+        10.095326522979304,
+        7.856593105767047,
+        10.409685516904872
+      ],
+      "constant_start_baseline_mae_percentage_points_R0": [
+        11.817666294954723,
+        11.383200903421983,
+        7.695198939544293
+      ],
+      "repetitions": 10,
+      "fit_people": [
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "held_out_person": "P02",
+      "exercise": "heel_slide",
+      "forward_mae_percentage_points_R0": [
+        13.847326534071598,
+        16.875679882781004,
+        7.915826891144408
+      ],
+      "constant_start_baseline_mae_percentage_points_R0": [
+        10.1217322226416,
+        20.68491876479314,
+        13.185247529652816
+      ],
+      "repetitions": 10,
+      "fit_people": [
+        "P01",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "held_out_person": "P02",
+      "exercise": "seated_knee_extension",
+      "forward_mae_percentage_points_R0": [
+        5.055871015230141,
+        10.573407500321563,
+        5.17999562884989
+      ],
+      "constant_start_baseline_mae_percentage_points_R0": [
+        9.194782828962232,
+        24.336225669371604,
+        12.624090905308073
+      ],
+      "repetitions": 10,
+      "fit_people": [
+        "P01",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "held_out_person": "P02",
+      "exercise": "sit_to_stand",
+      "forward_mae_percentage_points_R0": [
+        14.051355904494532,
+        19.340160403265607,
+        5.524304471441792
+      ],
+      "constant_start_baseline_mae_percentage_points_R0": [
+        6.900585909693932,
+        24.15673098782011,
+        9.645940210496292
+      ],
+      "repetitions": 10,
+      "fit_people": [
+        "P01",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "held_out_person": "P03",
+      "exercise": "heel_slide",
+      "forward_mae_percentage_points_R0": [
+        13.020708292054385,
+        23.893158876239717,
+        12.801833254356966
+      ],
+      "constant_start_baseline_mae_percentage_points_R0": [
+        13.80308963590648,
+        34.61225560481233,
+        15.56211814379758
+      ],
+      "repetitions": 50,
+      "fit_people": [
+        "P01",
+        "P02",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "held_out_person": "P03",
+      "exercise": "seated_knee_extension",
+      "forward_mae_percentage_points_R0": [
+        9.833477837125402,
+        19.485789672748115,
+        10.142352262376246
+      ],
+      "constant_start_baseline_mae_percentage_points_R0": [
+        11.610746965327538,
+        30.510634177358135,
+        13.200917383816384
+      ],
+      "repetitions": 50,
+      "fit_people": [
+        "P01",
+        "P02",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "held_out_person": "P03",
+      "exercise": "sit_to_stand",
+      "forward_mae_percentage_points_R0": [
+        11.201507864265594,
+        18.304385122761435,
+        11.408916698519372
+      ],
+      "constant_start_baseline_mae_percentage_points_R0": [
+        12.435474795187917,
+        23.698735070216966,
+        14.13712444081586
+      ],
+      "repetitions": 48,
+      "fit_people": [
+        "P01",
+        "P02",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "held_out_person": "P04",
+      "exercise": "heel_slide",
+      "forward_mae_percentage_points_R0": [
+        13.198222622679982,
+        19.908092729057497,
+        19.50182520314956
+      ],
+      "constant_start_baseline_mae_percentage_points_R0": [
+        11.133433500206507,
+        21.55503874879517,
+        20.580271770220453
+      ],
+      "repetitions": 10,
+      "fit_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "held_out_person": "P04",
+      "exercise": "seated_knee_extension",
+      "forward_mae_percentage_points_R0": [
+        11.348847698510635,
+        15.067538740935357,
+        12.439721241016512
+      ],
+      "constant_start_baseline_mae_percentage_points_R0": [
+        12.503734350223478,
+        33.15755015218214,
+        22.549151493427285
+      ],
+      "repetitions": 10,
+      "fit_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "held_out_person": "P04",
+      "exercise": "sit_to_stand",
+      "forward_mae_percentage_points_R0": [
+        8.525860403750482,
+        14.764678369731651,
+        9.995448063539353
+      ],
+      "constant_start_baseline_mae_percentage_points_R0": [
+        11.720254253974748,
+        20.035172982741003,
+        17.758427853243884
+      ],
+      "repetitions": 10,
+      "fit_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "held_out_person": "P05",
+      "exercise": "heel_slide",
+      "forward_mae_percentage_points_R0": [
+        12.815568576057233,
+        16.551629991898544,
+        11.9756124721619
+      ],
+      "constant_start_baseline_mae_percentage_points_R0": [
+        14.706296578591246,
+        25.399376416070098,
+        17.51003585030836
+      ],
+      "repetitions": 11,
+      "fit_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P06"
+      ]
+    },
+    {
+      "held_out_person": "P05",
+      "exercise": "seated_knee_extension",
+      "forward_mae_percentage_points_R0": [
+        13.790418662596016,
+        17.333899701890154,
+        9.86367130622443
+      ],
+      "constant_start_baseline_mae_percentage_points_R0": [
+        16.544575695207975,
+        34.022375298815994,
+        16.414360905165836
+      ],
+      "repetitions": 10,
+      "fit_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P06"
+      ]
+    },
+    {
+      "held_out_person": "P05",
+      "exercise": "sit_to_stand",
+      "forward_mae_percentage_points_R0": [
+        15.957848476532083,
+        17.183503590300756,
+        9.990429967526577
+      ],
+      "constant_start_baseline_mae_percentage_points_R0": [
+        15.949472075985312,
+        26.47831506621312,
+        17.419347564206777
+      ],
+      "repetitions": 10,
+      "fit_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P06"
+      ]
+    },
+    {
+      "held_out_person": "P06",
+      "exercise": "heel_slide",
+      "forward_mae_percentage_points_R0": [
+        16.94955606169573,
+        31.25432277188478,
+        10.811871741667263
+      ],
+      "constant_start_baseline_mae_percentage_points_R0": [
+        15.95726108770476,
+        36.84927221481393,
+        18.883648378579505
+      ],
+      "repetitions": 10,
+      "fit_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05"
+      ]
+    },
+    {
+      "held_out_person": "P06",
+      "exercise": "seated_knee_extension",
+      "forward_mae_percentage_points_R0": [
+        14.23493051226105,
+        22.291893669871392,
+        11.495232042937081
+      ],
+      "constant_start_baseline_mae_percentage_points_R0": [
+        17.185958522458716,
+        47.374670631507236,
+        18.163017511642174
+      ],
+      "repetitions": 9,
+      "fit_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05"
+      ]
+    },
+    {
+      "held_out_person": "P06",
+      "exercise": "sit_to_stand",
+      "forward_mae_percentage_points_R0": [
+        19.35597962188332,
+        20.95848404214354,
+        9.244223032461871
+      ],
+      "constant_start_baseline_mae_percentage_points_R0": [
+        19.17894715528769,
+        32.79097229452878,
+        15.306408683008689
+      ],
+      "repetitions": 10,
+      "fit_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05"
+      ]
+    },
+    {
+      "held_out_person": "P07",
+      "exercise": "heel_slide",
+      "forward_mae_percentage_points_R0": [
+        10.812356513940518,
+        18.70997998577534,
+        10.980944294944239
+      ],
+      "constant_start_baseline_mae_percentage_points_R0": [
+        12.957378797100716,
+        28.90562386857186,
+        15.43290532419679
+      ],
+      "repetitions": 10,
+      "fit_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "held_out_person": "P07",
+      "exercise": "seated_knee_extension",
+      "forward_mae_percentage_points_R0": [
+        10.03464346515112,
+        21.316278552885983,
+        11.052346211981282
+      ],
+      "constant_start_baseline_mae_percentage_points_R0": [
+        12.213215000559774,
+        48.42825089657042,
+        19.831650099426923
+      ],
+      "repetitions": 10,
+      "fit_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "held_out_person": "P07",
+      "exercise": "sit_to_stand",
+      "forward_mae_percentage_points_R0": [
+        6.434304316183756,
+        16.38519090302646,
+        10.452182726576204
+      ],
+      "constant_start_baseline_mae_percentage_points_R0": [
+        10.754740497768264,
+        28.609898830629312,
+        13.345826136728988
+      ],
+      "repetitions": 10,
+      "fit_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "held_out_person": "P08",
+      "exercise": "heel_slide",
+      "forward_mae_percentage_points_R0": [
+        10.831479483119182,
+        33.00598772689151,
+        16.053494561019964
+      ],
+      "constant_start_baseline_mae_percentage_points_R0": [
+        10.677465512332411,
+        47.688281705317316,
+        21.5392750456536
+      ],
+      "repetitions": 11,
+      "fit_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "held_out_person": "P08",
+      "exercise": "seated_knee_extension",
+      "forward_mae_percentage_points_R0": [
+        9.373400657434912,
+        30.125441918411163,
+        18.85038664780146
+      ],
+      "constant_start_baseline_mae_percentage_points_R0": [
+        11.280899957485184,
+        51.345087074768756,
+        27.22304131070494
+      ],
+      "repetitions": 10,
+      "fit_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "held_out_person": "P08",
+      "exercise": "sit_to_stand",
+      "forward_mae_percentage_points_R0": [
+        12.827996704086848,
+        46.50664453550346,
+        13.958305360213412
+      ],
+      "constant_start_baseline_mae_percentage_points_R0": [
+        12.400700444249422,
+        58.978182326903166,
+        25.14780891076159
+      ],
+      "repetitions": 10,
+      "fit_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    }
+  ],
+  "limitations": [
+    "Tests only observed baseline motion, not impaired movement.",
+    "Transporting a donor residual into altered motion is an additional unvalidated assumption.",
+    "These are forward sensor reconstruction errors, not classification accuracy."
+  ]
+}

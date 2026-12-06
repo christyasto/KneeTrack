@@ -1,0 +1,16 @@
+session_id,rep_id,side,scenario_label,exercise,duration_s,predicted,confidence
+V23B20009,R020,R,baseline,sit_to_stand,2.88632632,heel_slide,0.71
+V23B20008,R020,R,baseline,sit_to_stand,2.58890001,heel_slide,0.7
+V23B20002,R020,R,baseline,sit_to_stand,2.70104978,heel_slide,0.68
+V23M20008,R020,R,moderate,sit_to_stand,2.51624125,heel_slide,0.68
+V23M20006,R011,L,moderate,heel_slide,3.18162592,sit_to_stand,0.65
+V23B20003,R020,R,baseline,sit_to_stand,2.26547964,heel_slide,0.65
+V23B20001,R020,R,baseline,sit_to_stand,2.23351306,heel_slide,0.64
+V23B20002,R019,R,baseline,sit_to_stand,2.87762578,heel_slide,0.62
+V23B20007,R020,R,baseline,sit_to_stand,2.37092845,heel_slide,0.62
+V23S20009,R010,L,severe,seated_knee_extension,4.45835819,sit_to_stand,0.61
+V23B20005,R020,R,baseline,sit_to_stand,2.16444934,heel_slide,0.6
+V23B20009,R019,R,baseline,sit_to_stand,3.10397763,heel_slide,0.59
+V23S20002,R010,L,severe,seated_knee_extension,7.19187454,heel_slide,0.58
+V23M20004,R020,R,moderate,sit_to_stand,2.23078502,heel_slide,0.58
+V23S20004,R020,R,severe,sit_to_stand,2.44161297,heel_slide,0.57
