@@ -38,21 +38,6 @@ patient uploads CSV ─► web app (Caddy HTTPS ─► FastAPI ─► worker: fi
 CI: GitHub Actions on every pull request (tests, Docker builds, model-approval lock, end-to-end smoke test)
 ```
 
-## What is in this repository
-
-| Folder | What it is | Start here |
-|---|---|---|
-| [`DATA/Synthetic_Functional_v2_3/`](DATA/Synthetic_Functional_v2_3/) | The dataset and its generator | its `README.md` and `METHOD.md` |
-| [`knee-rehab-ml/`](knee-rehab-ml/) | **Modelling.** Our NumPy models (`src/kneeml/scratch.py`), the model study, the deployed-model build, results | [`knee-rehab-ml/README.md`](knee-rehab-ml/README.md) |
-| [`knee-rehab-ml/notebooks/`](knee-rehab-ml/notebooks/) | **Notebooks.** `model_study.ipynb` (model comparison, tuning, failures, bias audit) and `model_walkthrough.ipynb` (the deployed model, run through the app's own code) | either notebook |
-| [`deploy/knee-demo/`](deploy/knee-demo/) | **Deployed product.** FastAPI app and browser UI, SQLite, Docker Compose, Caddy HTTPS. Runs only an approved, hash-locked model release | [`deploy/knee-demo/README.md`](deploy/knee-demo/README.md) |
-| [`deploy/knee-demo/ops/`](deploy/knee-demo/ops/) | **Operations.** Smoke test, model-approval lock, Locust load test, metrics endpoint, NumPy drift check | [`ops/README.md`](deploy/knee-demo/ops/README.md) |
-| [`.github/workflows/ci.yml`](.github/workflows/ci.yml) | **CI** on every pull request and push to `main` | - |
-| `Academic Report/` | The project report (PDF), added at submission | - |
-
-The earlier pipeline trained on the eight recorded volunteers (raw recordings, R6 Colab notebooks, IMU-segmented
-analysis) is not part of the published project, and raw participant recordings are not published.
-
 ## Results
 
 **Model study** (pre-cut repetitions; settings tuned over 7 held-out groups; test used once):
