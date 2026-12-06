@@ -198,7 +198,7 @@ def auc(scores, labels):
 
 
 def fit_logistic(x, y, l2=0.01, rate=0.5, steps=400):
-    """Class-balanced L2 logistic regression by gradient descent (Lesson 4), on standardised x."""
+    """Class-balanced L2 logistic regression by gradient descent, on standardised x."""
     n, d = x.shape
     weight = np.where(y == 1, 0.5 / max(y.mean(), 1e-12), 0.5 / max(1 - y.mean(), 1e-12))
     w, b = np.zeros(d), 0.0
