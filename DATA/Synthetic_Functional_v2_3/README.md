@@ -37,7 +37,6 @@ Sit-to-stand is included in exercise recognition. Its severity is **not_modelled
 
 - METHOD.md: generation, consistency with the baseline class, R0 convention, transformations and scientific limitations.
 - COHORT_REPORT.md: not included in this repository copy. Exact counts and QA results are in combined/validation_summary.json and each batch's validation_report.json; measured model results are in evaluation/results.json.
-- AGENT_HANDOFF.md: instructions for future continuation.
 - SCENARIO_PROFILE_REVIEW.png: one delivered session per class (different donors). Recreate with `python render_review.py` (needs requirements-review.txt).
 - Checksums: each batch's manifest.json stores the SHA-256 of its profiles, features and repetitions and of the generator, config and prepared files; `python validate_v2.py --batch <folder>` checks them. (The package-wide package_checksums.json and preservation_check.json are not included in this repository copy.)
 - baseline_batch_001 through baseline_batch_010, and equivalent moderate/severe folders: profile CSVs, features, annotations and checksums.
